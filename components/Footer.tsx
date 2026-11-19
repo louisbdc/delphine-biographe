@@ -45,7 +45,7 @@ export default function Footer() {
                   href="/pour-quoi-faire"
                   className="hover:text-gold transition-colors underline-offset-4 hover:underline"
                 >
-                  Pour quoi ?
+                  Pourquoi ?
                 </a>
               </li>
               <li>

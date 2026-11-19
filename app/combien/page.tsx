@@ -143,8 +143,8 @@ export default function Combien() {
                     <span className="material-symbols-outlined">schedule</span>
                   </span>
                   <div>
-                    <h3 className="text-xl font-serif font-bold text-navy">Travail facturé au temps réel</h3>
-                    <p className="text-navy-light">Après 1h d&apos;entretien, il faut compter 7h de travail d&apos;écriture et de structuration.</p>
+                    <h3 className="text-xl font-serif font-bold text-navy">Travail facturé à la séance</h3>
+                    <p className="text-navy-light">Après 1h d&apos;entretien, il faut compter 7h de travail d&apos;écriture et de structuration (8 heures / séance).</p>
                   </div>
                 </li>
                 <li className="flex items-start">
@@ -182,7 +182,7 @@ export default function Combien() {
                   </li>
                 </ul>
                 <p className="text-sm text-white/50 italic">
-                  *La première séance est réglée à l&apos;avance.
+                  *Chaque séance doit être réglée en avance.
                 </p>
               </div>
             </div>

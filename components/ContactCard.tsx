@@ -60,7 +60,7 @@ export default function ContactCard({ className = "" }: ContactCardProps) {
                             <p className="flex items-center gap-3 text-gold text-xs font-bold tracking-widest uppercase mb-2">
                                 <MapPin className="w-4 h-4" /> Localisation
                             </p>
-                            <p className="text-white/90 font-light text-lg">Région parisienne, France</p>
+                            <p className="text-white/90 font-light text-lg">Versailles et région parisienne</p>
                             <p className="text-white/50 text-sm italic mt-1">Disponible pour voyager</p>
                         </div>
 
@@ -95,7 +95,7 @@ export default function ContactCard({ className = "" }: ContactCardProps) {
                         Envoyez-moi un message
                     </h2>
                     <p className="text-navy-light text-lg leading-relaxed max-w-2xl">
-                        Je navigue dans la <strong className="text-navy font-medium">région parisienne </strong> mais je peux me déplacer plus loin sur demande. N&apos;hésitez pas à me contacter pour une première discussion sans engagement.
+                        Je navigue à <strong className="text-navy font-medium">Versailles et en région parisienne</strong> mais je peux me déplacer plus loin sur demande. N&apos;hésitez pas à me contacter pour une première discussion sans engagement.
                     </p>
                 </div>
 

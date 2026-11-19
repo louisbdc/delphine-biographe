@@ -28,7 +28,7 @@ export default function Home() {
                 "@id": "https://delphinedelapeyriere.fr/#person",
                 "name": "Delphine de Lapeyrière",
                 "jobTitle": "Biographe familiale",
-                "description": "Biographe familiale. Après une vie de femme de marin, j'ai suivi la formation \"Devenir biographe\" d'Anne-Sylvie Pinel pour me consacrer à l'écriture des récits de vie et des mémoires familiales.",
+                "description": "Biographe familiale. Après une vie de femme de marin, j'ai suivi la formation \"Plume Académie\" d'Anne-Sylvie Pinel pour me consacrer à l'écriture des récits de vie et des mémoires familiales.",
                 "image": "https://delphinedelapeyriere.fr/Delphine.jpg",
                 "url": "https://delphinedelapeyriere.fr/qui-suis-je",
                 "knowsAbout": [
@@ -42,7 +42,7 @@ export default function Home() {
                 "knowsLanguage": ["fr"],
                 "alumniOf": {
                   "@type": "EducationalOccupationalProgram",
-                  "name": "Devenir biographe",
+                  "name": "Plume Académie",
                   "provider": {
                     "@type": "Person",
                     "name": "Anne-Sylvie Pinel",

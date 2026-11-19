@@ -28,7 +28,7 @@ export default function PourQuoi() {
       <BreadcrumbSchema
         items={[
           { name: "Accueil", url: "/" },
-          { name: "Pour quoi ?", url: "/pour-quoi-faire" },
+          { name: "Pourquoi ?", url: "/pour-quoi-faire" },
         ]}
       />
       <Navigation />

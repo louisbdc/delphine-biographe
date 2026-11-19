@@ -93,9 +93,6 @@ export default function Testimonial() {
                   <p className="text-gold font-bold text-lg tracking-wide">
                     {item.author}
                   </p>
-                  <p className="text-sm text-white/60 uppercase tracking-wider mt-1">
-                    {item.role}
-                  </p>
                 </div>
               </div>
             ))}

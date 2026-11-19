@@ -17,7 +17,7 @@ export default function Navigation() {
 
   const menuItems = [
     { href: '/qui-suis-je', label: 'Qui suis-je ?' },
-    { href: '/pour-quoi-faire', label: 'Pour quoi ?' },
+    { href: '/pour-quoi-faire', label: 'Pourquoi ?' },
     { href: '/pour-qui', label: 'Pour qui ?' },
     { href: '/comment', label: 'Comment ?' },
     { href: '/combien', label: 'Combien ?' },
