@@ -41,12 +41,9 @@ export default function Home() {
                 ],
                 "knowsLanguage": ["fr"],
                 "alumniOf": {
-                  "@type": "EducationalOccupationalProgram",
+                  "@type": "EducationalOrganization",
                   "name": "Plume Académie",
-                  "provider": {
-                    "@type": "Person",
-                    "name": "Anne-Sylvie Pinel",
-                  },
+                  "url": "https://plume-academie.com/",
                 },
                 "homeLocation": {
                   "@type": "Place",
@@ -70,7 +67,7 @@ export default function Home() {
                 "alternateName": "Delphine, biographe",
                 "image": "https://www.biographedelphinedelapeyriere.fr/delphine_first_page.jpg",
                 "logo": "https://www.biographedelphinedelapeyriere.fr/logo.png",
-                "description": "Biographe familiale basée près de Versailles. J'écris le livre de votre vie : récits de vie, mémoires, transmission. Interventions à Paris et partout en France.",
+                "description": "Biographe familiale à Versailles et en région parisienne. J'écris le livre de votre vie : récits de vie, mémoires, transmission. Déplacements possibles sur demande.",
                 "url": "https://www.biographedelphinedelapeyriere.fr",
                 "telephone": "+33619426686",
                 "email": "delphine.biographe@gmail.com",

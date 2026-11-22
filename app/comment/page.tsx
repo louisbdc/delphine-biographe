@@ -5,7 +5,7 @@ import Script from "next/script";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 
 export const metadata: Metadata = {
-  title: "Méthodologie et étapes",
+  title: "Écrire sa biographie : les étapes",
   description: "Découvrez les étapes : du premier contact à l'impression de votre livre. Entretiens, écriture, validation et respect de votre parole.",
   alternates: { canonical: "/comment" },
   openGraph: {
@@ -116,8 +116,8 @@ export default function Comment() {
             <span className="text-gold font-bold tracking-widest uppercase text-sm mb-6 block fade-in">
               Méthodologie
             </span>
-            <h1 className="text-4xl sm:text-5xl md:text-7xl font-serif text-navy mb-8 leading-tight fade-in whitespace-nowrap">
-              Comment cela se passe&nbsp;-&nbsp;t-il&nbsp;?
+            <h1 className="text-4xl sm:text-5xl md:text-7xl font-serif text-navy mb-8 leading-tight fade-in">
+              Comment se déroule l&apos;écriture de votre biographie&nbsp;?
             </h1>
             <div className="w-24 h-1 bg-gold mx-auto mb-8"></div>
           </div>

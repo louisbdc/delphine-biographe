@@ -3,7 +3,7 @@ import { Metadata } from "next";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 
 export const metadata: Metadata = {
-  title: "Tarifs d'un récit de vie",
+  title: "Tarifs d'une biographie familiale",
   description: "Une tarification transparente à la séance (55€/h). Maîtrisez votre budget avec un paiement échelonné. Estimation pour un récit complet ou ciblé.",
   alternates: { canonical: "/combien" },
   openGraph: {
@@ -11,11 +11,13 @@ export const metadata: Metadata = {
     description: "Tarification transparente à 55€/heure. Récit ciblé (~4 400 €) ou biographie complète (~6 600 € à 8 800 €). Paiement échelonné.",
     url: "/combien",
     type: "website",
+    images: [{ url: "/delphine_first_page.jpg", width: 1280, height: 879, alt: "Delphine de Lapeyrière, biographe familiale" }],
   },
   twitter: {
     card: "summary_large_image",
     title: "Tarifs : combien coûte un récit de vie ?",
     description: "Tarification transparente à 55€/heure. Paiement échelonné, sans engagement.",
+    images: ["/delphine_first_page.jpg"],
   },
 };
 
@@ -109,9 +111,12 @@ export default function Combien() {
         <div className="container mx-auto px-6 max-w-4xl relative z-10">
           <div className="text-center">
             <h1 className="text-4xl md:text-6xl font-serif text-navy mb-8 leading-tight fade-in">
-              Offrir le récit de votre vie à vos proches, c&apos;est leur transmettre un trésor.
+              Combien coûte une biographie familiale&nbsp;?
             </h1>
             <div className="w-24 h-1 bg-gold mx-auto mb-8"></div>
+            <p className="text-xl md:text-2xl font-serif italic text-navy-light leading-relaxed">
+              Offrir le récit de votre vie à vos proches, c&apos;est leur transmettre un trésor.
+            </p>
           </div>
         </div>
       </section>

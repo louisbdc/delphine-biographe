@@ -12,11 +12,13 @@ export const metadata: Metadata = {
     description: "Cadeau pour vos aînés, démarche personnelle ou simple envie de ne pas oublier : pour qui s'adresse une biographie familiale.",
     url: "/pour-qui",
     type: "article",
+    images: [{ url: "/delphine_first_page.jpg", width: 1280, height: 879, alt: "Delphine de Lapeyrière, biographe familiale" }],
   },
   twitter: {
     card: "summary_large_image",
     title: "Pour qui une biographie ? Aînés, familles, projets personnels",
     description: "Pour qui s'adresse une biographie familiale ?",
+    images: ["/delphine_first_page.jpg"],
   },
 };
 
@@ -44,7 +46,7 @@ export default function PourQui() {
               Transmission & Mémoire
             </span>
             <h1 className="text-5xl md:text-7xl font-serif text-navy mb-8 leading-tight fade-in">
-              Pour qui ?
+              Une biographie, pour qui ?
             </h1>
             <div className="w-24 h-1 bg-gold mx-auto mb-8"></div>
             <p className="text-lg text-navy-light leading-relaxed max-w-3xl mx-auto">

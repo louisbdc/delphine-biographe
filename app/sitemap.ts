@@ -14,16 +14,13 @@ const ROUTES: RouteConfig[] = [
     { path: "/comment", priority: 0.8, changeFrequency: "monthly" },
     { path: "/combien", priority: 0.9, changeFrequency: "monthly" },
     { path: "/contact", priority: 0.7, changeFrequency: "yearly" },
-    { path: "/mentions-legales", priority: 0.2, changeFrequency: "yearly" },
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {
     const baseUrl = "https://www.biographedelphinedelapeyriere.fr";
-    const lastModified = new Date();
 
     return ROUTES.map(({ path, priority, changeFrequency }) => ({
         url: path === "/" ? `${baseUrl}/` : `${baseUrl}${path}`,
-        lastModified,
         changeFrequency,
         priority,
     }));

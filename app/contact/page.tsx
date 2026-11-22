@@ -4,19 +4,21 @@ import { Metadata } from "next";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 
 export const metadata: Metadata = {
-  title: "Contact",
-  description: "Prenez contact pour une première discussion gratuite et sans engagement. Située près de Versailles, je me déplace à Paris et partout en France.",
+  title: "Contact biographe à Versailles",
+  description: "Première discussion gratuite et sans engagement. Biographe à Versailles et en région parisienne, je peux me déplacer plus loin sur demande.",
   alternates: { canonical: "/contact" },
   openGraph: {
     title: "Contactez Delphine, biographe familiale",
-    description: "Premier contact gratuit et sans engagement. Située près de Versailles, je me déplace à Paris et partout en France.",
+    description: "Premier contact gratuit et sans engagement. Biographe à Versailles et en région parisienne.",
     url: "/contact",
     type: "website",
+    images: [{ url: "/delphine_first_page.jpg", width: 1280, height: 879, alt: "Delphine de Lapeyrière, biographe familiale" }],
   },
   twitter: {
     card: "summary_large_image",
     title: "Contactez Delphine, biographe familiale",
     description: "Premier contact gratuit et sans engagement.",
+    images: ["/delphine_first_page.jpg"],
   },
 };
 
@@ -48,6 +50,7 @@ export default function ContactPage() {
       <main className="min-h-screen bg-cream flex items-center justify-center py-24 px-4 sm:px-6">
 
         {/* CONTENEUR PRINCIPAL : Plus large (max-w-6xl) pour donner de l'espace */}
+        <h1 className="sr-only">Contacter Delphine de Lapeyrière, biographe à Versailles et en région parisienne</h1>
         <ContactCard className="w-full max-w-6xl min-h-[700px]" />
       </main>
     </>

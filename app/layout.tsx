@@ -28,10 +28,10 @@ const dancingScript = Dancing_Script({
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.biographedelphinedelapeyriere.fr"),
   title: {
-    default: "Delphine de Lapeyrière | Biographe Familiale",
+    default: "Biographe familiale à Versailles | Delphine de Lapeyrière",
     template: "%s | Delphine de Lapeyrière",
   },
-  description: "Biographe familiale, j'écris le livre de votre vie. Récits de vie, mémoires et transmission près de Versailles, à Paris et partout en France.",
+  description: "Biographe familiale à Versailles et en région parisienne, j'écris le livre de votre vie : récits de vie, mémoires et transmission.",
   authors: [{ name: "Delphine de Lapeyrière" }],
   creator: "Delphine de Lapeyrière",
   publisher: "Delphine de Lapeyrière",
@@ -39,8 +39,8 @@ export const metadata: Metadata = {
     canonical: "/",
   },
   openGraph: {
-    title: "Delphine de Lapeyrière | Biographe Familiale",
-    description: "Confiez-moi vos souvenirs, j'écrirai le livre de votre vie. Biographe familiale intervenant près de Versailles, à Paris et partout en France.",
+    title: "Biographe familiale à Versailles | Delphine de Lapeyrière",
+    description: "Confiez-moi vos souvenirs, j'écrirai le livre de votre vie. Biographe familiale à Versailles et en région parisienne.",
     url: "/",
     siteName: "Delphine de Lapeyrière, biographe familiale",
     locale: "fr_FR",
@@ -56,7 +56,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Delphine de Lapeyrière | Biographe Familiale",
+    title: "Biographe familiale à Versailles | Delphine de Lapeyrière",
     description: "Biographe familiale. Je transforme vos souvenirs en un livre transmis aux générations futures.",
     images: ["/delphine_first_page.jpg"],
   },

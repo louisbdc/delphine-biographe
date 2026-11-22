@@ -5,7 +5,7 @@ import BiographyExcerpts from "@/components/BiographyExcerpts";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 
 export const metadata: Metadata = {
-  title: "Qui suis-je ? Mon parcours",
+  title: "Qui suis-je ? Biographe à Versailles",
   description: "Découvrez mon parcours de femme de marin à biographe familiale. Une passion pour l'écoute et l'écriture au service de votre histoire.",
   alternates: { canonical: "/qui-suis-je" },
   openGraph: {
