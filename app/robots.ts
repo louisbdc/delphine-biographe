@@ -6,6 +6,6 @@ export default function robots(): MetadataRoute.Robots {
             userAgent: "*",
             allow: "/",
         },
-        sitemap: "https://delphinedelapeyriere.fr/sitemap.xml",
+        sitemap: "https://www.biographedelphinedelapeyriere.fr/sitemap.xml",
     };
 }

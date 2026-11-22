@@ -24,16 +24,16 @@ const serviceSchema = {
   "@graph": [
     {
       "@type": "ProfessionalService",
-      "@id": "https://delphinedelapeyriere.fr/#business",
+      "@id": "https://www.biographedelphinedelapeyriere.fr/#business",
       name: "Delphine de Lapeyrière, biographe familiale",
-      url: "https://delphinedelapeyriere.fr",
+      url: "https://www.biographedelphinedelapeyriere.fr",
     },
     {
       "@type": "Service",
       serviceType: "Biographie familiale",
       category: "Écriture biographique",
       inLanguage: "fr-FR",
-      provider: { "@id": "https://delphinedelapeyriere.fr/#business" },
+      provider: { "@id": "https://www.biographedelphinedelapeyriere.fr/#business" },
       areaServed: [
         { "@type": "City", name: "Versailles" },
         { "@type": "City", name: "Paris" },
@@ -47,7 +47,7 @@ const serviceSchema = {
           name: "Tarif horaire",
           priceCurrency: "EUR",
           price: "55",
-          url: "https://delphinedelapeyriere.fr/combien",
+          url: "https://www.biographedelphinedelapeyriere.fr/combien",
           availability: "https://schema.org/InStock",
         },
         {
@@ -63,7 +63,7 @@ const serviceSchema = {
             priceCurrency: "EUR",
             valueAddedTaxIncluded: true,
           },
-          url: "https://delphinedelapeyriere.fr/combien",
+          url: "https://www.biographedelphinedelapeyriere.fr/combien",
         },
         {
           "@type": "Offer",
@@ -77,7 +77,7 @@ const serviceSchema = {
             maxPrice: "8800",
             priceCurrency: "EUR",
           },
-          url: "https://delphinedelapeyriere.fr/combien",
+          url: "https://www.biographedelphinedelapeyriere.fr/combien",
         },
       ],
     },

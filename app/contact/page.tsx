@@ -23,11 +23,11 @@ export const metadata: Metadata = {
 const contactSchema = {
   "@context": "https://schema.org",
   "@type": "ContactPage",
-  url: "https://delphinedelapeyriere.fr/contact",
+  url: "https://www.biographedelphinedelapeyriere.fr/contact",
   name: "Contact",
   inLanguage: "fr-FR",
-  about: { "@id": "https://delphinedelapeyriere.fr/#business" },
-  mainEntity: { "@id": "https://delphinedelapeyriere.fr/#person" },
+  about: { "@id": "https://www.biographedelphinedelapeyriere.fr/#business" },
+  mainEntity: { "@id": "https://www.biographedelphinedelapeyriere.fr/#person" },
 };
 
 export default function ContactPage() {

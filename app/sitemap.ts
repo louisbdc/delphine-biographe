@@ -18,7 +18,7 @@ const ROUTES: RouteConfig[] = [
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {
-    const baseUrl = "https://delphinedelapeyriere.fr";
+    const baseUrl = "https://www.biographedelphinedelapeyriere.fr";
     const lastModified = new Date();
 
     return ROUTES.map(({ path, priority, changeFrequency }) => ({

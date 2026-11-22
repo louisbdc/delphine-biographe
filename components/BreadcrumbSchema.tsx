@@ -7,7 +7,7 @@ type Props = {
   items: Crumb[];
 };
 
-const BASE_URL = "https://delphinedelapeyriere.fr";
+const BASE_URL = "https://www.biographedelphinedelapeyriere.fr";
 
 export default function BreadcrumbSchema({ items }: Props) {
   const data = {

@@ -26,7 +26,7 @@ const dancingScript = Dancing_Script({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://delphinedelapeyriere.fr"),
+  metadataBase: new URL("https://www.biographedelphinedelapeyriere.fr"),
   title: {
     default: "Delphine de Lapeyrière | Biographe Familiale",
     template: "%s | Delphine de Lapeyrière",
