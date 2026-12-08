@@ -59,9 +59,6 @@ export default function QuiSuisJe() {
           <div className="grid md:grid-cols-12 gap-12 items-center">
             {/* Colonne Texte (7 cols) */}
             <div className="md:col-span-7 order-2 md:order-1">
-              <span className="text-gold font-bold tracking-widest uppercase text-sm mb-6 block fade-in">
-                Votre Biographe
-              </span>
               <h1 className="text-5xl md:text-7xl font-serif text-navy mb-8 leading-tight fade-in">
                 Qui suis-je ?
               </h1>

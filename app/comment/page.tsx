@@ -2,6 +2,7 @@ import Navigation from "@/components/Navigation";
 import Timeline from "@/components/Timeline";
 import { Metadata } from "next";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import FaqSection, { type FaqItem } from "@/components/FaqSection";
 import RelatedLinks from "@/components/RelatedLinks";
 
 export const metadata: Metadata = {
@@ -9,7 +10,7 @@ export const metadata: Metadata = {
   description: "Faire écrire sa biographie par une biographe : premier contact, entretiens, écriture, validation et impression de votre livre, étape par étape.",
   alternates: { canonical: "/comment" },
   openGraph: {
-    title: "Méthodologie : les étapes de création de votre livre de vie",
+    title: "Faire écrire sa biographie : comment ça se passe ?",
     description: "Premier contact, entretiens, écriture, validation, impression : ma méthode pas à pas pour écrire votre biographie.",
     url: "/comment",
     type: "article",
@@ -17,7 +18,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Méthodologie : les étapes de création de votre livre",
+    title: "Faire écrire sa biographie : comment ça se passe ?",
     description: "Premier contact, entretiens, écriture, validation, impression.",
     images: ["/entretien.jpg"],
   },
@@ -26,7 +27,6 @@ export const metadata: Metadata = {
 const timelineSteps = [
   {
     title: "Premier contact",
-    tag: "Faire connaissance",
     headline: "Nous nous rencontrons pour faire connaissance",
     body: "Après un premier contact téléphonique, si vous habitez Paris ou sa proche banlieue, je vous propose une rencontre informelle autour d'un café. Nous faisons connaissance, je réponds à vos éventuelles questions et si vous souhaitez vous lancer dans cette aventure, nous prenons rendez-vous pour le premier entretien. Si vous habitez en dehors de Paris et de sa proche banlieue, la première rencontre pour faire connaissance se passera en visio. Nous aviserons ensemble pour la suite.",
     image: "/first_contact2.jpg",
@@ -36,9 +36,8 @@ const timelineSteps = [
   },
   {
     title: "Les entretiens",
-    tag: "Écouter votre histoire",
     headline: "Je vous écoute avec attention pendant une heure",
-    body: "Un entretien dure une heure. Il se passe généralement chez vous, dans un café si vous préférez ou même en visio. Je privilégie la première option. J'arrive avec mes oreilles ouvertes et attentives, un cahier, un stylo et un dictaphone. Je prends tout en note, l'enregistrement me sert de support éventuel pour vérifier un nom, une date. Au cours de ces entretiens vous allez me parler de vous, de vos souvenirs d'enfance, de votre vie de famille, professionnelle, de vos réflexions sur la vie. Je ne vous poserai pas ou peu de questions, c'est vous qui mènerez les entretiens sauf si je sens qu'il faut creuser un peu plus. Vous pourrez agrémenter vos propos de photos que vous aurez choisies en avance et qui vous aideront peut-être à retrouver des souvenirs bien enfouis. Une biographie complète demande de dix à vingt entretiens.",
+    body: "Un entretien dure une heure. Il se passe généralement chez vous, dans un café si vous préférez ou même en visio. Je privilégie la première option. J'arrive avec mes oreilles ouvertes et attentives, un cahier, un stylo et un dictaphone. Je prends tout en note, l'enregistrement me sert de support éventuel pour vérifier un nom, une date. Au cours de ces entretiens vous allez me parler de vous, de vos souvenirs d'enfance, de votre vie de famille, professionnelle, de vos réflexions sur la vie. Je ne vous poserai pas ou peu de questions, c'est vous qui mènerez les entretiens sauf si je sens qu'il faut creuser un peu plus. Vous pourrez agrémenter vos propos de photos que vous aurez choisies en avance et qui vous aideront peut-être à retrouver des souvenirs bien enfouis. Une biographie complète demande de quinze à vingt entretiens.",
     reverse: true,
     image: "/entretien.jpg",
     alt: "Prise de notes lors d'un entretien biographique",
@@ -47,7 +46,6 @@ const timelineSteps = [
   },
   {
     title: "Mon travail d'écriture",
-    tag: "Créer votre récit",
     headline: "Je transforme vos mots en récit littéraire",
     body: "Après chaque entretien, j'ai, en moyenne, sept heures de travail d'écriture. Je retranscris de façon plus littéraire, je construis un récit vivant tout en gardant votre style, votre ton. C'est votre histoire, elle doit être à votre image, je ne raconterai que ce que vous avez bien voulu me confier. Je vous soumets mes écrits après chaque entretien afin que vous validiez, que vous corrigiez, que vous supprimiez ou rajoutiez des éléments. Nous sommes alors prêts pour l'entretien suivant.",
     image: "/writing_job.jpg",
@@ -57,44 +55,37 @@ const timelineSteps = [
   },
 ];
 
-const faqSchema = {
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "Combien d'entretiens sont nécessaires ?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Pour une biographie complète, il faut compter en moyenne dix à vingt entretiens d'une heure. Pour une tranche de vie, deux à six entretiens suffisent."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "À quel rythme se déroulent les entretiens ?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Je suggère un entretien tous les quinze jours maximum pour éviter de perdre le fil de vos souvenirs."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Que se passe-t-il à la fin ?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Une fois le récit validé, j'envoie le fichier à un imprimeur pour un bon à tirer. Après relecture et corrections éventuelles, vous commandez le nombre d'exemplaires souhaité."
-      }
-    }
-  ]
-};
+const FAQ_ITEMS: FaqItem[] = [
+  {
+    question: "Combien d'entretiens faut-il pour écrire une biographie ?",
+    answer:
+      "Tout dépend de ce que vous souhaitez raconter : comptez quinze à vingt entretiens d'une heure pour une biographie complète, et une dizaine pour un récit ciblé sur une période de votre vie.",
+  },
+  {
+    question: "À quel rythme se déroulent les entretiens ?",
+    answer:
+      "Je suggère un entretien tous les quinze jours maximum pour éviter de perdre le fil de vos souvenirs.",
+  },
+  {
+    question: "Les entretiens peuvent-ils se faire en visio ?",
+    answer:
+      "Oui. Un entretien se passe généralement chez vous, dans un café si vous préférez, ou en visio. Je privilégie la rencontre chez vous ; si vous habitez loin de Paris, nous pouvons alterner avec des séances en visio.",
+  },
+  {
+    question: "Ce que je raconte reste-t-il confidentiel ?",
+    answer:
+      "Je ne raconte que ce que vous avez bien voulu me confier. Après chaque entretien, vous relisez le texte et vous corrigez, supprimez ou ajoutez ce que vous voulez. L'enregistrement me sert seulement à vérifier un nom ou une date.",
+  },
+  {
+    question: "Comment se passe l'impression du livre ?",
+    answer:
+      "Une fois votre récit validé, les photos choisies et le titre trouvé, j'envoie le fichier à un imprimeur qui imprime d'abord un bon à tirer. Après relecture et corrections éventuelles, vous commandez le nombre d'exemplaires que vous souhaitez.",
+  },
+];
 
 export default function Comment() {
   return (
     <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
-      />
       <BreadcrumbSchema
         items={[
           { name: "Accueil", url: "/" },
@@ -112,13 +103,13 @@ export default function Comment() {
 
         <div className="container mx-auto px-6 max-w-4xl relative z-10">
           <div className="text-center">
-            <span className="text-gold font-bold tracking-widest uppercase text-sm mb-6 block fade-in">
-              Méthodologie
-            </span>
             <h1 className="text-4xl sm:text-5xl md:text-7xl font-serif text-navy mb-8 leading-tight fade-in">
               Faire écrire sa biographie&nbsp;: comment ça se passe&nbsp;?
             </h1>
             <div className="w-24 h-1 bg-gold mx-auto mb-8"></div>
+            <p className="text-lg md:text-xl text-navy leading-relaxed max-w-3xl mx-auto mt-8 text-left md:text-center">
+              Faire écrire sa biographie avec moi se fait en quelques étapes simples : un premier échange gratuit, des entretiens d&apos;une heure chez vous ou en visio, environ sept heures d&apos;écriture après chaque entretien, votre relecture au fil du récit, puis l&apos;impression de votre livre.
+            </p>
           </div>
         </div>
       </section>
@@ -130,78 +121,7 @@ export default function Comment() {
         </div>
       </section>
 
-      {/* Section 4: Questions fréquentes */}
-      <section className="py-20 bg-cream-dark">
-        <div className="container mx-auto px-6 max-w-7xl">
-          <div className="text-center mb-12">
-            <h2 className="text-4xl font-serif font-bold text-navy mb-4">
-              Questions fréquentes
-            </h2>
-            {/* Séparateur signature */}
-            <div className="w-16 h-0.5 bg-gold/50 mx-auto"></div>
-          </div>
-
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 lg:gap-10">
-            {/* Combien d'entretiens ? */}
-            <div className="bg-white p-6 rounded-2xl shadow-lg">
-              <div className="flex items-center gap-3 mb-4">
-                <span className="material-symbols-outlined text-3xl text-gold">
-                  question_mark
-                </span>
-                <h3 className="text-2xl font-serif font-bold text-navy">
-                  Combien d&apos;entretiens ?
-                </h3>
-              </div>
-              <p className="text-lg text-navy-light mb-4">
-                Tout dépend de vous et de ce que vous souhaitez raconter :
-              </p>
-              <ul className="space-y-3 text-lg text-navy-light">
-                <li className="flex items-start gap-2">
-                  <span className="material-symbols-outlined text-gold text-xl">check_circle</span>
-                  <span>Pour une <strong>biographie complète</strong>, il faut compter en moyenne <strong>dix à vingt entretiens</strong> d&apos;une heure.</span>
-                </li>
-                <li className="flex items-start gap-2">
-                  <span className="material-symbols-outlined text-gold text-xl">check_circle</span>
-                  <span>Pour une <strong>tranche de vie</strong>, <strong>deux à six entretiens</strong> d&apos;une heure devraient suffire.</span>
-                </li>
-              </ul>
-            </div>
-
-            {/* À quel rythme ? */}
-            <div className="bg-white p-6 rounded-2xl shadow-lg">
-              <div className="flex items-center gap-3 mb-4">
-                <span className="material-symbols-outlined text-3xl text-gold">
-                  schedule
-                </span>
-                <h3 className="text-2xl font-serif font-bold text-navy">
-                  À quel rythme ?
-                </h3>
-              </div>
-              <p className="text-lg text-navy-light">
-                Je suggère un entretien tous les <strong>quinze jours maximum</strong> pour éviter de perdre le fil
-                de vos souvenirs.
-              </p>
-            </div>
-
-            {/* Et à la fin ? */}
-            <div className="bg-white p-6 rounded-2xl shadow-lg">
-              <div className="flex items-center gap-3 mb-4">
-                <span className="material-symbols-outlined text-3xl text-gold">
-                  print
-                </span>
-                <h3 className="text-2xl font-serif font-bold text-navy">
-                  Et à la fin ?
-                </h3>
-              </div>
-              <p className="text-lg text-navy-light">
-                Une fois que vous avez validé votre récit, choisi les photos, trouvé un titre... j&apos;envoie le fichier à un imprimeur
-                qui imprime tout d&apos;abord un <strong>bon à tirer</strong>. Après l&apos;avoir relu et apporté d&apos;éventuelles corrections,
-                vous n&apos;aurez plus qu&apos;à passer commande du nombre d&apos;exemplaires que vous souhaitez.
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
+      <FaqSection title="Questions fréquentes" items={FAQ_ITEMS} />
 
       {/* Call to Action */}
       <section className="py-20 bg-navy text-white">

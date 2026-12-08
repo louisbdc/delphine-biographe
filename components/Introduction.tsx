@@ -45,6 +45,12 @@ export default function Introduction() {
                 témoignage que vous offrirez à votre famille.
               </p>
               <p>
+                Vous souhaitez plutôt offrir ce livre à un parent ou à un grand-parent ?{" "}
+                <a href="/pour-qui" className="text-gold font-bold underline underline-offset-4 hover:text-navy">
+                  Offrir une biographie
+                </a>
+              </p>
+              <p>
                 <a href="/qui-suis-je" className="text-gold font-bold underline underline-offset-4 hover:text-navy">
                   Découvrir mon parcours
                 </a>

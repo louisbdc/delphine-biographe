@@ -165,9 +165,6 @@ export default function BiographyBookModal({ excerpt, onClose }: Props) {
               <span className="material-symbols-outlined text-gold text-5xl mb-4 block">
                 menu_book
               </span>
-              <p className="text-xs uppercase tracking-[0.2em] text-black/70 mb-4">
-                Extrait de biographie
-              </p>
               <h2 className="text-2xl md:text-3xl font-serif font-bold text-black mb-6 leading-tight">
                 {excerpt.title}
               </h2>

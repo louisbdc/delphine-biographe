@@ -1,6 +1,7 @@
 import Navigation from "@/components/Navigation";
 import { Metadata } from "next";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import FaqSection, { type FaqItem } from "@/components/FaqSection";
 import RelatedLinks from "@/components/RelatedLinks";
 
 export const metadata: Metadata = {
@@ -21,6 +22,39 @@ export const metadata: Metadata = {
     images: ["/delphine_first_page.jpg"],
   },
 };
+
+const FAQ_ITEMS: FaqItem[] = [
+  {
+    question: "Combien coûte une séance avec une biographe ?",
+    answer:
+      "440 €. Une séance compte 8 heures au tarif de 55 € de l'heure : 1 heure d'entretien et 7 heures d'écriture et de structuration.",
+  },
+  {
+    question: "Quel budget prévoir pour une biographie complète ?",
+    answer:
+      "Comptez 6 600 € à 8 800 €, soit 15 à 20 séances. Un récit ciblé sur une période précise revient à environ 4 400 € (une dizaine de séances).",
+  },
+  {
+    question: "L'impression est-elle comprise dans le tarif ?",
+    answer:
+      "Non. L'impression est réglée directement à l'imprimeur à la fin du projet : environ 17 € par livre de 90 pages et 22 € par livre de 460 pages, selon le nombre de pages, de photos et la qualité du papier.",
+  },
+  {
+    question: "Comment se règlent les séances ?",
+    answer:
+      "Séance par séance : chaque séance est réglée à l'avance. Vous ne payez que ce qui est réalisé, et vous pouvez arrêter quand vous le souhaitez.",
+  },
+  {
+    question: "Les déplacements sont-ils en plus ?",
+    answer:
+      "Je suis basée dans les Yvelines et je me déplace dans toute la France. En dehors de la région parisienne, les frais de transport et éventuellement d'hébergement sont à votre charge ; nous pouvons alterner avec des séances en visio pour les réduire.",
+  },
+  {
+    question: "Le premier rendez-vous est-il payant ?",
+    answer:
+      "Non. Le premier contact est gratuit et sans engagement.",
+  },
+];
 
 const serviceSchema = {
   "@context": "https://schema.org",
@@ -91,6 +125,9 @@ export default function Combien() {
             <div className="w-24 h-1 bg-gold mx-auto mb-8"></div>
             <p className="text-xl md:text-2xl font-serif italic text-navy-light leading-relaxed">
               Offrir le récit de votre vie à vos proches, c&apos;est leur transmettre un trésor.
+            </p>
+            <p className="text-lg md:text-xl text-navy leading-relaxed max-w-3xl mx-auto mt-8 text-left md:text-center">
+              Mon tarif est de <strong>55 € de l&apos;heure</strong>. Une séance compte 8 heures (1 h d&apos;entretien et 7 h d&apos;écriture), soit <strong>440 € par séance</strong>, réglée avant chaque entretien. Un récit ciblé revient à environ 4 400 €, une biographie complète à 6 600 € – 8 800 €, impression en plus.
             </p>
           </div>
         </div>
@@ -187,7 +224,6 @@ export default function Combien() {
               href="/contact"
               className="group relative bg-white p-8 rounded-2xl shadow-sm hover:shadow-2xl hover:-translate-y-2 hover:scale-[1.02] transition-all duration-300 flex flex-col h-full focus:outline-none focus-visible:ring-2 focus-visible:ring-gold focus-visible:ring-offset-2"
             >
-              <div className="text-gold mb-4 font-bold tracking-wide uppercase text-sm">Option Légère</div>
               <h3 className="text-2xl font-serif text-navy mb-4">Le récit ciblé</h3>
               <p className="text-navy-light mb-6 min-h-[3rem]">
                 Idéal pour raconter une période précise (enfance, guerre, rencontre) ou un événement marquant.
@@ -210,7 +246,6 @@ export default function Combien() {
               href="/contact"
               className="group relative bg-white p-8 rounded-2xl shadow-sm hover:shadow-2xl hover:-translate-y-2 hover:scale-[1.02] transition-all duration-300 flex flex-col h-full focus:outline-none focus-visible:ring-2 focus-visible:ring-gold focus-visible:ring-offset-2"
             >
-              <div className="text-gold mb-4 font-bold tracking-wide uppercase text-sm">Le Choix Classique</div>
               <h3 className="text-2xl font-serif text-navy mb-4">La biographie complète</h3>
               <p className="text-navy-light mb-6 min-h-[3rem]">
                 Le livre de toute une vie. De votre naissance à aujourd&apos;hui, une œuvre exhaustive et détaillée.
@@ -289,6 +324,8 @@ export default function Combien() {
           </div>
         </div>
       </section>
+
+      <FaqSection title="Questions sur les tarifs" items={FAQ_ITEMS} />
 
       {/* CTA Final : Sobre et Direct */}
       <section className="py-24 bg-navy relative overflow-hidden">

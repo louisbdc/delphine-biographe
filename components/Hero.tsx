@@ -19,9 +19,6 @@ export default function Hero() {
 
       <div className="container mx-auto px-6 relative z-20 flex flex-col md:flex-row items-center">
         <div className="md:w-3/5 text-left py-12 fade-in">
-          <span className="inline-block py-1 px-3 border border-navy rounded-full text-sm font-bold tracking-widest text-navy mb-4 bg-white/50 backdrop-blur">
-            BIOGRAPHE FAMILIALE
-          </span>
           <h1 className="text-5xl md:text-7xl font-dancing font-bold text-navy mb-6 leading-tight">
             Delphine de Lapeyrière,<br />
             <span className="italic text-gold">biographe familiale</span>

@@ -88,9 +88,6 @@ export default function ContactCard({ className = "" }: ContactCardProps) {
 
                 {/* En-tête de la section Contact */}
                 <div className="mb-10">
-                    <span className="text-gold font-bold tracking-widest uppercase text-xs mb-3 block">
-                        Commençons votre histoire
-                    </span>
                     <h2 className="text-4xl md:text-5xl font-serif text-navy mb-6">
                         Envoyez-moi un message
                     </h2>

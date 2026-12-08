@@ -43,9 +43,6 @@ export default function PourQuoi() {
 
         <div className="container mx-auto px-6 max-w-4xl relative z-10">
           <div className="text-center">
-            <span className="text-gold font-bold tracking-widest uppercase text-sm mb-6 block fade-in">
-              Le sens de la démarche
-            </span>
             <h1 className="text-5xl md:text-7xl font-serif text-navy mb-10 leading-tight fade-in">
               Pourquoi écrire sa biographie&nbsp;?
             </h1>
@@ -175,7 +172,6 @@ export default function PourQuoi() {
 
             <div className="relative z-10 grid md:grid-cols-2 gap-12 items-center">
               <div>
-                <span className="text-gold uppercase tracking-widest text-sm font-bold mb-4 block">Héritage</span>
                 <h3 className="text-3xl md:text-4xl font-serif font-bold text-white mb-6">
                   Un trésor inestimable
                 </h3>

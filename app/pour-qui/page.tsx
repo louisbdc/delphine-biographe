@@ -2,6 +2,7 @@ import Navigation from "@/components/Navigation";
 import Image from "next/image";
 import { Metadata } from "next";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import FaqSection, { type FaqItem } from "@/components/FaqSection";
 import RelatedLinks from "@/components/RelatedLinks";
 
 export const metadata: Metadata = {
@@ -23,6 +24,29 @@ export const metadata: Metadata = {
   },
 };
 
+const FAQ_ITEMS: FaqItem[] = [
+  {
+    question: "Comment offrir une biographie à ses parents ?",
+    answer:
+      "Contactez-moi pour un premier échange, gratuit et sans engagement. Je rencontre ensuite votre parent autour d'un café, ou en visio s'il habite loin de Paris, puis nous fixons des entretiens d'une heure, chez lui, à son rythme.",
+  },
+  {
+    question: "Combien coûte une biographie offerte ?",
+    answer:
+      "Mon tarif est de 55 € de l'heure, réglé séance par séance : environ 4 400 € pour un récit ciblé, 6 600 € à 8 800 € pour une biographie complète, hors impression.",
+  },
+  {
+    question: "Mon parent pourra-t-il relire son livre ?",
+    answer:
+      "Oui. Après chaque entretien, je lui soumets le texte : il valide, corrige, supprime ou ajoute ce qu'il souhaite. Je ne raconte que ce qu'il a bien voulu me confier.",
+  },
+  {
+    question: "Peut-on offrir un exemplaire à chaque membre de la famille ?",
+    answer:
+      "Oui. À la fin, vous commandez à l'imprimeur le nombre d'exemplaires que vous souhaitez, pour environ 17 € à 22 € par livre selon le nombre de pages.",
+  },
+];
+
 export default function PourQui() {
   return (
     <>
@@ -43,9 +67,6 @@ export default function PourQui() {
 
         <div className="container mx-auto px-6 max-w-4xl relative z-10">
           <div className="text-center">
-            <span className="text-gold font-bold tracking-widest uppercase text-sm mb-6 block fade-in">
-              Transmission & Mémoire
-            </span>
             <h1 className="text-5xl md:text-7xl font-serif text-navy mb-8 leading-tight fade-in">
               Offrir une biographie, pour qui&nbsp;?
             </h1>
@@ -65,11 +86,6 @@ export default function PourQui() {
 
             {/* Colonne Texte (7 cols) */}
             <div className="md:col-span-7 md:pr-12 order-2 md:order-1">
-              <div className="flex items-center gap-4 mb-8">
-                <span className="w-12 h-px bg-gold"></span>
-                <span className="text-gold font-bold uppercase tracking-widest text-sm">Les aînés</span>
-              </div>
-
               <div className="mb-8">
                 <h2 className="text-4xl font-serif text-navy mb-4">
                   Offrir une biographie à ses parents ou grands-parents
@@ -137,11 +153,6 @@ export default function PourQui() {
 
             {/* Colonne Texte (7 cols) */}
             <div className="md:col-span-7 md:pl-12">
-              <div className="flex items-center gap-4 mb-8">
-                <span className="w-12 h-px bg-sage"></span>
-                <span className="text-sage font-bold uppercase tracking-widest text-sm">Pour soi-même</span>
-              </div>
-
               <div className="mb-8">
                 <h2 className="text-4xl font-serif text-navy mb-4">
                   Un cadeau à se faire
@@ -176,10 +187,6 @@ export default function PourQui() {
       <section className="py-24 bg-white relative">
         <div className="container mx-auto px-6 max-w-4xl">
           <div className="text-center mb-12">
-            <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-gold/10 text-gold mb-6">
-              <span className="material-symbols-outlined text-lg">history</span>
-              <span className="font-bold text-sm uppercase tracking-wider">Archives & Mémoire</span>
-            </div>
             <h2 className="text-4xl md:text-5xl font-serif text-navy mb-4">
               Pour ne pas oublier
             </h2>
@@ -215,6 +222,8 @@ export default function PourQui() {
           </div>
         </div>
       </section>
+
+      <FaqSection title="Offrir une biographie : vos questions" items={FAQ_ITEMS} />
 
       {/* CTA Final */}
       <section className="py-24 bg-navy text-white text-center">

@@ -2,15 +2,16 @@
 
 Ses réponses débloquent la suite du référencement. Rien ici ne sera publié sans sa validation, et aucun chiffre ne sera inventé.
 
-## 1. Chiffres à harmoniser (aujourd'hui contradictoires sur le site)
+## 1. Chiffres harmonisés (à faire valider)
 
-Google et les IA (ChatGPT, Perplexity) reprennent ces chiffres : s'ils se contredisent, ils citent le mauvais, ou aucun.
+Arbitrage du 08/12/2026, aligné sur /combien, la page qu'elle a corrigée en dernier (19/11) :
+- Récit ciblé : **une dizaine de séances, ~4 400 €** (/comment disait « 2 à 6 entretiens »).
+- Biographie complète : **15 à 20 séances, 6 600 € à 8 800 €** (/comment disait « 10 à 20 »).
+- Paiement : **chaque séance réglée à l'avance**.
+- Prix affiché : **440 € la séance** (8 h × 55 €).
 
-1. **Récit ciblé** : /combien dit « environ 10 séances, ~4 400 € », /comment dit « 2 à 6 entretiens » (soit 880 à 2 640 €). Quelle est la bonne fourchette ?
-2. **Biographie complète** : /combien dit « 15 à 20 séances », /comment dit « 10 à 20 entretiens ». Laquelle garder ?
-3. **Paiement** : « réglé au fur et à mesure » ou « chaque séance réglée en avance » ? (Les deux apparaissent.)
-4. **Prix d'une séance** : peut-on écrire noir sur blanc « 440 € la séance (1 h d'entretien + 7 h d'écriture) » ?
-5. **Déplacements** : « dans toute la France » ou « sur demande » ? Sont-ils facturés, et comment ?
+1. Ces chiffres sont-ils justes ? Si non, les corriger sur /combien, /comment, /pour-qui, /contact et `public/llms.txt`.
+2. Déplacements : « dans toute la France » ou « sur demande » ? Facturés comment ?
 
 ## 2. Faits sur son parcours (pour /qui-suis-je)
 

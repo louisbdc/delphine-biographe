@@ -56,9 +56,6 @@ export default function Testimonial() {
 
         {/* En-tête de section */}
         <div className="text-center mb-12">
-          <span className="text-gold font-bold tracking-widest uppercase text-sm mb-4 block">
-            Vos retours
-          </span>
           <h2 className="text-3xl md:text-4xl font-serif text-white">
             Ce qu&apos;ils disent de notre aventure
           </h2>

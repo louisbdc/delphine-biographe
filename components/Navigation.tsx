@@ -32,7 +32,7 @@ export default function Navigation() {
           {/* Logo */}
           <a
             href="/"
-            className="hover:opacity-80 transition-opacity flex items-center gap-3"
+            className="hover:opacity-80 transition-opacity flex items-center gap-3 shrink-0"
             onClick={closeMenu}
           >
             <Image
@@ -42,13 +42,13 @@ export default function Navigation() {
               height={128}
               className="h-12 md:h-16 w-auto"
             />
-            <span className="text-xl md:text-3xl font-serif font-bold text-navy whitespace-nowrap">
+            <span className="text-xl md:text-3xl lg:hidden xl:inline font-serif font-bold text-navy whitespace-nowrap">
               Delphine, biographe
             </span>
           </a>
 
           {/* Desktop Menu */}
-          <ul className="hidden lg:flex gap-8 text-lg font-semibold text-navy-light">
+          <ul className="hidden lg:flex items-center gap-4 xl:gap-6 2xl:gap-8 text-base 2xl:text-lg font-semibold text-navy-light whitespace-nowrap">
             {menuItems.map((item) => (
               <li key={item.href}>
                 {item.isButton ? (

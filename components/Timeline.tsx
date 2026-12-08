@@ -6,7 +6,6 @@ import { useEffect, useMemo, useRef, useState } from "react";
 
 export type TimelineItem = {
   title: string;
-  tag?: string;
   headline?: string;
   body?: string;
   reverse?: boolean;
@@ -145,16 +144,8 @@ export default function Timeline({ items }: TimelineProps) {
                 : "md:col-start-3"
                 }`}>
                 <div className="rounded-3xl border border-navy/20 bg-cream p-6 shadow-lg backdrop-blur">
-                  {step.tag ? (
-                    <div
-                      className={`text-sm md:text-base uppercase tracking-[0.2em] ${isActive ? "text-gold" : "text-navy-light"
-                        }`}
-                    >
-                      {step.tag}
-                    </div>
-                  ) : null}
                   {step.headline ? (
-                    <h5 className="mt-2 text-lg md:text-xl font-serif font-semibold text-navy">
+                    <h5 className="text-lg md:text-xl font-serif font-semibold text-navy">
                       {step.headline}
                     </h5>
                   ) : null}
