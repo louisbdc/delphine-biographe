@@ -2,13 +2,14 @@ import Navigation from "@/components/Navigation";
 import Image from "next/image";
 import { Metadata } from "next";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import RelatedLinks from "@/components/RelatedLinks";
 
 export const metadata: Metadata = {
   title: "Offrir une biographie à ses parents ou grands-parents",
   description: "Offrir une biographie à ses parents ou grands-parents, ou l'écrire pour soi-même : la biographie s'adresse à toute personne souhaitant transmettre son histoire.",
   alternates: { canonical: "/pour-qui" },
   openGraph: {
-    title: "Pour qui une biographie ? Aînés, familles, projets personnels",
+    title: "Offrir une biographie à ses parents ou grands-parents",
     description: "Cadeau pour vos aînés, démarche personnelle ou simple envie de ne pas oublier : pour qui s'adresse une biographie familiale.",
     url: "/pour-qui",
     type: "article",
@@ -16,7 +17,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Pour qui une biographie ? Aînés, familles, projets personnels",
+    title: "Offrir une biographie à ses parents ou grands-parents",
     description: "Pour qui s'adresse une biographie familiale ?",
     images: ["/delphine_first_page.jpg"],
   },
@@ -46,7 +47,7 @@ export default function PourQui() {
               Transmission & Mémoire
             </span>
             <h1 className="text-5xl md:text-7xl font-serif text-navy mb-8 leading-tight fade-in">
-              Une biographie, pour qui ?
+              Offrir une biographie, pour qui&nbsp;?
             </h1>
             <div className="w-24 h-1 bg-gold mx-auto mb-8"></div>
             <p className="text-lg text-navy-light leading-relaxed max-w-3xl mx-auto">
@@ -71,7 +72,7 @@ export default function PourQui() {
 
               <div className="mb-8">
                 <h2 className="text-4xl font-serif text-navy mb-4">
-                  Un cadeau à offrir
+                  Offrir une biographie à ses parents ou grands-parents
                 </h2>
                 {/* Séparateur signature */}
                 <div className="w-16 h-0.5 bg-gold/50"></div>
@@ -230,6 +231,12 @@ export default function PourQui() {
           </a>
         </div>
       </section>
+          <RelatedLinks
+        links={[
+          { href: "/combien", label: "Le tarif d'un écrivain biographe" },
+          { href: "/pour-quoi-faire", label: "Pourquoi écrire sa biographie" },
+        ]}
+      />
     </>
   );
 }

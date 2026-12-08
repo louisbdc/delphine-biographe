@@ -4,7 +4,7 @@ import { Metadata } from "next";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 
 export const metadata: Metadata = {
-  title: "Contact biographe à Versailles",
+  title: { absolute: "Contacter Delphine de Lapeyrière, biographe familiale" },
   description: "Première discussion gratuite et sans engagement. Biographe à Versailles et en région parisienne, je peux me déplacer plus loin sur demande.",
   alternates: { canonical: "/contact" },
   openGraph: {
@@ -50,7 +50,7 @@ export default function ContactPage() {
       <div className="min-h-screen bg-cream flex items-center justify-center py-24 px-4 sm:px-6">
 
         {/* CONTENEUR PRINCIPAL : Plus large (max-w-6xl) pour donner de l'espace */}
-        <h1 className="sr-only">Contacter Delphine de Lapeyrière, biographe à Versailles et en région parisienne</h1>
+        <h1 className="sr-only">Contacter Delphine de Lapeyrière, biographe familiale</h1>
         <ContactCard className="w-full max-w-6xl min-h-[700px]" />
       </div>
     </>

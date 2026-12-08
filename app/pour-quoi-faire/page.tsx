@@ -2,6 +2,7 @@ import Navigation from "@/components/Navigation";
 import Image from "next/image";
 import { Metadata } from "next";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import RelatedLinks from "@/components/RelatedLinks";
 
 export const metadata: Metadata = {
   title: "Pourquoi écrire sa biographie ?",
@@ -46,7 +47,7 @@ export default function PourQuoi() {
               Le sens de la démarche
             </span>
             <h1 className="text-5xl md:text-7xl font-serif text-navy mb-10 leading-tight fade-in">
-              Pourquoi écrire son histoire ?
+              Pourquoi écrire sa biographie&nbsp;?
             </h1>
             <div className="w-24 h-1 bg-gold mx-auto mb-10"></div>
 
@@ -199,6 +200,12 @@ export default function PourQuoi() {
           </div>
         </div>
       </section>
+          <RelatedLinks
+        links={[
+          { href: "/pour-qui", label: "Offrir une biographie à ses parents" },
+          { href: "/comment", label: "Faire écrire sa biographie, étape par étape" },
+        ]}
+      />
     </>
   );
 }

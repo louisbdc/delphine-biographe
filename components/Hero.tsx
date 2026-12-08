@@ -24,7 +24,7 @@ export default function Hero() {
           </span>
           <h1 className="text-5xl md:text-7xl font-dancing font-bold text-navy mb-6 leading-tight">
             Delphine de Lapeyrière,<br />
-            <span className="italic text-gold">biographe</span>
+            <span className="italic text-gold">biographe familiale</span>
             <span className="block mt-3 text-2xl md:text-3xl font-serif font-normal text-navy-light">
               à Versailles et en région parisienne
             </span>

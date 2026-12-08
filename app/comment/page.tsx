@@ -3,10 +3,11 @@ import Timeline from "@/components/Timeline";
 import { Metadata } from "next";
 import Script from "next/script";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import RelatedLinks from "@/components/RelatedLinks";
 
 export const metadata: Metadata = {
-  title: "Écrire sa biographie avec un biographe : les étapes",
-  description: "Découvrez les étapes : du premier contact à l'impression de votre livre. Entretiens, écriture, validation et respect de votre parole.",
+  title: { absolute: "Faire écrire sa biographie : comment ça se passe ?" },
+  description: "Faire écrire sa biographie par une biographe : premier contact, entretiens, écriture, validation et impression de votre livre, étape par étape.",
   alternates: { canonical: "/comment" },
   openGraph: {
     title: "Méthodologie : les étapes de création de votre livre de vie",
@@ -117,7 +118,7 @@ export default function Comment() {
               Méthodologie
             </span>
             <h1 className="text-4xl sm:text-5xl md:text-7xl font-serif text-navy mb-8 leading-tight fade-in">
-              Comment se déroule l&apos;écriture de votre biographie&nbsp;?
+              Faire écrire sa biographie&nbsp;: comment ça se passe&nbsp;?
             </h1>
             <div className="w-24 h-1 bg-gold mx-auto mb-8"></div>
           </div>
@@ -222,6 +223,12 @@ export default function Comment() {
           </a>
         </div>
       </section>
+          <RelatedLinks
+        links={[
+          { href: "/combien", label: "Le tarif d'un écrivain biographe" },
+          { href: "/avis", label: "Les avis de celles et ceux que j'ai accompagnés" },
+        ]}
+      />
     </>
   );
 }

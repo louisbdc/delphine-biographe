@@ -22,7 +22,7 @@ export default function Services() {
             </div>
             <h3 className="text-2xl font-serif font-bold mb-4 text-navy">Pour qui ?</h3>
             <p className="text-lg text-gray-600 mb-4">
-              Toute vie vaut la peine d&apos;être racontée.
+              Offrir une biographie à un parent, ou l&apos;écrire pour soi : toute vie vaut la peine d&apos;être racontée.
             </p>
             <span className="text-gold font-bold flex items-center gap-2">
               En savoir plus{" "}
@@ -42,7 +42,7 @@ export default function Services() {
             </div>
             <h3 className="text-2xl font-serif font-bold mb-4 text-navy">Comment ?</h3>
             <p className="text-lg text-gray-600 mb-4">
-              Des entretiens à votre rythme, une écoute attentive, mon savoir-faire afin de créer un livre qui vous ressemble, vivant et fidèle à vos souvenirs.
+              Faire écrire sa biographie : des entretiens à votre rythme, une écoute attentive, mon savoir-faire afin de créer un livre qui vous ressemble, vivant et fidèle à vos souvenirs.
             </p>
             <span className="text-gold font-bold flex items-center gap-2">
               Voir la méthode{" "}
@@ -62,7 +62,7 @@ export default function Services() {
             </div>
             <h3 className="text-2xl font-serif font-bold mb-4 text-navy">Combien ?</h3>
             <p className="text-lg text-gray-600 mb-4">
-              Des tarifs clairs et adaptés à votre projet.
+              Le tarif d&apos;un écrivain biographe, clair et adapté à votre projet.
             </p>
             <span className="text-gold font-bold flex items-center gap-2">
               Consulter les tarifs{" "}

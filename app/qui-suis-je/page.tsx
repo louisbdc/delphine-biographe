@@ -3,9 +3,10 @@ import Image from "next/image";
 import { Metadata } from "next";
 import BiographyExcerpts from "@/components/BiographyExcerpts";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import RelatedLinks from "@/components/RelatedLinks";
 
 export const metadata: Metadata = {
-  title: "Qui suis-je ? Écrivain biographe à Versailles",
+  title: { absolute: "Qui suis-je ? Le parcours de Delphine de Lapeyrière" },
   description: "Découvrez mon parcours de femme de marin à biographe familiale. Une passion pour l'écoute et l'écriture au service de votre histoire.",
   alternates: { canonical: "/qui-suis-je" },
   openGraph: {
@@ -233,6 +234,12 @@ export default function QuiSuisJe() {
           </a>
         </div>
       </section>
+          <RelatedLinks
+        links={[
+          { href: "/comment", label: "Faire écrire sa biographie : comment ça se passe" },
+          { href: "/avis", label: "Les avis sur mon travail de biographe" },
+        ]}
+      />
     </>
   );
 }

@@ -1,6 +1,7 @@
 import Navigation from "@/components/Navigation";
 import { Metadata } from "next";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import RelatedLinks from "@/components/RelatedLinks";
 
 export const metadata: Metadata = {
   title: { absolute: "Tarif écrivain biographe : combien coûte une biographie ?" },
@@ -130,7 +131,7 @@ export default function Combien() {
             <div>
               <div className="mb-6">
                 <h2 className="text-4xl font-serif text-navy mb-4">
-                  Un fonctionnement simple,<br />
+                  Tarif horaire du biographe&nbsp;: un fonctionnement simple,<br />
                   <span className="text-gold italic">sans surprise.</span>
                 </h2>
                 {/* Séparateur signature */}
@@ -343,6 +344,12 @@ export default function Combien() {
           </div>
         </div>
       </section>
+          <RelatedLinks
+        links={[
+          { href: "/comment", label: "Faire écrire sa biographie : les étapes" },
+          { href: "/pour-qui", label: "Offrir une biographie à ses parents" },
+        ]}
+      />
     </>
   );
 }
