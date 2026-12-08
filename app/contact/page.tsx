@@ -47,12 +47,12 @@ export default function ContactPage() {
       />
       <Navigation />
 
-      <main className="min-h-screen bg-cream flex items-center justify-center py-24 px-4 sm:px-6">
+      <div className="min-h-screen bg-cream flex items-center justify-center py-24 px-4 sm:px-6">
 
         {/* CONTENEUR PRINCIPAL : Plus large (max-w-6xl) pour donner de l'espace */}
         <h1 className="sr-only">Contacter Delphine de Lapeyrière, biographe à Versailles et en région parisienne</h1>
         <ContactCard className="w-full max-w-6xl min-h-[700px]" />
-      </main>
+      </div>
     </>
   );
 }

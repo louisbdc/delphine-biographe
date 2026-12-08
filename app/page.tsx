@@ -3,7 +3,6 @@ import Hero from "@/components/Hero";
 import Introduction from "@/components/Introduction";
 import Services from "@/components/Services";
 import Testimonial from "@/components/Testimonial";
-import { testimonials } from "@/lib/data";
 import Contact from "@/components/Contact";
 
 export default function Home() {
@@ -111,17 +110,6 @@ export default function Home() {
                   "Récit de vie",
                   "Écriture de mémoires",
                 ],
-                "review": testimonials.map((t) => ({
-                  "@type": "Review",
-                  "reviewBody": t.text,
-                  "author": {
-                    "@type": "Person",
-                    "name": t.author,
-                  },
-                  "itemReviewed": {
-                    "@id": "https://www.biographedelphinedelapeyriere.fr/#business",
-                  },
-                })),
               },
             ],
           }),

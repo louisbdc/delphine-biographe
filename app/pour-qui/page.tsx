@@ -4,8 +4,8 @@ import { Metadata } from "next";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 
 export const metadata: Metadata = {
-  title: "Pour qui une biographie ?",
-  description: "Que ce soit pour offrir à vos grands-parents ou pour vous-même, la biographie s'adresse à toute personne souhaitant transmettre son histoire.",
+  title: "Offrir une biographie à ses parents ou grands-parents",
+  description: "Offrir une biographie à ses parents ou grands-parents, ou l'écrire pour soi-même : la biographie s'adresse à toute personne souhaitant transmettre son histoire.",
   alternates: { canonical: "/pour-qui" },
   openGraph: {
     title: "Pour qui une biographie ? Aînés, familles, projets personnels",

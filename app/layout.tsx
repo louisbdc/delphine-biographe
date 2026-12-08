@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     default: "Biographe familiale à Versailles | Delphine de Lapeyrière",
     template: "%s | Delphine de Lapeyrière",
   },
-  description: "Biographe familiale à Versailles et en région parisienne, j'écris le livre de votre vie : récits de vie, mémoires et transmission.",
+  description: "Écrivain biographe à Versailles et en région parisienne, j'écris le livre de votre vie : biographie familiale, récits de vie, mémoires.",
   authors: [{ name: "Delphine de Lapeyrière" }],
   creator: "Delphine de Lapeyrière",
   publisher: "Delphine de Lapeyrière",
@@ -83,11 +83,11 @@ export default function RootLayout({
   return (
     <html lang="fr" className="scroll-smooth">
       <head>
-        {/* Material Symbols for Icons */}
+        {/* Material Symbols : seules les icônes listées dans icon_names sont chargées. Toute nouvelle icône doit y être ajoutée (ordre alphabétique). */}
         {/* eslint-disable-next-line @next/next/no-page-custom-font */}
         <link
           rel="stylesheet"
-          href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&display=block"
+          href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=arrow_back,arrow_forward,auto_stories,card_giftcard,check_circle,child_care,close,diversity_3,edit_note,edit_square,euro,face_4,format_quote,groups,handshake,healing,hiking,history,history_edu,location_on,menu_book,payments,print,public,question_mark,schedule,school,sentiment_dissatisfied,timer,train&display=block"
         />
       </head>
       <body

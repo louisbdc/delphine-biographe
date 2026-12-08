@@ -5,7 +5,7 @@ import Script from "next/script";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 
 export const metadata: Metadata = {
-  title: "Écrire sa biographie : les étapes",
+  title: "Écrire sa biographie avec un biographe : les étapes",
   description: "Découvrez les étapes : du premier contact à l'impression de votre livre. Entretiens, écriture, validation et respect de votre parole.",
   alternates: { canonical: "/comment" },
   openGraph: {

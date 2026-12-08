@@ -3,11 +3,11 @@ import { Metadata } from "next";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 
 export const metadata: Metadata = {
-  title: "Tarifs d'une biographie familiale",
-  description: "Une tarification transparente à la séance (55€/h). Maîtrisez votre budget avec un paiement échelonné. Estimation pour un récit complet ou ciblé.",
+  title: { absolute: "Tarif écrivain biographe : combien coûte une biographie ?" },
+  description: "Tarif d'un écrivain biographe : 55 € de l'heure, payé séance par séance. Récit ciblé environ 4 400 €, biographie complète de 6 600 € à 8 800 €.",
   alternates: { canonical: "/combien" },
   openGraph: {
-    title: "Tarifs : combien coûte un récit de vie ?",
+    title: "Tarif écrivain biographe : combien coûte une biographie ?",
     description: "Tarification transparente à 55€/heure. Récit ciblé (~4 400 €) ou biographie complète (~6 600 € à 8 800 €). Paiement échelonné.",
     url: "/combien",
     type: "website",
@@ -15,7 +15,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Tarifs : combien coûte un récit de vie ?",
+    title: "Tarif écrivain biographe : combien coûte une biographie ?",
     description: "Tarification transparente à 55€/heure. Paiement échelonné, sans engagement.",
     images: ["/delphine_first_page.jpg"],
   },
@@ -111,7 +111,7 @@ export default function Combien() {
         <div className="container mx-auto px-6 max-w-4xl relative z-10">
           <div className="text-center">
             <h1 className="text-4xl md:text-6xl font-serif text-navy mb-8 leading-tight fade-in">
-              Combien coûte une biographie familiale&nbsp;?
+              Tarif d&apos;un écrivain biographe&nbsp;: combien coûte une biographie familiale&nbsp;?
             </h1>
             <div className="w-24 h-1 bg-gold mx-auto mb-8"></div>
             <p className="text-xl md:text-2xl font-serif italic text-navy-light leading-relaxed">

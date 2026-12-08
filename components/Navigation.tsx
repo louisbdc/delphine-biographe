@@ -21,7 +21,7 @@ export default function Navigation() {
     { href: '/pour-qui', label: 'Pour qui ?' },
     { href: '/comment', label: 'Comment ?' },
     { href: '/combien', label: 'Combien ?' },
-    { href: '/#avis', label: 'Avis' },
+    { href: '/avis', label: 'Avis' },
     { href: '/contact', label: 'Contact', isButton: true },
   ];
 

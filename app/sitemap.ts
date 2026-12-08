@@ -13,6 +13,7 @@ const ROUTES: RouteConfig[] = [
     { path: "/pour-qui", priority: 0.8, changeFrequency: "monthly" },
     { path: "/comment", priority: 0.8, changeFrequency: "monthly" },
     { path: "/combien", priority: 0.9, changeFrequency: "monthly" },
+    { path: "/avis", priority: 0.7, changeFrequency: "monthly" },
     { path: "/contact", priority: 0.7, changeFrequency: "yearly" },
 ];
 
