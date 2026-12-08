@@ -6,6 +6,9 @@ type RouteConfig = {
     changeFrequency: MetadataRoute.Sitemap[number]["changeFrequency"];
 };
 
+// Date de la dernière vraie modification du contenu : à mettre à jour à chaque refonte de texte.
+const LAST_MODIFIED = new Date("2026-12-08");
+
 const ROUTES: RouteConfig[] = [
     { path: "/", priority: 1.0, changeFrequency: "weekly" },
     { path: "/qui-suis-je", priority: 0.9, changeFrequency: "monthly" },
@@ -22,6 +25,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
     return ROUTES.map(({ path, priority, changeFrequency }) => ({
         url: path === "/" ? `${baseUrl}/` : `${baseUrl}${path}`,
+        lastModified: LAST_MODIFIED,
         changeFrequency,
         priority,
     }));

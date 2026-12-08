@@ -1,7 +1,6 @@
 import Navigation from "@/components/Navigation";
 import Timeline from "@/components/Timeline";
 import { Metadata } from "next";
-import Script from "next/script";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import RelatedLinks from "@/components/RelatedLinks";
 
@@ -32,8 +31,8 @@ const timelineSteps = [
     body: "Après un premier contact téléphonique, si vous habitez Paris ou sa proche banlieue, je vous propose une rencontre informelle autour d'un café. Nous faisons connaissance, je réponds à vos éventuelles questions et si vous souhaitez vous lancer dans cette aventure, nous prenons rendez-vous pour le premier entretien. Si vous habitez en dehors de Paris et de sa proche banlieue, la première rencontre pour faire connaissance se passera en visio. Nous aviserons ensemble pour la suite.",
     image: "/first_contact2.jpg",
     alt: "Rencontre autour d'un café pour discuter du projet de biographie",
-    width: 6000,
-    height: 4000,
+    width: 2000,
+    height: 1333,
   },
   {
     title: "Les entretiens",
@@ -92,15 +91,14 @@ const faqSchema = {
 export default function Comment() {
   return (
     <>
-      <Script
-        id="faq-schema"
+      <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
       />
       <BreadcrumbSchema
         items={[
           { name: "Accueil", url: "/" },
-          { name: "Comment ?", url: "/comment" },
+          { name: "Faire écrire sa biographie", url: "/comment" },
         ]}
       />
       <Navigation />

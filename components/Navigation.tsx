@@ -38,8 +38,8 @@ export default function Navigation() {
             <Image
               src="/logo.png"
               alt="Delphine de Lapeyrière - Biographe"
-              width={1024}
-              height={1024}
+              width={128}
+              height={128}
               className="h-12 md:h-16 w-auto"
             />
             <span className="text-xl md:text-3xl font-serif font-bold text-navy whitespace-nowrap">
@@ -111,8 +111,8 @@ export default function Navigation() {
               <Image
                 src="/logo.png"
                 alt="Delphine de Lapeyrière - Biographe"
-                width={1024}
-                height={1024}
+                width={128}
+                height={128}
                 className="h-12 w-auto"
               />
               <span className="text-xl font-serif font-bold text-navy">

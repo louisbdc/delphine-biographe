@@ -13,8 +13,8 @@ export default function Footer() {
               <Image
                 src="/logo.png"
                 alt="Delphine de Lapeyrière - Biographe"
-                width={1024}
-                height={1024}
+                width={128}
+                height={128}
                 className="h-12 md:h-16 w-auto"
               />
               <span className="text-xl md:text-2xl font-serif font-bold text-cream">
@@ -74,6 +74,14 @@ export default function Footer() {
               </li>
               <li>
                 <a
+                  href="/avis"
+                  className="hover:text-gold transition-colors underline-offset-4 hover:underline"
+                >
+                  Avis
+                </a>
+              </li>
+              <li>
+                <a
                   href="/contact"
                   className="hover:text-gold transition-colors underline-offset-4 hover:underline"
                 >
@@ -92,6 +100,16 @@ export default function Footer() {
               <p className="flex items-center gap-2">
                 <span className="material-symbols-outlined text-gold">location_on</span>
                 <span>Région parisienne</span>
+              </p>
+              <p>
+                <a href="tel:+33619426686" className="hover:text-gold transition-colors">
+                  06 19 42 66 86
+                </a>
+              </p>
+              <p>
+                <a href="mailto:delphine.biographe@gmail.com" className="hover:text-gold transition-colors break-all">
+                  delphine.biographe@gmail.com
+                </a>
               </p>
               <p>
                 <a

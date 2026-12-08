@@ -29,7 +29,7 @@ export default function PourQuoi() {
       <BreadcrumbSchema
         items={[
           { name: "Accueil", url: "/" },
-          { name: "Pourquoi ?", url: "/pour-quoi-faire" },
+          { name: "Pourquoi écrire sa biographie", url: "/pour-quoi-faire" },
         ]}
       />
       <Navigation />
@@ -114,6 +114,7 @@ export default function PourQuoi() {
                     src="/sea.jpg"
                     alt="Phare éclairant la mer"
                     fill
+                    sizes="(min-width: 768px) 40vw, 100vw"
                     className="object-cover"
                   />
                 </div>
@@ -189,7 +190,7 @@ export default function PourQuoi() {
                 </p>
                 <div className="text-center md:text-left">
                   <a
-                    href="/contact"
+                    href="/pour-qui"
                     className="inline-block bg-gold text-black font-bold py-4 px-8 rounded-full hover:bg-white transition-colors duration-300 shadow-lg"
                   >
                     Offrir ce cadeau

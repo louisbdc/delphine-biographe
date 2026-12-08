@@ -77,7 +77,7 @@ export default function ContactCard({ className = "" }: ContactCardProps) {
                             <p className="flex items-center gap-3 text-gold text-xs font-bold tracking-widest uppercase mb-2">
                                 <Phone className="w-4 h-4" /> Téléphone
                             </p>
-                            <p className="text-white/90 font-light text-lg">06 19 42 66 86</p>
+                            <a href="tel:+33619426686" className="text-white/90 font-light text-lg hover:text-gold transition-colors">06 19 42 66 86</a>
                         </div>
                     </div>
                 </div>

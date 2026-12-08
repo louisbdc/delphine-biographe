@@ -27,10 +27,23 @@ export const metadata: Metadata = {
 export default function QuiSuisJe() {
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "ProfilePage",
+            url: "https://www.biographedelphinedelapeyriere.fr/qui-suis-je",
+            inLanguage: "fr-FR",
+            isPartOf: { "@id": "https://www.biographedelphinedelapeyriere.fr/#website" },
+            mainEntity: { "@id": "https://www.biographedelphinedelapeyriere.fr/#person" },
+          }),
+        }}
+      />
       <BreadcrumbSchema
         items={[
           { name: "Accueil", url: "/" },
-          { name: "Qui suis-je ?", url: "/qui-suis-je" },
+          { name: "Delphine de Lapeyrière", url: "/qui-suis-je" },
         ]}
       />
       <Navigation />
@@ -69,6 +82,7 @@ export default function QuiSuisJe() {
                   src="/Delphine.jpg"
                   alt="Delphine de Lapeyrière - Biographe familiale"
                   fill
+                  sizes="(min-width: 768px) 40vw, 100vw"
                   className="object-cover object-left"
                   style={{ objectPosition: 'right 25%' }}
                   priority

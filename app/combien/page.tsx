@@ -24,65 +24,39 @@ export const metadata: Metadata = {
 
 const serviceSchema = {
   "@context": "https://schema.org",
-  "@graph": [
+  "@type": "Service",
+  "@id": "https://www.biographedelphinedelapeyriere.fr/combien#service",
+  name: "Écriture de biographie familiale",
+  serviceType: "Biographie familiale",
+  category: "Écriture biographique",
+  provider: { "@id": "https://www.biographedelphinedelapeyriere.fr/#business" },
+  areaServed: { "@type": "Country", name: "France" },
+  url: "https://www.biographedelphinedelapeyriere.fr/combien",
+  description:
+    "Écriture de votre biographie familiale par séances. Premier contact gratuit, tarif horaire de 55 €, paiement à la séance. Récit ciblé ou biographie complète. TVA non applicable.",
+  offers: [
     {
-      "@type": "ProfessionalService",
-      "@id": "https://www.biographedelphinedelapeyriere.fr/#business",
-      name: "Delphine de Lapeyrière, biographe familiale",
-      url: "https://www.biographedelphinedelapeyriere.fr",
+      "@type": "Offer",
+      name: "Tarif horaire",
+      priceCurrency: "EUR",
+      priceSpecification: { "@type": "UnitPriceSpecification", price: "55", priceCurrency: "EUR", unitCode: "HUR" },
+      availability: "https://schema.org/InStock",
     },
     {
-      "@type": "Service",
-      serviceType: "Biographie familiale",
-      category: "Écriture biographique",
-      inLanguage: "fr-FR",
-      provider: { "@id": "https://www.biographedelphinedelapeyriere.fr/#business" },
-      areaServed: [
-        { "@type": "City", name: "Versailles" },
-        { "@type": "City", name: "Paris" },
-        { "@type": "Country", name: "France" },
-      ],
-      description:
-        "Écriture de votre biographie familiale par séances. Premier contact gratuit, tarif horaire de 55€, paiement échelonné. Récit ciblé ou biographie complète.",
-      offers: [
-        {
-          "@type": "Offer",
-          name: "Tarif horaire",
-          priceCurrency: "EUR",
-          price: "55",
-          url: "https://www.biographedelphinedelapeyriere.fr/combien",
-          availability: "https://schema.org/InStock",
-        },
-        {
-          "@type": "Offer",
-          name: "Récit ciblé (Option Légère)",
-          description:
-            "Pour raconter une période précise (enfance, guerre, rencontre) ou un événement marquant.",
-          priceCurrency: "EUR",
-          price: "4400",
-          priceSpecification: {
-            "@type": "PriceSpecification",
-            price: "4400",
-            priceCurrency: "EUR",
-            valueAddedTaxIncluded: true,
-          },
-          url: "https://www.biographedelphinedelapeyriere.fr/combien",
-        },
-        {
-          "@type": "Offer",
-          name: "Biographie complète",
-          description:
-            "Le livre de toute une vie. De votre naissance à aujourd'hui, une œuvre exhaustive.",
-          priceCurrency: "EUR",
-          priceSpecification: {
-            "@type": "PriceSpecification",
-            minPrice: "6600",
-            maxPrice: "8800",
-            priceCurrency: "EUR",
-          },
-          url: "https://www.biographedelphinedelapeyriere.fr/combien",
-        },
-      ],
+      "@type": "Offer",
+      name: "Récit ciblé",
+      description: "Estimation : une période précise (enfance, guerre, rencontre) ou un événement marquant.",
+      priceCurrency: "EUR",
+      price: "4400",
+      availability: "https://schema.org/InStock",
+    },
+    {
+      "@type": "Offer",
+      name: "Biographie complète",
+      description: "Estimation : le livre de toute une vie, de la naissance à aujourd'hui.",
+      priceCurrency: "EUR",
+      priceSpecification: { "@type": "PriceSpecification", minPrice: "6600", maxPrice: "8800", priceCurrency: "EUR" },
+      availability: "https://schema.org/InStock",
     },
   ],
 };
@@ -97,7 +71,7 @@ export default function Combien() {
       <BreadcrumbSchema
         items={[
           { name: "Accueil", url: "/" },
-          { name: "Combien ?", url: "/combien" },
+          { name: "Tarif d'un écrivain biographe", url: "/combien" },
         ]}
       />
       <Navigation />

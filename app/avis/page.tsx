@@ -23,7 +23,7 @@ export default function Avis() {
       <BreadcrumbSchema
         items={[
           { name: "Accueil", url: "/" },
-          { name: "Avis", url: "/avis" },
+          { name: "Avis sur mon travail de biographe", url: "/avis" },
         ]}
       />
       <Navigation />

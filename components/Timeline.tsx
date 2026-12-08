@@ -113,6 +113,7 @@ export default function Timeline({ items }: TimelineProps) {
                       src={step.image}
                       alt={step.alt || step.title}
                       width={step.width || 800}
+                      sizes="(min-width: 768px) 45vw, 100vw"
                       height={step.height || 600}
                       className="w-full rounded-2xl shadow-lg h-auto"
                     />

@@ -143,6 +143,9 @@ export default function Testimonial() {
           <p className="text-sm text-white/40 italic">
             * Survolez les témoignages pour mettre la lecture en pause.
           </p>
+          <a href="/avis" className="inline-block mt-6 text-gold font-bold underline underline-offset-4 hover:text-white">
+            Lire tous les avis sur mon travail de biographe
+          </a>
         </div>
 
       </div>

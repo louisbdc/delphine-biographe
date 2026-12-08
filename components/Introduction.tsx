@@ -12,6 +12,7 @@ export default function Introduction() {
               src="/delphine_first_page.jpg"
               alt="Bibliothèque personnelle - Organisation de souvenirs et mémoires"
               width={800}
+              sizes="(min-width: 768px) 45vw, 100vw"
               height={600}
               className="relative z-10 rounded-2xl shadow-2xl w-full"
             />
@@ -42,6 +43,11 @@ export default function Introduction() {
                 </span>
                 Vous êtes parents, peut-être même déjà grands-parents, ce sera un beau
                 témoignage que vous offrirez à votre famille.
+              </p>
+              <p>
+                <a href="/qui-suis-je" className="text-gold font-bold underline underline-offset-4 hover:text-navy">
+                  Découvrir mon parcours
+                </a>
               </p>
             </div>
           </div>

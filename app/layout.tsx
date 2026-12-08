@@ -5,6 +5,7 @@ import "./globals.css";
 import AccessibilityControls from "@/components/AccessibilityControls";
 import Footer from "@/components/Footer";
 import { Analytics } from "@vercel/analytics/react";
+import { siteGraph } from "@/lib/schema";
 
 const playfair = Playfair_Display({
   subsets: ["latin"],
@@ -70,9 +71,6 @@ export const metadata: Metadata = {
       "max-snippet": -1,
     },
   },
-  icons: {
-    icon: "/logo.png",
-  },
 };
 
 export default function RootLayout({
@@ -83,6 +81,11 @@ export default function RootLayout({
   return (
     <html lang="fr" className="scroll-smooth">
       <head>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(siteGraph) }}
+        />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="" />
         {/* Material Symbols : seules les icônes listées dans icon_names sont chargées. Toute nouvelle icône doit y être ajoutée (ordre alphabétique). */}
         {/* eslint-disable-next-line @next/next/no-page-custom-font */}
         <link
@@ -99,6 +102,7 @@ export default function RootLayout({
             <MapPin className="w-4 h-4 text-red-500 fill-red-500" />
             Basée en région parisienne, je me déplace dans toute la France
           </span>
+          <a href="tel:+33619426686" className="font-semibold hover:text-gold transition-colors">06 19 42 66 86</a>
           <AccessibilityControls />
         </div>
         <main className="flex-1">

@@ -29,7 +29,7 @@ export default function PourQui() {
       <BreadcrumbSchema
         items={[
           { name: "Accueil", url: "/" },
-          { name: "Pour qui ?", url: "/pour-qui" },
+          { name: "Offrir une biographie", url: "/pour-qui" },
         ]}
       />
       <Navigation />
@@ -107,6 +107,7 @@ export default function PourQui() {
                   src="/present_to_offer.jpg"
                   alt="Un cadeau à offrir"
                   fill
+                  sizes="(min-width: 768px) 40vw, 100vw"
                   className="object-cover"
                 />
               </div>
@@ -128,6 +129,7 @@ export default function PourQui() {
                   src="/Gift_to_make_yourself.jpg"
                   alt="Un cadeau à se faire"
                   fill
+                  sizes="(min-width: 768px) 40vw, 100vw"
                   className="object-cover"
                 />
               </div>
@@ -205,6 +207,7 @@ export default function PourQui() {
                   src="/to_not_forget.jpg"
                   alt="Lettres et souvenirs"
                   fill
+                  sizes="(min-width: 768px) 40vw, 100vw"
                   className="object-cover"
                 />
               </div>

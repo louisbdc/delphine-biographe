@@ -7,7 +7,7 @@ Sources : Search Console (déc. 2026) et suggestions Google.
 |---|---|---|
 | `/` | biographe familiale (Versailles) | écrivain biographe privé, région parisienne |
 | `/qui-suis-je` | Delphine de Lapeyrière | parcours, formation Plume Académie |
-| `/pour-quoi-faire` | pourquoi écrire sa biographie | pourquoi écrire sa vie, transmettre son histoire |
+| `/pour-quoi-faire` | pourquoi écrire sa biographie | pourquoi écrire sa vie |
 | `/pour-qui` | offrir une biographie | biographie cadeau, parents, grands-parents |
 | `/comment` | faire écrire sa biographie | déroulement, entretiens, étapes |
 | `/combien` | tarif écrivain biographe | tarif biographe, tarif horaire, prix d'une biographie |
