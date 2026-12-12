@@ -69,7 +69,7 @@ export default function Footer() {
                   href="/combien"
                   className="hover:text-gold transition-colors underline-offset-4 hover:underline"
                 >
-                  Combien ?
+                  Tarifs
                 </a>
               </li>
               <li>

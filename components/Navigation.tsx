@@ -20,7 +20,7 @@ export default function Navigation() {
     { href: '/pour-quoi-faire', label: 'Pourquoi ?' },
     { href: '/pour-qui', label: 'Pour qui ?' },
     { href: '/comment', label: 'Comment ?' },
-    { href: '/combien', label: 'Combien ?' },
+    { href: '/combien', label: 'Tarifs' },
     { href: '/avis', label: 'Avis' },
     { href: '/contact', label: 'Contact', isButton: true },
   ];

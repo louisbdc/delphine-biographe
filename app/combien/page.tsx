@@ -5,11 +5,11 @@ import FaqSection, { type FaqItem } from "@/components/FaqSection";
 import RelatedLinks from "@/components/RelatedLinks";
 
 export const metadata: Metadata = {
-  title: { absolute: "Tarif écrivain biographe : combien coûte une biographie ?" },
+  title: { absolute: "Tarif écrivain biographe : prix d'une biographie (55 €/h)" },
   description: "Tarif d'un écrivain biographe : 55 € de l'heure, payé séance par séance. Récit ciblé environ 4 400 €, biographie complète de 6 600 € à 8 800 €.",
   alternates: { canonical: "/combien" },
   openGraph: {
-    title: "Tarif écrivain biographe : combien coûte une biographie ?",
+    title: "Tarif écrivain biographe : prix d'une biographie (55 €/h)",
     description: "Tarification transparente à 55€/heure. Récit ciblé (~4 400 €) ou biographie complète (~6 600 € à 8 800 €). Paiement échelonné.",
     url: "/combien",
     type: "website",
@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Tarif écrivain biographe : combien coûte une biographie ?",
+    title: "Tarif écrivain biographe : prix d'une biographie (55 €/h)",
     description: "Tarification transparente à 55€/heure. Paiement échelonné, sans engagement.",
     images: ["/delphine_first_page.jpg"],
   },
@@ -50,11 +50,34 @@ const FAQ_ITEMS: FaqItem[] = [
       "Je suis basée dans les Yvelines et je me déplace dans toute la France. En dehors de la région parisienne, les frais de transport et éventuellement d'hébergement sont à votre charge ; nous pouvons alterner avec des séances en visio pour les réduire.",
   },
   {
+    question: "Quel est le tarif d'un écrivain privé ?",
+    answer:
+      "Écrivain privé, écrivain biographe ou biographe familial désignent le même métier : écrire le livre de votre vie à partir de vos souvenirs. Mon tarif est de 55 € de l'heure, soit 440 € par séance de 8 heures. Selon les professionnels, le prix est calculé à l'heure, à la page ou au forfait : pour comparer, regardez toujours ce que comprend le prix (entretiens, écriture, relectures, mise en page, impression).",
+  },
+  {
+    question: "Pourquoi un tarif à la séance plutôt qu'un forfait ?",
+    answer:
+      "Parce que personne ne sait à l'avance combien de souvenirs vont remonter. Avec un tarif à la séance, vous ne payez que le travail réellement fait, vous gardez la main sur la longueur du livre et vous pouvez arrêter à tout moment.",
+  },
+  {
     question: "Le premier rendez-vous est-il payant ?",
     answer:
       "Non. Le premier contact est gratuit et sans engagement.",
   },
 ];
+
+const HOURLY_RATE = 55;
+const HOURS_PER_SESSION = 8;
+const SESSION_PRICE = HOURLY_RATE * HOURS_PER_SESSION;
+
+const PRICE_ROWS = [
+  { sessions: 5, project: "Un épisode ou un souvenir précis" },
+  { sessions: 10, project: "Récit ciblé sur une période de vie" },
+  { sessions: 15, project: "Biographie complète" },
+  { sessions: 20, project: "Biographie complète et détaillée" },
+];
+
+const formatEuro = (value: number) => `${value.toLocaleString("fr-FR")} €`;
 
 const serviceSchema = {
   "@context": "https://schema.org",
@@ -263,6 +286,66 @@ export default function Combien() {
               </div>
             </a>
           </div>
+        </div>
+      </section>
+
+      {/* Grille de prix par nombre de séances */}
+      <section className="py-20 bg-white">
+        <div className="container mx-auto px-6 max-w-3xl">
+          <div className="text-center mb-10">
+            <h2 className="text-3xl md:text-4xl font-serif text-navy mb-4">Prix d&apos;une biographie selon le nombre de séances</h2>
+            <div className="w-16 h-0.5 bg-gold/50 mx-auto mb-6"></div>
+            <p className="text-navy-light text-lg">
+              Chaque séance compte 8 heures à 55 €&nbsp;: 1 heure d&apos;entretien et 7 heures d&apos;écriture. Le prix total dépend donc simplement du nombre d&apos;entretiens.
+            </p>
+          </div>
+          <div className="overflow-x-auto rounded-2xl border border-gold/20 shadow-sm">
+            <table className="w-full text-left text-navy">
+              <caption className="sr-only">Tarif de la biographie selon le nombre de séances, hors impression</caption>
+              <thead className="bg-navy text-white">
+                <tr>
+                  <th scope="col" className="px-6 py-4 font-serif">Nombre de séances</th>
+                  <th scope="col" className="px-6 py-4 font-serif">Type de projet</th>
+                  <th scope="col" className="px-6 py-4 font-serif text-right">Prix (hors impression)</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-gold/10 bg-cream/40">
+                {PRICE_ROWS.map((row) => (
+                  <tr key={row.sessions}>
+                    <td className="px-6 py-4 font-semibold">{row.sessions} séances</td>
+                    <td className="px-6 py-4 text-navy-light">{row.project}</td>
+                    <td className="px-6 py-4 text-right font-bold whitespace-nowrap">{formatEuro(row.sessions * SESSION_PRICE)}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="text-sm text-navy-light mt-4 text-center">TVA non applicable. Impression et déplacements hors région parisienne en plus.</p>
+        </div>
+      </section>
+
+      {/* Comparer les tarifs des biographes */}
+      <section className="py-20 bg-cream">
+        <div className="container mx-auto px-6 max-w-4xl">
+          <h2 className="text-3xl md:text-4xl font-serif text-navy mb-4 text-center">Tarifs des écrivains biographes&nbsp;: comment comparer&nbsp;?</h2>
+          <div className="w-16 h-0.5 bg-gold/50 mx-auto mb-10"></div>
+          <div className="grid md:grid-cols-3 gap-6">
+            <div className="bg-white p-6 rounded-2xl shadow-sm">
+              <h3 className="text-xl font-serif font-bold text-navy mb-3">À l&apos;heure</h3>
+              <p className="text-navy-light leading-relaxed">C&apos;est mon choix&nbsp;: vous payez le temps réellement passé, séance par séance, sans engagement sur la durée totale.</p>
+            </div>
+            <div className="bg-white p-6 rounded-2xl shadow-sm">
+              <h3 className="text-xl font-serif font-bold text-navy mb-3">À la page</h3>
+              <p className="text-navy-light leading-relaxed">Le prix suit la longueur du livre. Vérifiez ce qu&apos;on appelle une «&nbsp;page&nbsp;» et si les entretiens sont comptés en plus.</p>
+            </div>
+            <div className="bg-white p-6 rounded-2xl shadow-sm">
+              <h3 className="text-xl font-serif font-bold text-navy mb-3">Au forfait</h3>
+              <p className="text-navy-light leading-relaxed">Un prix fixé d&apos;avance. Demandez combien d&apos;entretiens et de relectures il comprend, et ce qui se passe s&apos;il en faut davantage.</p>
+            </div>
+          </div>
+          <p className="text-lg text-navy-light leading-relaxed mt-10">
+            Quel que soit le mode de calcul, comparez ce que comprend le prix d&apos;une biographie&nbsp;: le nombre d&apos;entretiens, l&apos;écriture, les relectures avec vous, la mise en page et l&apos;impression. Chez moi, tout est compris dans le tarif horaire, sauf l&apos;impression, réglée directement à l&apos;imprimeur.
+          </p>
         </div>
       </section>
 

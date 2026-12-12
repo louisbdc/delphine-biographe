@@ -60,7 +60,7 @@ export default function Services() {
                 euro
               </span>
             </div>
-            <h3 className="text-2xl font-serif font-bold mb-4 text-navy">Combien ?</h3>
+            <h3 className="text-2xl font-serif font-bold mb-4 text-navy">Tarifs</h3>
             <p className="text-lg text-gray-600 mb-4">
               Le tarif d&apos;un écrivain biographe, clair et adapté à votre projet.
             </p>
