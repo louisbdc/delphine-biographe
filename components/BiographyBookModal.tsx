@@ -168,7 +168,6 @@ export default function BiographyBookModal({ excerpt, onClose }: Props) {
               <h2 className="text-2xl md:text-3xl font-serif font-bold text-black mb-6 leading-tight">
                 {excerpt.title}
               </h2>
-              <div className="w-16 h-0.5 bg-gold/50 mx-auto mb-6"></div>
               <p className="text-sm italic text-black/70">
                 Tournez la page →
               </p>
@@ -194,7 +193,6 @@ export default function BiographyBookModal({ excerpt, onClose }: Props) {
               <p className="text-lg font-serif italic text-black mb-6">
                 Fin de l&apos;extrait.
               </p>
-              <div className="w-12 h-0.5 bg-gold/50 mx-auto mb-6"></div>
               <p className="text-sm text-black/70 leading-relaxed">
                 Chaque biographie est unique,
                 <br />

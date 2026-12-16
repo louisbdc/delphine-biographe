@@ -68,7 +68,6 @@ export default function BiographyExcerpts() {
             <h2 className="text-3xl md:text-4xl font-serif font-bold text-navy mb-6">
               Quelques extraits de biographies
             </h2>
-            <div className="w-16 h-0.5 bg-gold/50 mx-auto mb-6"></div>
             <p className="text-lg text-navy-light italic max-w-2xl mx-auto">
               Cliquez sur un extrait pour l&apos;ouvrir comme un livre.
             </p>
@@ -91,7 +90,6 @@ export default function BiographyExcerpts() {
                 <h3 className="text-2xl font-serif font-bold text-navy mb-3">
                   {excerpt.title}
                 </h3>
-                <div className="w-12 h-0.5 bg-gold/50 mb-5"></div>
                 <p lang="fr" className="text-navy-light italic leading-relaxed flex-1 mb-6 text-justify hyphens-auto">
                   {excerpt.teaser}
                 </p>

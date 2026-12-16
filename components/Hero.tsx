@@ -35,7 +35,7 @@ export default function Hero() {
               className="bg-white text-navy text-xl px-8 py-4 rounded-xl shadow-xl hover:bg-gray-50 transition-all text-center flex items-center justify-center gap-2 font-semibold"
             >
               <span className="material-symbols-outlined">auto_stories</span>
-              Découvrir
+              Découvrir ma démarche
             </a>
             <a
               href="#contact"

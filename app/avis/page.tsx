@@ -33,7 +33,6 @@ export default function Avis() {
           <h1 className="text-5xl md:text-7xl font-serif text-navy mb-8 leading-tight fade-in">
             Avis&nbsp;: ils m&apos;ont confié leur histoire
           </h1>
-          <div className="w-24 h-1 bg-gold mx-auto mb-8"></div>
           <p className="text-lg text-navy-light leading-relaxed max-w-3xl mx-auto">
             Les personnes que j&apos;ai accompagnées, et les proches qui ont lu leur livre, racontent ici ce que ce travail
             leur a apporté.
@@ -48,7 +47,7 @@ export default function Avis() {
               <blockquote className="text-lg md:text-xl font-serif italic text-navy leading-relaxed">
                 « {t.text} »
               </blockquote>
-              <figcaption className="mt-6 text-gold font-bold tracking-wide">{t.author}</figcaption>
+              <figcaption className="mt-6 text-gold font-bold">{t.author}</figcaption>
             </figure>
           ))}
         </div>

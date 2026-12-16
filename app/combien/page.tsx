@@ -135,17 +135,12 @@ export default function Combien() {
 
       {/* Hero Section : Portrait Élégant */}
       <section className="relative py-24 bg-cream overflow-hidden">
-        {/* Décoration d'arrière-plan */}
-        <div className="absolute top-0 right-0 w-full h-full opacity-10 pointer-events-none">
-          <div className="absolute right-[-10%] top-[-10%] w-[50vw] h-[50vw] bg-gold/20 rounded-full blur-[100px]"></div>
-        </div>
 
         <div className="container mx-auto px-6 max-w-4xl relative z-10">
           <div className="text-center">
             <h1 className="text-4xl md:text-6xl font-serif text-navy mb-8 leading-tight fade-in">
               Tarif d&apos;un écrivain biographe&nbsp;: combien coûte une biographie familiale&nbsp;?
             </h1>
-            <div className="w-24 h-1 bg-gold mx-auto mb-8"></div>
             <p className="text-xl md:text-2xl font-serif italic text-navy-light leading-relaxed">
               Offrir le récit de votre vie à vos proches, c&apos;est leur transmettre un trésor.
             </p>
@@ -168,8 +163,6 @@ export default function Combien() {
                   Tarif horaire du biographe&nbsp;: un fonctionnement simple,<br />
                   <span className="text-gold italic">sans surprise.</span>
                 </h2>
-                {/* Séparateur signature */}
-                <div className="w-16 h-0.5 bg-gold/50"></div>
               </div>
               <p className="text-lg text-navy-light mb-6 leading-relaxed">
                 Parce que chaque histoire est unique, il est difficile de fixer un prix global à l&apos;avance.{" "}
@@ -201,7 +194,6 @@ export default function Combien() {
 
             {/* La Carte Tarifaire (Design Ticket/Carte) */}
             <div className="relative">
-              <div className="absolute inset-0 bg-gold blur-2xl opacity-20 rounded-full"></div>
               <div className="relative bg-navy text-white p-10 rounded-3xl shadow-2xl text-center border border-white/10">
                 <h3 className="text-2xl font-serif mb-2 text-cream">Le tarif horaire</h3>
                 <div className="flex justify-center items-baseline gap-2 my-6">
@@ -236,8 +228,6 @@ export default function Combien() {
         <div className="container mx-auto px-6 max-w-5xl">
           <div className="text-center mb-16">
             <h2 className="text-3xl md:text-4xl font-serif text-navy mb-4">Quel budget prévoir au total ?</h2>
-            {/* Séparateur signature */}
-            <div className="w-16 h-0.5 bg-gold/50 mx-auto mb-6"></div>
             <p className="text-navy-light text-lg">Voici deux exemples fréquents pour vous aider à estimer votre projet.</p>
           </div>
 
@@ -294,7 +284,6 @@ export default function Combien() {
         <div className="container mx-auto px-6 max-w-3xl">
           <div className="text-center mb-10">
             <h2 className="text-3xl md:text-4xl font-serif text-navy mb-4">Prix d&apos;une biographie selon le nombre de séances</h2>
-            <div className="w-16 h-0.5 bg-gold/50 mx-auto mb-6"></div>
             <p className="text-navy-light text-lg">
               Chaque séance compte 8 heures à 55 €&nbsp;: 1 heure d&apos;entretien et 7 heures d&apos;écriture. Le prix total dépend donc simplement du nombre d&apos;entretiens.
             </p>
@@ -328,7 +317,6 @@ export default function Combien() {
       <section className="py-20 bg-cream">
         <div className="container mx-auto px-6 max-w-4xl">
           <h2 className="text-3xl md:text-4xl font-serif text-navy mb-4 text-center">Tarifs des écrivains biographes&nbsp;: comment comparer&nbsp;?</h2>
-          <div className="w-16 h-0.5 bg-gold/50 mx-auto mb-10"></div>
           <div className="grid md:grid-cols-3 gap-6">
             <div className="bg-white p-6 rounded-2xl shadow-sm">
               <h3 className="text-xl font-serif font-bold text-navy mb-3">À l&apos;heure</h3>
@@ -354,8 +342,6 @@ export default function Combien() {
         <div className="container mx-auto px-6 max-w-5xl">
           <div className="text-center mb-12">
             <h2 className="text-3xl font-serif text-navy mb-4">Les coûts annexes à prévoir</h2>
-            {/* Séparateur signature */}
-            <div className="w-16 h-0.5 bg-gold/50 mx-auto"></div>
           </div>
 
           <div className="grid md:grid-cols-2 gap-12">
@@ -412,8 +398,6 @@ export default function Combien() {
 
       {/* CTA Final : Sobre et Direct */}
       <section className="py-24 bg-navy relative overflow-hidden">
-        {/* Élément décoratif d'arrière-plan */}
-        <div className="absolute top-0 right-0 w-64 h-64 bg-gold rounded-full mix-blend-overlay filter blur-3xl opacity-20 transform translate-x-1/2 -translate-y-1/2"></div>
 
         <div className="container mx-auto px-6 max-w-3xl text-center relative z-10">
           <h2 className="text-4xl font-serif text-white mb-6">

@@ -60,17 +60,12 @@ export default function PourQui() {
 
       {/* Hero Section : Portrait Élégant */}
       <section className="relative py-24 bg-cream overflow-hidden">
-        {/* Décoration d'arrière-plan */}
-        <div className="absolute top-0 right-0 w-full h-full opacity-10 pointer-events-none">
-          <div className="absolute right-[-10%] top-[-10%] w-[50vw] h-[50vw] bg-gold/20 rounded-full blur-[100px]"></div>
-        </div>
 
         <div className="container mx-auto px-6 max-w-4xl relative z-10">
           <div className="text-center">
             <h1 className="text-5xl md:text-7xl font-serif text-navy mb-8 leading-tight fade-in">
               Offrir une biographie, pour qui&nbsp;?
             </h1>
-            <div className="w-24 h-1 bg-gold mx-auto mb-8"></div>
             <p className="text-lg text-navy-light leading-relaxed max-w-3xl mx-auto">
               La biographie familiale s&apos;adresse à tous ceux qui souhaitent préserver et transmettre leurs souvenirs,
               qu&apos;il s&apos;agisse d&apos;un cadeau à offrir, d&apos;un cadeau à se faire, ou d&apos;une manière de ne pas oublier.
@@ -90,8 +85,6 @@ export default function PourQui() {
                 <h2 className="text-4xl font-serif text-navy mb-4">
                   Offrir une biographie à ses parents ou grands-parents
                 </h2>
-                {/* Séparateur signature */}
-                <div className="w-16 h-0.5 bg-gold/50"></div>
               </div>
 
               <div className="text-lg text-navy-light space-y-6 leading-relaxed">
@@ -157,7 +150,6 @@ export default function PourQui() {
                 <h2 className="text-4xl font-serif text-navy mb-4">
                   Un cadeau à se faire
                 </h2>
-                {/* Séparateur signature */}
                 <div className="w-16 h-0.5 bg-sage/50"></div>
               </div>
 
@@ -190,8 +182,6 @@ export default function PourQui() {
             <h2 className="text-4xl md:text-5xl font-serif text-navy mb-4">
               Pour ne pas oublier
             </h2>
-            {/* Séparateur signature */}
-            <div className="w-16 h-0.5 bg-gold/50 mx-auto mb-8"></div>
           </div>
 
           <div className="bg-cream-dark rounded-3xl p-8 md:p-12 shadow-xl border border-gray-100 relative">

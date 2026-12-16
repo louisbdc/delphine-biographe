@@ -50,10 +50,6 @@ export default function QuiSuisJe() {
 
       {/* Hero Section : Portrait Élégant */}
       <section className="relative py-24 bg-cream overflow-hidden">
-        {/* Décoration d'arrière-plan */}
-        <div className="absolute top-0 right-0 w-full h-full opacity-10 pointer-events-none">
-          <div className="absolute right-[-10%] top-[-10%] w-[50vw] h-[50vw] bg-gold/20 rounded-full blur-[100px]"></div>
-        </div>
 
         <div className="container mx-auto px-6 max-w-6xl relative z-10">
           <div className="grid md:grid-cols-12 gap-12 items-center">
@@ -62,7 +58,6 @@ export default function QuiSuisJe() {
               <h1 className="text-5xl md:text-7xl font-serif text-navy mb-8 leading-tight fade-in">
                 Qui suis-je ?
               </h1>
-              <div className="w-24 h-1 bg-gold mb-8"></div>
               <p className="text-2xl md:text-3xl font-serif text-navy mb-6 font-light">
                 Je m&apos;appelle <span className="font-bold italic text-gold">Delphine de Lapeyrière</span>.
               </p>
@@ -101,7 +96,6 @@ export default function QuiSuisJe() {
                 <span className="material-symbols-outlined text-4xl">menu_book</span>
               </div>
               <h2 className="text-3xl font-serif font-bold text-navy mb-4">Dévoreuse de livres</h2>
-              {/* Séparateur signature */}
               <div className="w-16 h-0.5 bg-sage/50 my-4"></div>
             </div>
 
@@ -142,8 +136,6 @@ export default function QuiSuisJe() {
                 <span className="material-symbols-outlined text-4xl">public</span>
               </div>
               <h2 className="text-3xl font-serif font-bold text-white mb-4">Femme de marin</h2>
-              {/* Séparateur signature */}
-              <div className="w-16 h-0.5 bg-gold/50 my-4"></div>
             </div>
 
             {/* Colonne Récit */}
@@ -184,8 +176,6 @@ export default function QuiSuisJe() {
                 Plume d&apos;un recueil unique<br />
                 <span className="text-lg font-sans font-normal text-navy-light block mt-2">pour des personnes uniques</span>
               </h2>
-              {/* Séparateur signature */}
-              <div className="w-16 h-0.5 bg-gold/50 my-4"></div>
             </div>
 
             {/* Colonne Récit */}

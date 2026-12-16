@@ -6,7 +6,6 @@ export default function Services() {
           <h2 className="text-4xl font-serif font-bold text-navy mb-4">
             Comment puis-je vous aider ?
           </h2>
-          <div className="w-24 h-1 bg-gold mx-auto"></div>
         </div>
 
         <div className="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">

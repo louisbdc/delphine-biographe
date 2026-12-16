@@ -1,4 +1,3 @@
-import Link from "next/link";
 import type { Metadata } from "next";
 import Image from "next/image";
 import { notFound } from "next/navigation";
@@ -46,7 +45,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 // Styles du corps d'article : le contenu vient de lib/articles.tsx en JSX brut.
 const PROSE =
-  "space-y-6 text-lg text-navy-light leading-relaxed [&_h2]:text-3xl [&_h2]:font-serif [&_h2]:font-bold [&_h2]:text-navy [&_h2]:pt-6 [&_ul]:list-disc [&_ol]:list-decimal [&_ul]:pl-6 [&_ol]:pl-6 [&_li]:mb-2 [&_strong]:text-navy";
+  "space-y-6 text-lg text-navy-light leading-relaxed [&_h2]:text-3xl [&_h2]:font-serif [&_h2]:font-bold [&_h2]:text-navy [&_h2]:pt-6 [&_ul]:list-disc [&_ol]:list-decimal [&_ul]:pl-6 [&_ol]:pl-6 [&_li]:mb-2 [&_li]:text-xl [&_strong]:text-navy";
 
 export default async function ArticlePage({ params }: Props) {
   const article = getArticle((await params).slug);
@@ -83,9 +82,6 @@ export default async function ArticlePage({ params }: Props) {
       <article>
         <header className="py-20 bg-cream">
           <div className="container mx-auto px-6 max-w-3xl text-center">
-            <p className="text-gold font-semibold mb-4">
-              <Link href="/conseils" className="hover:underline">Conseils</Link>
-            </p>
             <h1 className="text-4xl md:text-6xl font-serif text-navy mb-6 leading-tight">{article.title}</h1>
             <p className="text-navy-light">
               Par <a href="/qui-suis-je" className="underline decoration-gold underline-offset-4">Delphine de Lapeyrière</a>, biographe familiale ·{" "}
@@ -107,16 +103,16 @@ export default async function ArticlePage({ params }: Props) {
               className="rounded-2xl shadow-xl w-full h-auto mb-12"
               priority
             />
-            <p className="text-xl text-navy leading-relaxed font-semibold mb-8">{article.intro}</p>
+            <p className="text-xl text-navy-light leading-relaxed mb-8">{article.intro}</p>
             <div className={PROSE}>{article.content}</div>
 
             <div className="mt-16 p-8 bg-cream-dark rounded-2xl text-center">
               <p className="text-2xl font-serif text-navy mb-6">Envie de transmettre votre histoire ?</p>
               <a
                 href="/contact"
-                className="inline-block bg-gold text-black text-lg font-bold py-3 px-8 rounded-full hover:bg-navy hover:text-white transition-all duration-300"
+                className="inline-block bg-navy text-white text-2xl font-bold py-5 px-12 rounded-full shadow-md hover:bg-navy-light transition-colors"
               >
-                Me contacter, sans engagement
+                Prendre rendez-vous gratuitement
               </a>
             </div>
           </div>

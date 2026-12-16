@@ -49,24 +49,21 @@ export default function ContactCard({ className = "" }: ContactCardProps) {
             {/* --- COLONNE GAUCHE (NAVY) : 40% de la largeur --- */}
             <div className="lg:w-[40%] bg-navy text-white p-10 md:p-14 relative flex flex-col justify-between">
 
-                {/* Décoration de fond subtile */}
-                <div className="absolute top-[-20%] right-[-20%] w-[300px] h-[300px] bg-gold/10 rounded-full blur-[80px] pointer-events-none"></div>
 
                 <div className="relative z-10">
-                    <h3 className="font-serif text-3xl md:text-4xl text-gold mb-10">Informations</h3>
+                    <h3 className="font-serif text-3xl md:text-4xl text-white mb-10">Informations</h3>
 
                     <div className="space-y-8">
                         <div className="group">
-                            <p className="flex items-center gap-3 text-gold text-xs font-bold tracking-widest uppercase mb-2">
-                                <MapPin className="w-4 h-4" /> Localisation
+                            <p className="flex items-center gap-3 text-white/70 text-base mb-1">
+                                <MapPin className="w-4 h-4" /> Zone d&apos;intervention
                             </p>
                             <p className="text-white/90 font-light text-lg">Versailles et région parisienne</p>
-                            <p className="text-white/50 text-sm italic mt-1">Disponible pour voyager</p>
                         </div>
 
                         <div className="group">
-                            <p className="flex items-center gap-3 text-gold text-xs font-bold tracking-widest uppercase mb-2">
-                                <Mail className="w-4 h-4" /> Email
+                            <p className="flex items-center gap-3 text-white/70 text-base mb-1">
+                                <Mail className="w-4 h-4" /> E-mail
                             </p>
                             <a href="mailto:delphine.biographe@gmail.com" className="text-white/90 font-light text-lg hover:text-gold transition-colors">
                                 delphine.biographe@gmail.com
@@ -74,7 +71,7 @@ export default function ContactCard({ className = "" }: ContactCardProps) {
                         </div>
 
                         <div className="group">
-                            <p className="flex items-center gap-3 text-gold text-xs font-bold tracking-widest uppercase mb-2">
+                            <p className="flex items-center gap-3 text-white/70 text-base mb-1">
                                 <Phone className="w-4 h-4" /> Téléphone
                             </p>
                             <a href="tel:+33619426686" className="text-white/90 font-light text-lg hover:text-gold transition-colors">06 19 42 66 86</a>
@@ -101,7 +98,7 @@ export default function ContactCard({ className = "" }: ContactCardProps) {
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                         {/* Champ Nom */}
                         <div className="relative">
-                            <label htmlFor="user_name" className="block text-base font-semibold text-navy mb-3">Votre Nom</label>
+                            <label htmlFor="user_name" className="block text-base font-semibold text-navy mb-3">Votre nom</label>
                             <input
                                 type="text"
                                 name="user_name"
@@ -114,7 +111,7 @@ export default function ContactCard({ className = "" }: ContactCardProps) {
 
                         {/* Champ Email */}
                         <div className="relative">
-                            <label htmlFor="user_email" className="block text-base font-semibold text-navy mb-3">Votre Email</label>
+                            <label htmlFor="user_email" className="block text-base font-semibold text-navy mb-3">Votre e-mail</label>
                             <input
                                 type="email"
                                 name="user_email"
@@ -128,7 +125,7 @@ export default function ContactCard({ className = "" }: ContactCardProps) {
 
                     {/* Champ Message (Large) */}
                     <div className="relative">
-                        <label htmlFor="message" className="block text-base font-semibold text-navy mb-3">Votre Message</label>
+                        <label htmlFor="message" className="block text-base font-semibold text-navy mb-3">Votre message</label>
                         <textarea
                             name="message"
                             id="message"

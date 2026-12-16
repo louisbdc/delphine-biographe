@@ -101,7 +101,7 @@ export default function Timeline({ items }: TimelineProps) {
                 : "md:col-start-1 md:text-right"
                 }`}>
                 <h4
-                  className={`text-lg md:text-xl font-serif font-semibold uppercase tracking-[0.18em] ${isActive ? "text-gold" : "text-navy-light"
+                  className={`text-lg md:text-xl font-serif font-semibold ${isActive ? "text-gold" : "text-navy-light"
                     }`}
                 >
                   {step.title}

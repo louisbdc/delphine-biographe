@@ -62,7 +62,7 @@ export default function AccessibilityControls() {
 
   return (
     <div className="flex items-center gap-4" id="accessibility-controls">
-      <span className="uppercase tracking-widest text-xs hidden sm:inline">Accessibilité :</span>
+      <span className="text-sm hidden sm:inline">Taille du texte</span>
       <button
         onClick={decreaseText}
         className="hover:text-gold font-bold p-1 transition-colors"

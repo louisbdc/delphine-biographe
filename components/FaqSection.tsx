@@ -27,7 +27,6 @@ export default function FaqSection({ title, items }: Props) {
       <div className="container mx-auto px-6 max-w-6xl">
         <div className="text-center mb-12">
           <h2 className="text-4xl font-serif font-bold text-navy mb-4">{title}</h2>
-          <div className="w-16 h-0.5 bg-gold/50 mx-auto"></div>
         </div>
         <div className="grid md:grid-cols-2 gap-8">
           {items.map((item) => (

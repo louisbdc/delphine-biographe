@@ -59,7 +59,6 @@ export default function Testimonial() {
           <h2 className="text-3xl md:text-4xl font-serif text-white">
             Ce qu&apos;ils disent de notre aventure
           </h2>
-          <div className="w-16 h-0.5 bg-gold/50 mx-auto mt-6"></div>
         </div>
 
         {/* Zone du slider interactif */}
@@ -87,7 +86,7 @@ export default function Testimonial() {
                 </p>
 
                 <div className="mt-4">
-                  <p className="text-gold font-bold text-lg tracking-wide">
+                  <p className="text-gold font-bold text-lg">
                     {item.author}
                   </p>
                 </div>
@@ -137,9 +136,6 @@ export default function Testimonial() {
         </div>
 
         <div className="text-center mt-6">
-          <p className="text-sm text-white/40 italic">
-            * Survolez les témoignages pour mettre la lecture en pause.
-          </p>
           <a href="/avis" className="inline-block mt-6 text-gold font-bold underline underline-offset-4 hover:text-white">
             Lire tous les avis sur mon travail de biographe
           </a>

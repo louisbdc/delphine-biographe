@@ -96,17 +96,12 @@ export default function Comment() {
 
       {/* Hero Section : Portrait Élégant */}
       <section className="relative py-24 bg-cream overflow-hidden">
-        {/* Décoration d'arrière-plan */}
-        <div className="absolute top-0 right-0 w-full h-full opacity-10 pointer-events-none">
-          <div className="absolute right-[-10%] top-[-10%] w-[50vw] h-[50vw] bg-gold/20 rounded-full blur-[100px]"></div>
-        </div>
 
         <div className="container mx-auto px-6 max-w-4xl relative z-10">
           <div className="text-center">
             <h1 className="text-4xl sm:text-5xl md:text-7xl font-serif text-navy mb-8 leading-tight fade-in">
               Faire écrire sa biographie&nbsp;: comment ça se passe&nbsp;?
             </h1>
-            <div className="w-24 h-1 bg-gold mx-auto mb-8"></div>
             <p className="text-lg md:text-xl text-navy leading-relaxed max-w-3xl mx-auto mt-8 text-left md:text-center">
               Faire écrire sa biographie avec moi se fait en quelques étapes simples : un premier échange gratuit, des entretiens d&apos;une heure chez vous ou en visio, environ sept heures d&apos;écriture après chaque entretien, votre relecture au fil du récit, puis l&apos;impression de votre livre.
             </p>

@@ -31,29 +31,18 @@ export const articles: Article[] = [
       "Pour recueillir les souvenirs de ses grands-parents, mieux vaut poser des questions ouvertes, une période de vie à la fois, en commençant par l'enfance : où ils sont nés, la maison, l'école, les jeux. Voici 40 questions classées par thème, et quelques conseils pour que la conversation vienne naturellement.",
     content: (
       <>
-        <h2>Avant de commencer : quelques conseils</h2>
-        <ul>
-          <li>
-            <strong>Une question ouverte vaut mieux que dix questions fermées.</strong> « Racontez-moi votre école »
-            fait parler bien plus que « Vous aimiez l&apos;école ? ».
-          </li>
-          <li>
-            <strong>Laissez venir les silences.</strong> Un souvenir met parfois quelques secondes à remonter. Pendant
-            mes entretiens, je pose d&apos;ailleurs peu de questions : c&apos;est la personne qui mène le récit.
-          </li>
-          <li>
-            <strong>Sortez les photos.</strong> Un vieil album, une lettre ou un objet réveillent des souvenirs bien
-            enfouis.
-          </li>
-          <li>
-            <strong>Une heure suffit.</strong> Au-delà, la fatigue s&apos;installe. Mieux vaut plusieurs rendez-vous
-            réguliers qu&apos;une longue après-midi.
-          </li>
-          <li>
-            <strong>Enregistrez, avec leur accord.</strong> Un dictaphone ou un téléphone permet de vérifier plus tard
-            un nom, une date, une expression.
-          </li>
-        </ul>
+        <h2>Avant de commencer</h2>
+        <p>
+          « Racontez-moi votre école » fait parler bien plus que « Vous aimiez l&apos;école ? ». Préférez les questions
+          ouvertes, et laissez venir les silences : un souvenir met parfois quelques secondes à remonter. Pendant mes
+          entretiens, je pose d&apos;ailleurs peu de questions, c&apos;est la personne qui mène le récit.
+        </p>
+        <p>
+          Sortez un vieil album, une lettre, un objet : ils réveillent des souvenirs bien enfouis. Et ne dépassez pas une
+          heure. Au-delà, la fatigue s&apos;installe ; mieux vaut plusieurs rendez-vous réguliers qu&apos;une longue
+          après-midi. Si vos grands-parents sont d&apos;accord, enregistrez la conversation avec un téléphone : vous
+          pourrez vérifier plus tard un nom, une date, une expression.
+        </p>
 
         <h2>L&apos;enfance</h2>
         <ol>
@@ -119,7 +108,7 @@ export const articles: Article[] = [
           <li>Si votre vie était un livre, quel en serait le titre ?</li>
         </ol>
 
-        <h2>Et ensuite : garder une trace</h2>
+        <h2>Garder une trace</h2>
         <p>
           Ces conversations sont précieuses, mais les enregistrements finissent souvent dans un tiroir. Pour que ces
           souvenirs se transmettent, ils gagnent à être mis en mots et rassemblés dans un livre. Vous pouvez le faire
@@ -150,7 +139,7 @@ export const articles: Article[] = [
       "Pour écrire sa biographie, il faut d'abord choisir ce que l'on raconte (toute sa vie ou une période), puis avancer par séances régulières, un souvenir après l'autre. On peut le faire seul, avec du temps et de la discipline, ou se faire accompagner par un biographe qui recueille les souvenirs en entretien et se charge de l'écriture.",
     content: (
       <>
-        <h2>1. Choisir ce que l&apos;on veut raconter</h2>
+        <h2>Choisir ce que l&apos;on veut raconter</h2>
         <p>
           Avant d&apos;écrire la première ligne, posez-vous deux questions : pour qui écrivez-vous, et quoi ? Un livre
           destiné à vos petits-enfants ne se raconte pas comme un témoignage sur votre métier. Vous pouvez retracer
@@ -158,7 +147,7 @@ export const articles: Article[] = [
           une guerre, une rencontre, un événement qui a tout changé.
         </p>
 
-        <h2>2. Rassembler la matière</h2>
+        <h2>Rassembler la matière</h2>
         <p>
           Photos, lettres, carnets, papiers officiels, objets : sortez tout ce qui peut réveiller des souvenirs. Notez
           les dates clés, les lieux, les noms. Interrogez aussi vos proches : un frère, une cousine se souviennent
@@ -169,42 +158,31 @@ export const articles: Article[] = [
           fonctionne aussi pour s&apos;interroger soi-même.
         </p>
 
-        <h2>3. Écrire par petites séances</h2>
+        <h2>Écrire par petites séances</h2>
         <p>
-          Le piège, c&apos;est de vouloir tout écrire d&apos;un coup. Mieux vaut fixer un rendez-vous régulier avec
+          Inutile de vouloir tout écrire d&apos;un coup. Mieux vaut fixer un rendez-vous régulier avec
           soi-même et traiter un souvenir, ou une période, à chaque fois. Écrivez comme vous parlez : c&apos;est votre
           voix que vos proches veulent retrouver, pas un style d&apos;écrivain. Vous corrigerez plus tard.
         </p>
 
-        <h2>4. Relire, puis faire imprimer</h2>
+        <h2>Relire, puis faire imprimer</h2>
         <p>
           Une fois le récit terminé, faites-le relire par une personne de confiance. Ajoutez les photos qui comptent,
           puis passez par un imprimeur : il vous enverra un bon à tirer à vérifier avant de lancer les exemplaires.
         </p>
 
-        <h2>Seul ou avec un biographe : comment choisir ?</h2>
+        <h2>Seul ou avec un biographe ?</h2>
         <p>
           Écrire seul ne coûte que l&apos;impression, mais demande du temps, de la régularité et l&apos;envie de se
           relire. Se raconter à quelqu&apos;un est aussi plus facile que de se raconter à une page blanche : la parole
           vient souvent plus librement que l&apos;écriture.
         </p>
-        <p>Faire appel à un biographe, c&apos;est :</p>
-        <ul>
-          <li>
-            <strong>parler plutôt qu&apos;écrire</strong> : vous racontez, une heure à chaque fois, chez vous ou en visio ;
-          </li>
-          <li>
-            <strong>déléguer l&apos;écriture</strong> : après chaque entretien, je consacre environ sept heures à mettre
-            vos mots en récit, en gardant votre ton ;
-          </li>
-          <li>
-            <strong>garder la main</strong> : vous relisez, corrigez, supprimez ou ajoutez après chaque séance ;
-          </li>
-          <li>
-            <strong>aller au bout</strong> : une biographie complète demande 15 à 20 entretiens, un récit ciblé une
-            dizaine, jusqu&apos;au livre imprimé.
-          </li>
-        </ul>
+        <p>
+          Avec un biographe, vous n&apos;écrivez pas : vous racontez, une heure à chaque fois, chez vous ou en visio.
+          Après chaque entretien, je consacre environ sept heures à mettre vos mots en récit, en gardant votre ton, puis
+          vous relisez, corrigez, supprimez ou ajoutez ce que vous voulez. Une biographie complète demande 15 à 20
+          entretiens, un récit ciblé une dizaine, jusqu&apos;au livre imprimé.
+        </p>
         <p>
           Côté budget, je travaille à 55 € de l&apos;heure, réglés séance par séance. Le détail est sur la page{" "}
           <a href="/combien" className={link}>tarif d&apos;un écrivain biographe</a>, et le déroulement pas à pas sur{" "}

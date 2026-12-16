@@ -36,17 +36,12 @@ export default function PourQuoi() {
 
       {/* Hero Section : Sobre et élégant */}
       <section className="relative py-24 bg-cream overflow-hidden">
-        {/* Décoration d'arrière-plan très subtile */}
-        <div className="absolute top-0 right-0 w-full h-full opacity-10 pointer-events-none">
-          <div className="absolute right-[-10%] top-[-10%] w-[50vw] h-[50vw] bg-gold/20 rounded-full blur-[100px]"></div>
-        </div>
 
         <div className="container mx-auto px-6 max-w-4xl relative z-10">
           <div className="text-center">
             <h1 className="text-5xl md:text-7xl font-serif text-navy mb-10 leading-tight fade-in">
               Pourquoi écrire sa biographie&nbsp;?
             </h1>
-            <div className="w-24 h-1 bg-gold mx-auto mb-10"></div>
 
             {/* Citation encadrée proprement */}
             <div className="bg-white p-8 md:p-12 rounded-xl border border-gold/30 shadow-sm relative mx-auto max-w-3xl">
@@ -56,7 +51,7 @@ export default function PourQuoi() {
               <p className="text-2xl md:text-3xl font-serif text-navy mb-6 font-medium italic leading-relaxed">
                 Lorsque le passé n&apos;éclaire plus l&apos;avenir, l&apos;esprit marche dans les ténèbres
               </p>
-              <p className="text-sm uppercase tracking-widest text-navy-light font-bold">
+              <p className="text-lg text-navy-light">
                 Alexis de Tocqueville
               </p>
             </div>
@@ -71,7 +66,6 @@ export default function PourQuoi() {
             <h2 className="text-3xl font-serif text-navy mb-4">
               Des mots qui résonnent
             </h2>
-            <div className="w-16 h-0.5 bg-gold/30 mx-auto"></div>
           </div>
 
           <div className="flex flex-wrap justify-center gap-4 mb-12">
@@ -102,7 +96,6 @@ export default function PourQuoi() {
             {/* Image avec effet "Polaroid / Tirage papier" penché */}
             <div className="md:col-span-5 relative">
               {/* Ombre portée décorative au sol pour l'ancrage */}
-              <div className="absolute inset-0 bg-navy/10 transform translate-x-4 translate-y-8 rounded-sm blur-md rotate-[-2deg] scale-95"></div>
 
               {/* Le cadre photo blanc penché */}
               <div className="relative z-10 bg-white p-4 pb-12 shadow-2xl transform -rotate-2 rounded-sm transition-transform duration-700 hover:rotate-0 hover:scale-[1.02] cursor-pointer border border-gray-200">
@@ -153,7 +146,6 @@ export default function PourQuoi() {
           </div>
           <h2 className="text-3xl md:text-4xl font-serif text-navy mb-8">Passion & Émotion</h2>
 
-          <div className="w-16 h-0.5 bg-gold/30 mx-auto mb-10"></div>
 
           <p className="text-xl md:text-2xl text-navy leading-relaxed font-light">
             J&apos;aime l&apos;idée de faire renaître des souvenirs, de mettre en mots une vie, <strong className="font-serif text-gold font-normal">votre vie</strong>.
