@@ -13,15 +13,16 @@ Sources : Search Console (déc. 2026) et suggestions Google.
 | `/combien` | tarif écrivain biographe | tarif biographe, tarif horaire, prix d'une biographie |
 | `/avis` | avis biographe | témoignages |
 | `/contact` | (marque, navigation) | — |
+| `/conseils` | (hub des articles) | conseils écrire, transmettre son histoire |
+| `/conseils/questions-a-poser-a-ses-grands-parents` | questions à poser à ses grands-parents | souvenirs, entretien |
+| `/conseils/ecrire-sa-biographie` | écrire sa biographie | seul ou avec un biographe, par où commencer |
 
 ## Mots-clés réservés (aucune page ne les cible aujourd'hui)
 
 **Blog (articles écrits par Delphine)**
-- écrire sa biographie (petit guide, exemple)
 - écrire ses mémoires / transmettre son histoire
 - récit de vie (exemples, livre)
 - comment écrire la biographie de quelqu'un
-- questions à poser à ses grands-parents
 - biographie familiale exemple
 
 **Pages locales (lot 4)**

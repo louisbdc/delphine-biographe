@@ -1,3 +1,4 @@
+import Link from "next/link";
 import Image from "next/image";
 
 export default function Footer() {
@@ -79,6 +80,14 @@ export default function Footer() {
                 >
                   Avis
                 </a>
+              </li>
+              <li>
+                <Link
+                  href="/conseils"
+                  className="hover:text-gold transition-colors underline-offset-4 hover:underline"
+                >
+                  Conseils
+                </Link>
               </li>
               <li>
                 <a

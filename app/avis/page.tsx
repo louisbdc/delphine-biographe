@@ -5,7 +5,7 @@ import { testimonials } from "@/lib/data";
 import RelatedLinks from "@/components/RelatedLinks";
 
 export const metadata: Metadata = {
-  title: "Avis sur mon travail de biographe familiale",
+  title: { absolute: "Avis sur Delphine de Lapeyrière, biographe familiale" },
   description: "Ils m'ont confié leur histoire ou ont lu le livre d'un proche : découvrez les avis et témoignages sur mon travail de biographe familiale.",
   alternates: { canonical: "/avis" },
   openGraph: {

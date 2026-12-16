@@ -145,6 +145,7 @@ export default function Comment() {
         links={[
           { href: "/combien", label: "Le tarif d'un écrivain biographe" },
           { href: "/avis", label: "Les avis de celles et ceux que j'ai accompagnés" },
+          { href: "/conseils/ecrire-sa-biographie", label: "Écrire sa biographie : seul ou accompagné" },
         ]}
       />
     </>

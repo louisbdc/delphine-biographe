@@ -6,7 +6,7 @@ import FaqSection, { type FaqItem } from "@/components/FaqSection";
 import RelatedLinks from "@/components/RelatedLinks";
 
 export const metadata: Metadata = {
-  title: "Offrir une biographie à ses parents ou grands-parents",
+  title: { absolute: "Offrir une biographie à ses parents ou grands-parents" },
   description: "Offrir une biographie à ses parents ou grands-parents, ou l'écrire pour soi-même : la biographie s'adresse à toute personne souhaitant transmettre son histoire.",
   alternates: { canonical: "/pour-qui" },
   openGraph: {
@@ -247,6 +247,7 @@ export default function PourQui() {
         links={[
           { href: "/combien", label: "Le tarif d'un écrivain biographe" },
           { href: "/pour-quoi-faire", label: "Pourquoi écrire sa biographie" },
+          { href: "/conseils/questions-a-poser-a-ses-grands-parents", label: "Questions à poser à ses grands-parents" },
         ]}
       />
     </>
