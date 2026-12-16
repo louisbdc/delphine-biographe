@@ -22,18 +22,25 @@ export default function FaqSection({ title, items }: Props) {
   };
 
   return (
-    <section className="py-20 bg-cream-dark">
+    <section className="py-16 md:py-20 bg-white">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
-      <div className="container mx-auto px-6 max-w-6xl">
-        <div className="text-center mb-12">
-          <h2 className="text-4xl font-serif font-bold text-ink mb-4">{title}</h2>
-        </div>
-        <div className="grid md:grid-cols-2 gap-8">
+      <div className="container mx-auto px-6 max-w-3xl">
+        <h2 className="text-3xl md:text-4xl font-serif font-bold text-ink mb-8">{title}</h2>
+        {/* <details> natif : accessible au clavier, réponses présentes dans le HTML pour Google et les IA */}
+        <div className="border-t border-line">
           {items.map((item) => (
-            <div key={item.question} className="bg-white p-6 rounded-2xl shadow-lg">
-              <h3 className="text-xl md:text-2xl font-serif font-bold text-ink mb-3">{item.question}</h3>
-              <p className="text-lg text-navy-light leading-relaxed">{item.answer}</p>
-            </div>
+            <details key={item.question} className="group border-b border-line">
+              <summary className="flex cursor-pointer list-none items-center justify-between gap-6 py-5 text-lg md:text-xl font-semibold text-ink hover:text-navy-dark [&::-webkit-details-marker]:hidden">
+                {item.question}
+                <span
+                  aria-hidden="true"
+                  className="shrink-0 text-2xl font-light leading-none text-navy transition-transform duration-200 group-open:rotate-45"
+                >
+                  +
+                </span>
+              </summary>
+              <p className="pb-6 pr-10 text-lg text-navy-light leading-relaxed">{item.answer}</p>
+            </details>
           ))}
         </div>
       </div>
