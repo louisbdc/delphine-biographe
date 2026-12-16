@@ -98,11 +98,11 @@ export default function Comment() {
       <section className="relative py-24 bg-cream overflow-hidden">
 
         <div className="container mx-auto px-6 max-w-4xl relative z-10">
-          <div className="text-center">
-            <h1 className="text-4xl sm:text-5xl md:text-7xl font-serif text-navy mb-8 leading-tight fade-in">
+          <div className="text-left">
+            <h1 className="text-4xl sm:text-5xl md:text-7xl font-serif text-ink mb-8 leading-tight fade-in">
               Faire écrire sa biographie&nbsp;: comment ça se passe&nbsp;?
             </h1>
-            <p className="text-lg md:text-xl text-navy leading-relaxed max-w-3xl mx-auto mt-8 text-left md:text-center">
+            <p className="text-lg md:text-xl text-ink leading-relaxed max-w-3xl mt-8 text-left">
               Faire écrire sa biographie avec moi se fait en quelques étapes simples : un premier échange gratuit, des entretiens d&apos;une heure chez vous ou en visio, environ sept heures d&apos;écriture après chaque entretien, votre relecture au fil du récit, puis l&apos;impression de votre livre.
             </p>
           </div>
@@ -119,18 +119,18 @@ export default function Comment() {
       <FaqSection title="Questions fréquentes" items={FAQ_ITEMS} />
 
       {/* Call to Action */}
-      <section className="py-20 bg-navy text-white">
+      <section className="py-20 bg-cream-dark text-navy-light">
         <div className="container mx-auto px-6 max-w-4xl text-center">
           <h2 className="text-4xl font-serif font-bold mb-6">
             Prêt à commencer cette belle aventure ?
           </h2>
-          <p className="text-xl mb-8 text-cream">
+          <p className="text-xl mb-8">
             Contactez-moi pour une première discussion sans engagement et découvrons ensemble
             comment écrire votre histoire.
           </p>
           <a
             href="/contact"
-            className="inline-block bg-gold text-black text-xl font-bold py-4 px-8 rounded-lg hover:bg-gold/90 transition-colors shadow-lg"
+            className="inline-block bg-navy text-white text-xl font-bold py-4 px-8 rounded-lg hover:bg-navy-dark transition-colors shadow-lg"
           >
             Me contacter
           </a>

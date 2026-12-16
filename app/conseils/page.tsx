@@ -29,9 +29,9 @@ export default function Conseils() {
       <Navigation />
 
       <section className="py-20 bg-cream">
-        <div className="container mx-auto px-6 max-w-4xl text-center">
-          <h1 className="text-5xl md:text-6xl font-serif text-navy mb-6">Conseils pour écrire et transmettre</h1>
-          <p className="text-lg text-navy-light max-w-2xl mx-auto">
+        <div className="container mx-auto px-6 max-w-4xl text-left">
+          <h1 className="text-5xl md:text-6xl font-serif text-ink mb-6">Conseils pour écrire et transmettre</h1>
+          <p className="text-lg text-navy-light max-w-2xl">
             Recueillir les souvenirs d&apos;un proche, écrire sa propre histoire, la transmettre : quelques repères tirés de
             mon métier de biographe familiale.
           </p>
@@ -43,8 +43,8 @@ export default function Conseils() {
           <ul className="grid gap-8">
             {articles.map((article) => (
               <li key={article.slug} className="bg-cream-dark p-8 rounded-2xl shadow-lg">
-                <h2 className="text-2xl md:text-3xl font-serif font-bold text-navy mb-3">
-                  <a href={`/conseils/${article.slug}`} className="hover:text-gold">
+                <h2 className="text-2xl md:text-3xl font-serif font-bold text-ink mb-3">
+                  <a href={`/conseils/${article.slug}`} className="hover:text-navy">
                     {article.title}
                   </a>
                 </h2>

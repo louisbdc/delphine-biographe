@@ -38,17 +38,17 @@ export default function PourQuoi() {
       <section className="relative py-24 bg-cream overflow-hidden">
 
         <div className="container mx-auto px-6 max-w-4xl relative z-10">
-          <div className="text-center">
-            <h1 className="text-5xl md:text-7xl font-serif text-navy mb-10 leading-tight fade-in">
+          <div className="text-left">
+            <h1 className="text-5xl md:text-7xl font-serif text-ink mb-10 leading-tight fade-in">
               Pourquoi écrire sa biographie&nbsp;?
             </h1>
 
             {/* Citation encadrée proprement */}
-            <div className="bg-white p-8 md:p-12 rounded-xl border border-gold/30 shadow-sm relative mx-auto max-w-3xl">
-              <span className="absolute top-0 left-1/2 transform -translate-x-1/2 -translate-y-1/2 bg-cream px-4 text-gold text-4xl font-serif">
+            <div className="bg-white p-8 md:p-12 rounded-xl border border-line shadow-sm relative max-w-3xl">
+              <span className="absolute top-0 left-1/2 transform -translate-x-1/2 -translate-y-1/2 bg-cream px-4 text-navy-light text-4xl font-serif">
                 “
               </span>
-              <p className="text-2xl md:text-3xl font-serif text-navy mb-6 font-medium italic leading-relaxed">
+              <p className="text-2xl md:text-3xl font-serif text-ink mb-6 font-medium italic leading-relaxed">
                 Lorsque le passé n&apos;éclaire plus l&apos;avenir, l&apos;esprit marche dans les ténèbres
               </p>
               <p className="text-lg text-navy-light">
@@ -63,7 +63,7 @@ export default function PourQuoi() {
       <section className="py-20 bg-white">
         <div className="container mx-auto px-6 max-w-5xl text-center">
           <div className="text-center mb-10">
-            <h2 className="text-3xl font-serif text-navy mb-4">
+            <h2 className="text-3xl font-serif text-ink mb-4">
               Des mots qui résonnent
             </h2>
           </div>
@@ -75,21 +75,21 @@ export default function PourQuoi() {
               "Présent", "Style", "Récit", "Écoute", "Écrivain",
               "Vie", "Partage", "Héritage"
             ].map((word, index) => (
-              <span key={index} className="px-5 py-3 bg-cream border border-gray-100 rounded-lg text-navy-light font-serif text-lg text-center hover:border-gold hover:text-gold transition-colors duration-300 cursor-default shadow-sm">
+              <span key={index} className="px-5 py-3 bg-cream border border-line rounded-lg text-navy-light font-serif text-lg text-center hover:border-navy hover:text-navy transition-colors duration-300 cursor-default shadow-sm">
                 {word}
               </span>
             ))}
           </div>
 
-          <p className="text-2xl font-serif text-navy italic">
+          <p className="text-2xl font-serif text-ink italic">
             Ces mots vous évoquent-ils quelque chose ? <br />
-            <span className="text-gold not-italic font-bold text-lg mt-2 block">Vous êtes au bon endroit.</span>
+            <span className="text-navy-light not-italic text-lg mt-2 block">Vous êtes au bon endroit.</span>
           </p>
         </div>
       </section>
 
       {/* Section "Conviction" : L'image "de travers" style album photo */}
-      <section className="py-24 bg-cream border-t border-b border-gray-100 overflow-hidden">
+      <section className="py-24 bg-cream border-t border-b border-line overflow-hidden">
         <div className="container mx-auto px-6 max-w-6xl">
           <div className="grid md:grid-cols-12 gap-16 items-center">
 
@@ -98,8 +98,8 @@ export default function PourQuoi() {
               {/* Ombre portée décorative au sol pour l'ancrage */}
 
               {/* Le cadre photo blanc penché */}
-              <div className="relative z-10 bg-white p-4 pb-12 shadow-2xl transform -rotate-2 rounded-sm transition-transform duration-700 hover:rotate-0 hover:scale-[1.02] cursor-pointer border border-gray-200">
-                <div className="relative h-[450px] w-full overflow-hidden bg-gray-100 shadow-inner">
+              <div className="relative z-10 bg-white p-4 pb-12 shadow-2xl transform -rotate-2 rounded-sm transition-transform duration-700 hover:rotate-0 hover:scale-[1.02] cursor-pointer border border-line">
+                <div className="relative h-[450px] w-full overflow-hidden bg-cream-dark shadow-inner">
                   <Image
                     src="/sea.jpg"
                     alt="Phare éclairant la mer"
@@ -110,7 +110,7 @@ export default function PourQuoi() {
                 </div>
                 {/* Légende manuscrite simulée (optionnel, ajoute du charme) */}
                 <div className="absolute bottom-4 left-0 w-full text-center">
-                  <span className="font-serif italic text-gray-400 text-sm">Éclairer le passé...</span>
+                  <span className="font-serif italic text-navy-light text-sm">Éclairer le passé...</span>
                 </div>
               </div>
             </div>
@@ -118,14 +118,13 @@ export default function PourQuoi() {
             {/* Texte Principal : Très lisible */}
             <div className="md:col-span-7 md:pl-8 space-y-8">
               <div>
-                <h2 className="text-3xl md:text-4xl font-serif text-navy mb-6">Un éclairage pour l&apos;avenir</h2>
-                <div className="w-16 h-0.5 bg-sage/50 mb-6"></div>
+                <h2 className="text-3xl md:text-4xl font-serif text-ink mb-6">Un éclairage pour l&apos;avenir</h2>
               </div>
 
-              <div className="text-lg md:text-xl text-navy-light leading-relaxed space-y-6 text-justify md:text-left">
+              <div className="text-lg md:text-xl text-navy-light leading-relaxed space-y-6 md:text-left">
                 <p>
-                  <span className="text-5xl text-gold font-serif float-left mr-3 mt-[-12px]">C</span>
-                  <span className="text-navy">haque vie mérite d&apos;être racontée et j&apos;ai la conviction que pour bien avancer dans la vie, il faut savoir d&apos;où l&apos;on vient.</span>
+                  <span className="text-5xl text-navy-light font-serif float-left mr-3 mt-[-12px]">C</span>
+                  <span className="text-ink">haque vie mérite d&apos;être racontée et j&apos;ai la conviction que pour bien avancer dans la vie, il faut savoir d&apos;où l&apos;on vient.</span>
                 </p>
                 <p>
                   Qui mieux que vous peut raconter votre vie, vos joies, vos souffrances, vos doutes, vos réussites ?
@@ -140,15 +139,15 @@ export default function PourQuoi() {
 
       {/* Section "Passion & Émotion" */}
       <section className="py-24 bg-white relative">
-        <div className="container mx-auto px-6 max-w-4xl text-center">
-          <div className="inline-block p-5 rounded-full bg-gold/5 text-gold mb-8">
+        <div className="container mx-auto px-6 max-w-3xl">
+          <div className="inline-block p-5 rounded-full bg-cream-dark text-navy-light mb-8">
             <span className="material-symbols-outlined text-4xl">history_edu</span>
           </div>
-          <h2 className="text-3xl md:text-4xl font-serif text-navy mb-8">Passion & Émotion</h2>
+          <h2 className="text-3xl md:text-4xl font-serif text-ink mb-8">Passion & Émotion</h2>
 
 
-          <p className="text-xl md:text-2xl text-navy leading-relaxed font-light">
-            J&apos;aime l&apos;idée de faire renaître des souvenirs, de mettre en mots une vie, <strong className="font-serif text-gold font-normal">votre vie</strong>.
+          <p className="text-xl md:text-2xl text-navy-light leading-relaxed">
+            J&apos;aime l&apos;idée de faire renaître des souvenirs, de mettre en mots une vie, votre vie.
             De voir s&apos;animer votre regard à l&apos;évocation de certaines anecdotes, de sentir votre
             émotion palpable et d&apos;en écrire avec vous la partition.
           </p>
@@ -158,28 +157,28 @@ export default function PourQuoi() {
       {/* Section Finale : Le Cadeau */}
       <section className="py-24 bg-cream">
         <div className="container mx-auto px-6 max-w-5xl">
-          <div className="bg-navy rounded-3xl p-10 md:p-16 text-cream shadow-2xl relative overflow-hidden">
+          <div className="bg-cream-dark rounded-3xl p-10 md:p-16 relative overflow-hidden">
             {/* Arrière-plan subtil */}
             {/* <div className="absolute top-0 right-0 w-full h-full opacity-5 bg-[url('/background.png')] bg-cover"></div> */}
 
             <div className="relative z-10 grid md:grid-cols-2 gap-12 items-center">
               <div>
-                <h3 className="text-3xl md:text-4xl font-serif font-bold text-white mb-6">
+                <h3 className="text-3xl md:text-4xl font-serif font-bold text-ink mb-6">
                   Un trésor inestimable
                 </h3>
-                <p className="text-lg leading-relaxed text-cream/90">
+                <p className="text-lg leading-relaxed">
                   À l’heure où l’écrit tend à disparaître, où recevoir une lettre devient une rareté, où l’on se contente de taper un SMS rapide ou même d’enregistrer un vocal pour dire des choses aussi bien banales qu’essentielles...
                 </p>
               </div>
 
-              <div className="bg-white/10 p-8 rounded-xl border border-white/20 backdrop-blur-sm">
-                <p className="text-xl font-serif italic leading-relaxed text-cream mb-8">
+              <div className="bg-white p-8 rounded-xl border border-line">
+                <p className="text-xl font-serif italic leading-relaxed mb-8">
                   &quot;Coucher sur le papier quelques bribes de sa vie, un événement important ou sa vie entière est un magnifique cadeau à faire aux générations futures.&quot;
                 </p>
                 <div className="text-center md:text-left">
                   <a
                     href="/pour-qui"
-                    className="inline-block bg-gold text-black font-bold py-4 px-8 rounded-full hover:bg-white transition-colors duration-300 shadow-lg"
+                    className="inline-block bg-navy text-white font-bold py-4 px-8 rounded-full hover:bg-navy-dark transition-colors duration-300 shadow-lg"
                   >
                     Offrir ce cadeau
                   </a>

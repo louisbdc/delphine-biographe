@@ -4,7 +4,7 @@ export default function Hero() {
   return (
     <header className="relative min-h-[85vh] flex items-center justify-center overflow-hidden">
       {/* Background Overlay for Contrast */}
-      <div className="absolute inset-0 bg-gradient-to-r from-cream via-cream/90 to-transparent z-10 w-full md:w-2/3"></div>
+      <div className="absolute inset-0 bg-gradient-to-r from-cream via-cream/95 to-transparent z-10 w-full md:w-3/4"></div>
 
       {/* Hero Image */}
       <div className="absolute inset-0 w-full h-full z-0">
@@ -18,30 +18,28 @@ export default function Hero() {
       </div>
 
       <div className="container mx-auto px-6 relative z-20 flex flex-col md:flex-row items-center">
-        <div className="md:w-3/5 text-left py-12 fade-in">
-          <h1 className="text-5xl md:text-7xl font-dancing font-bold text-navy mb-6 leading-tight">
-            Delphine de Lapeyrière,<br />
-            <span className="italic text-gold">biographe familiale</span>
-            <span className="block mt-3 text-2xl md:text-3xl font-serif font-normal text-navy-light">
+        <div className="md:w-3/4 lg:w-3/5 max-w-3xl text-left py-12 fade-in">
+          <h1 className="text-5xl md:text-6xl font-serif font-semibold text-ink leading-[1.1]">
+            Delphine de Lapeyrière, biographe familiale
+            <span className="block mt-4 text-2xl font-sans font-normal leading-snug text-navy-light">
               à Versailles et en région parisienne
             </span>
           </h1>
-          <p className="text-2xl md:text-3xl font-serif text-navy-light mb-8 italic border-l-4 border-gold pl-6">
-            &quot;Votre vie est unique, écrivons-la ensemble !&quot;
+          <p className="mt-7 font-dancing text-3xl md:text-4xl leading-snug text-ink">
+            Votre vie est unique, écrivons-la ensemble&nbsp;!
           </p>
-          <div className="flex flex-col sm:flex-row gap-4">
-            <a
-              href="#pour-quoi"
-              className="bg-white text-navy text-xl px-8 py-4 rounded-xl shadow-xl hover:bg-gray-50 transition-all text-center flex items-center justify-center gap-2 font-semibold"
-            >
-              <span className="material-symbols-outlined">auto_stories</span>
-              Découvrir ma démarche
-            </a>
+          <div className="mt-10 flex flex-col sm:flex-row sm:items-baseline gap-6 sm:gap-8">
             <a
               href="#contact"
-              className="bg-navy text-white text-xl px-8 py-4 rounded-xl shadow-md hover:bg-navy-light transition-all text-center flex items-center justify-center"
+              className="bg-navy text-white text-2xl md:text-[1.625rem] font-bold leading-none px-11 py-4 rounded-full shadow-lg hover:bg-navy-dark transition-colors text-center sm:whitespace-nowrap"
             >
-              Me contacter
+              Prendre rendez-vous gratuitement
+            </a>
+            <a
+              href="#pour-quoi"
+              className="text-xl text-ink underline underline-offset-4 hover:text-navy-dark whitespace-nowrap"
+            >
+              Découvrir ma démarche
             </a>
           </div>
         </div>

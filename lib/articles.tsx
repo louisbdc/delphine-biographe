@@ -16,7 +16,7 @@ export interface Article {
   related: { href: string; label: string }[];
 }
 
-const link = "text-navy underline decoration-gold underline-offset-4 hover:text-gold";
+const link = "text-navy-dark underline decoration-navy/40 underline-offset-4 hover:text-ink";
 
 export const articles: Article[] = [
   {

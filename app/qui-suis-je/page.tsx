@@ -55,11 +55,11 @@ export default function QuiSuisJe() {
           <div className="grid md:grid-cols-12 gap-12 items-center">
             {/* Colonne Texte (7 cols) */}
             <div className="md:col-span-7 order-2 md:order-1">
-              <h1 className="text-5xl md:text-7xl font-serif text-navy mb-8 leading-tight fade-in">
+              <h1 className="text-5xl md:text-7xl font-serif text-ink mb-8 leading-tight fade-in">
                 Qui suis-je ?
               </h1>
-              <p className="text-2xl md:text-3xl font-serif text-navy mb-6 font-light">
-                Je m&apos;appelle <span className="font-bold italic text-gold">Delphine de Lapeyrière</span>.
+              <p className="text-2xl md:text-3xl font-serif text-ink mb-6 font-light">
+                Je m&apos;appelle <span className="italic text-ink">Delphine de Lapeyrière</span>.
               </p>
               <p className="text-lg text-navy-light leading-relaxed max-w-2xl">
                 Une passionnée des mots et des histoires de vie, prête à écouter la vôtre avec bienveillance et sensibilité.
@@ -68,7 +68,7 @@ export default function QuiSuisJe() {
 
             {/* Colonne Image (5 cols) - Style Album photo unifié */}
             <div className="md:col-span-5 order-1 md:order-2 relative">
-              <div className="absolute inset-0 bg-gold/10 transform translate-x-4 translate-y-4 rounded-xl z-0"></div>
+              <div className="absolute inset-0 bg-cream-dark transform translate-x-4 translate-y-4 rounded-xl z-0"></div>
               <div className="relative z-10 h-[500px] w-full rounded-xl overflow-hidden shadow-xl">
                 <Image
                   src="/Delphine.jpg"
@@ -92,28 +92,27 @@ export default function QuiSuisJe() {
 
             {/* Colonne Visuelle "Chapitre" */}
             <div className="md:w-1/3 flex flex-col items-center text-center md:sticky md:top-32">
-              <div className="w-20 h-20 bg-sage/10 rounded-full flex items-center justify-center mb-6 text-sage">
+              <div className="w-20 h-20 bg-cream-dark rounded-full flex items-center justify-center mb-6 text-navy-light">
                 <span className="material-symbols-outlined text-4xl">menu_book</span>
               </div>
-              <h2 className="text-3xl font-serif font-bold text-navy mb-4">Dévoreuse de livres</h2>
-              <div className="w-16 h-0.5 bg-sage/50 my-4"></div>
+              <h2 className="text-3xl font-serif font-bold text-ink mb-4">Dévoreuse de livres</h2>
             </div>
 
             {/* Colonne Récit */}
             <div className="md:w-2/3 space-y-8 text-lg text-navy-light leading-relaxed">
               <p>
-                <span className="text-5xl float-left mr-3 mt-[-8px] font-serif text-gold">D</span>
+                <span className="text-5xl float-left mr-3 mt-[-8px] font-serif text-navy-light">D</span>
                 ès que j&apos;ai su lire, j&apos;ai dévoré tout ce qui me tombait sous la main, à une vitesse folle paraît-il. Mes parents avaient du mal à suivre et moi je suivais le bibliobus dans tous ses déplacements dans mon quartier.
               </p>
 
-              <div className="pl-6 border-l-4 border-sage/30 italic text-navy/80 my-8">
+              <div className="pl-6 border-l-4 border-line italic text-ink my-8">
                 <p className="mb-4">
                   En même temps que la lecture, j&apos;ai commencé à écrire, mon journal secret. Je me revois dans notre maison familiale, j&apos;avais aménagé un petit coin tranquille dans lequel j&apos;avais installé mon bureau. Tous les soirs, consciencieusement j&apos;y consignais ma journée, mes joies, mes états d&apos;âmes et aussi le menu de la cantine !
                 </p>
               </div>
 
-              <div className="bg-cream p-8 rounded-xl border border-sage/10 relative">
-                <span className="material-symbols-outlined text-sage absolute top-6 right-6 text-2xl opacity-20">edit_note</span>
+              <div className="bg-cream p-8 rounded-xl border border-line relative">
+                <span className="material-symbols-outlined text-navy-light absolute top-6 right-6 text-2xl opacity-20">edit_note</span>
                 <p>
                   Plus tard, j&apos;ai écrit des lettres, des poèmes exprimant mon mal-être, racontant mes chagrins d&apos;amour ou mes révoltes, des nouvelles, un roman même ! Au fil de la vie, mes écrits se sont plus tournés vers les autres. En plus des lettres, à mon mari, mes enfants et ceux que j&apos;aime, je me suis mise à écrire des biographies.
                 </p>
@@ -124,7 +123,7 @@ export default function QuiSuisJe() {
       </section>
 
       {/* Chapitre 2 : Femme de marin (Fond Navy Inversé pour le contraste ou Crème foncé) */}
-      <section className="py-24 bg-navy text-cream relative">
+      <section className="py-24 bg-cream-dark text-navy-light relative">
         {/* <div className="absolute inset-0 opacity-5 bg-[url('/background.png')] bg-cover bg-center mix-blend-overlay overflow-hidden"></div> */}
 
         <div className="container mx-auto px-6 max-w-5xl relative z-10">
@@ -132,27 +131,27 @@ export default function QuiSuisJe() {
 
             {/* Colonne Visuelle "Chapitre" */}
             <div className="md:w-1/3 flex flex-col items-center text-center md:sticky md:top-32">
-              <div className="w-20 h-20 bg-white/10 rounded-full flex items-center justify-center mb-6 text-gold border border-white/20">
+              <div className="w-20 h-20 bg-white rounded-full flex items-center justify-center mb-6 text-navy-light border border-line">
                 <span className="material-symbols-outlined text-4xl">public</span>
               </div>
-              <h2 className="text-3xl font-serif font-bold text-white mb-4">Femme de marin</h2>
+              <h2 className="text-3xl font-serif font-bold text-ink mb-4">Femme de marin</h2>
             </div>
 
             {/* Colonne Récit */}
-            <div className="md:w-2/3 space-y-8 text-lg text-cream/90 leading-relaxed font-light">
+            <div className="md:w-2/3 space-y-8 text-lg leading-relaxed">
               <p>
                 Après des études d&apos;histoire et de communication, j&apos;ai eu une vie de femme de marin remplie de déménagements, d&apos;enfants, de voyages, de destinations exotiques, de rencontres, d&apos;adieux et de retrouvailles.
               </p>
 
-              <p className="text-xl text-white font-serif italic">
+              <p className="text-xl text-ink font-serif italic">
                 &quot;J&apos;ai le grand bonheur d&apos;avoir un mari merveilleux, six enfants et une belle-fille en or et depuis quelques temps, un trésor de petite-fille.&quot;
               </p>
 
               <p>
-                Ma vie ne ressemble pas à un grand lac aux eaux calmes. Je n&apos;ai pas suivi mon mari sur toutes les mers du globe mais j&apos;ai vécu quelques tempêtes, de belles accalmies et de magnifiques escales. Nous avons eu la chance d&apos;habiter à <strong className="text-gold font-normal">Tahiti</strong>, en <strong className="text-gold font-normal">Belgique</strong>, en <strong className="text-gold font-normal">Russie</strong> et en <strong className="text-gold font-normal">Afrique du Sud</strong>. J&apos;ai été aussi tour à tour toulonnaise, parisienne, crozonnaise et havraise.
+                Ma vie ne ressemble pas à un grand lac aux eaux calmes. Je n&apos;ai pas suivi mon mari sur toutes les mers du globe mais j&apos;ai vécu quelques tempêtes, de belles accalmies et de magnifiques escales. Nous avons eu la chance d&apos;habiter à Tahiti, en Belgique, en Russie et en Afrique du Sud. J&apos;ai été aussi tour à tour toulonnaise, parisienne, crozonnaise et havraise.
               </p>
 
-              <div className="bg-white/5 p-8 rounded-xl border-l-2 border-gold">
+              <div className="bg-white p-8 rounded-xl border-l-2 border-line">
                 <p>
                   Une vie trépidante au cours de laquelle il faut sans cesse se réadapter et qui laisse peu de place à la routine, encore moins à l&apos;écriture d&apos;un grand roman ! Cependant l&apos;écriture ne m&apos;a finalement jamais complètement abandonnée, j&apos;ai toujours éprouvé le besoin de coucher des mots sur le papier et sans écrire de grands romans, ma plume m&apos;a souvent démangée.
                 </p>
@@ -169,10 +168,10 @@ export default function QuiSuisJe() {
 
             {/* Colonne Visuelle "Chapitre" */}
             <div className="md:w-1/3 flex flex-col items-center text-center md:sticky md:top-32">
-              <div className="w-20 h-20 bg-gold/10 rounded-full flex items-center justify-center mb-6 text-gold">
+              <div className="w-20 h-20 bg-cream-dark rounded-full flex items-center justify-center mb-6 text-navy-light">
                 <span className="material-symbols-outlined text-4xl">history_edu</span>
               </div>
-              <h2 className="text-3xl font-serif font-bold text-navy mb-4 leading-tight">
+              <h2 className="text-3xl font-serif font-bold text-ink mb-4 leading-tight">
                 Plume d&apos;un recueil unique<br />
                 <span className="text-lg font-sans font-normal text-navy-light block mt-2">pour des personnes uniques</span>
               </h2>
@@ -188,22 +187,22 @@ export default function QuiSuisJe() {
               </p>
 
               <div className="flex gap-4 bg-white p-6 rounded-xl shadow-sm">
-                <span className="material-symbols-outlined text-gold text-3xl flex-shrink-0">sentiment_dissatisfied</span>
-                <p className="italic text-navy">
+                <span className="material-symbols-outlined text-navy-light text-3xl flex-shrink-0">sentiment_dissatisfied</span>
+                <p className="italic text-ink">
                   Mon seul regret est de ne pas les avoir questionnés plus sur certains événements, certaines décisions qu&apos;ils avaient pu prendre. Ils n&apos;étaient plus là pour me répondre…
                 </p>
               </div>
 
               {/* Bloc Formation / Crédibilité */}
-              <div className="mt-12 pt-12 border-t border-gray-200">
-                <div className="flex flex-col md:flex-row gap-6 items-center bg-sage/5 p-8 rounded-2xl border border-sage/10">
-                  <div className="bg-white p-4 rounded-full shadow-sm text-sage">
+              <div className="mt-12 pt-12 border-t border-line">
+                <div className="flex flex-col md:flex-row gap-6 items-center bg-cream-dark p-8 rounded-2xl border border-line">
+                  <div className="bg-white p-4 rounded-full shadow-sm text-navy-light">
                     <span className="material-symbols-outlined text-4xl">school</span>
                   </div>
                   <div>
-                    <h3 className="font-serif font-bold text-navy text-xl mb-2">Une formation reconnue</h3>
+                    <h3 className="font-serif font-bold text-ink text-xl mb-2">Une formation reconnue</h3>
                     <p className="text-base">
-                      Avant de me lancer et de proposer mes services à un cercle plus élargi que la famille, j&apos;ai suivi la formation <a href="https://plume-academie.com/" target="_blank" rel="noopener noreferrer" className="underline hover:text-gold">Plume Académie</a> d&apos;<strong>Anne-Sylvie Pinel</strong>. Biographe renommée depuis de nombreuses années, sa formation est de grande qualité. J&apos;y ai appris une méthodologie, les différentes manières de conduire un entretien, toutes les facettes de ce métier si passionnant !
+                      Avant de me lancer et de proposer mes services à un cercle plus élargi que la famille, j&apos;ai suivi la formation <a href="https://plume-academie.com/" target="_blank" rel="noopener noreferrer" className="underline hover:text-navy">Plume Académie</a> d&apos;Anne-Sylvie Pinel. Biographe renommée depuis de nombreuses années, sa formation est de grande qualité. J&apos;y ai appris une méthodologie, les différentes manières de conduire un entretien, toutes les facettes de ce métier si passionnant !
                     </p>
                   </div>
                 </div>
@@ -218,10 +217,10 @@ export default function QuiSuisJe() {
       {/* CTA Final */}
       <section className="py-24 bg-white text-center relative">
         <div className="container mx-auto px-6 max-w-3xl relative z-10">
-          <div className="inline-block p-4 rounded-full bg-gold/10 text-gold mb-6">
+          <div className="inline-block p-4 rounded-full bg-cream-dark text-navy-light mb-6">
             <span className="material-symbols-outlined text-4xl">edit_square</span>
           </div>
-          <h2 className="text-4xl font-serif font-bold text-navy mb-6">
+          <h2 className="text-4xl font-serif font-bold text-ink mb-6">
             Prêt à écrire votre histoire ensemble ?
           </h2>
           <p className="text-xl text-navy-light mb-10 leading-relaxed">
@@ -229,7 +228,7 @@ export default function QuiSuisJe() {
           </p>
           <a
             href="/contact"
-            className="inline-block bg-gold text-black text-xl font-bold py-4 px-10 rounded-full hover:bg-navy hover:text-white transition-all duration-300 shadow-xl hover:shadow-gold/20"
+            className="inline-block bg-navy text-white text-xl font-bold py-4 px-10 rounded-full hover:bg-navy-dark transition-all duration-300 shadow-xl"
           >
             Me contacter
           </a>

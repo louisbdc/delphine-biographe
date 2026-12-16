@@ -65,8 +65,8 @@ const BookPage = forwardRef<HTMLDivElement, PageProps>(function BookPage(
       ref={ref}
       className={
         isCover
-          ? "h-full w-full bg-cream-dark border border-gold/30 flex items-center justify-center p-8 md:p-10"
-          : "h-full w-full bg-cream border border-gold/20 relative overflow-hidden"
+          ? "h-full w-full bg-cream-dark border border-line flex items-center justify-center p-8 md:p-10"
+          : "h-full w-full bg-cream border border-line relative overflow-hidden"
       }
     >
       {isCover ? (
@@ -162,7 +162,7 @@ export default function BiographyBookModal({ excerpt, onClose }: Props) {
         >
           <BookPage variant="cover">
             <div className="text-center">
-              <span className="material-symbols-outlined text-gold text-5xl mb-4 block">
+              <span className="material-symbols-outlined text-navy-light text-5xl mb-4 block">
                 menu_book
               </span>
               <h2 className="text-2xl md:text-3xl font-serif font-bold text-black mb-6 leading-tight">
@@ -187,7 +187,7 @@ export default function BiographyBookModal({ excerpt, onClose }: Props) {
 
           <BookPage variant="back-cover">
             <div className="text-center">
-              <span className="material-symbols-outlined text-gold text-5xl mb-4 block">
+              <span className="material-symbols-outlined text-navy-light text-5xl mb-4 block">
                 edit_note
               </span>
               <p className="text-lg font-serif italic text-black mb-6">

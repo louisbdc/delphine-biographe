@@ -27,12 +27,12 @@ export default function Navigation() {
 
   return (
     <>
-      <nav className="sticky top-0 z-50 bg-cream/95 backdrop-blur-sm shadow-md border-b border-gold/20">
-        <div className="container mx-auto px-4 md:px-8 py-4 flex flex-row justify-between items-center">
+      <nav className="sticky top-0 z-50 bg-white/95 backdrop-blur-sm border-b border-line">
+        <div className="container mx-auto px-4 md:px-8 py-4 flex flex-row justify-between items-center lg:items-baseline">
           {/* Logo */}
           <a
             href="/"
-            className="hover:opacity-80 transition-opacity flex items-center gap-3 shrink-0"
+            className="hover:opacity-80 transition-opacity flex items-baseline gap-3 shrink-0"
             onClick={closeMenu}
           >
             <Image
@@ -40,28 +40,28 @@ export default function Navigation() {
               alt="Delphine de Lapeyrière - Biographe"
               width={128}
               height={128}
-              className="h-12 md:h-16 w-auto"
+              className="h-12 md:h-16 w-auto self-center"
             />
-            <span className="text-xl md:text-3xl lg:hidden xl:inline font-serif font-bold text-navy whitespace-nowrap">
+            <span className="text-xl md:text-3xl lg:hidden xl:inline font-serif font-semibold text-ink whitespace-nowrap">
               Delphine, biographe
             </span>
           </a>
 
           {/* Desktop Menu */}
-          <ul className="hidden lg:flex items-center gap-4 xl:gap-6 2xl:gap-8 text-base 2xl:text-lg font-semibold text-navy-light whitespace-nowrap">
+          <ul className="hidden lg:flex items-baseline gap-4 xl:gap-6 2xl:gap-8 text-base 2xl:text-lg text-ink whitespace-nowrap">
             {menuItems.map((item) => (
               <li key={item.href}>
                 {item.isButton ? (
                   <a
                     href={item.href}
-                    className="px-5 py-2 bg-navy text-white rounded-full hover:bg-navy-light transition-colors shadow-lg transform hover:-translate-y-0.5"
+                    className="px-6 py-3 bg-navy text-white font-bold leading-none rounded-full hover:bg-navy-dark transition-colors"
                   >
                     {item.label}
                   </a>
                 ) : (
                   <a
                     href={item.href}
-                    className="hover:text-gold transition-colors decoration-gold underline-offset-4 hover:underline"
+                    className="hover:text-navy-dark transition-colors underline-offset-4 hover:underline"
                   >
                     {item.label}
                   </a>
@@ -73,7 +73,7 @@ export default function Navigation() {
           {/* Mobile Hamburger Button */}
           <button
             onClick={toggleMenu}
-            className="lg:hidden p-2 text-navy hover:text-gold transition-colors focus:outline-none focus:ring-2 focus:ring-gold rounded"
+            className="lg:hidden p-2 text-ink hover:text-navy transition-colors focus:outline-none focus:ring-2 focus:ring-navy rounded"
             aria-label="Toggle menu"
             aria-expanded={isMenuOpen}
           >
@@ -102,7 +102,7 @@ export default function Navigation() {
       >
         <div className="flex flex-col h-full">
           {/* Menu Header */}
-          <div className="flex items-center justify-between p-4 border-b border-gold/20">
+          <div className="flex items-center justify-between p-4 border-b border-line">
             <a
               href="/"
               className="flex items-center gap-3 hover:opacity-80 transition-opacity"
@@ -115,13 +115,13 @@ export default function Navigation() {
                 height={128}
                 className="h-12 w-auto"
               />
-              <span className="text-xl font-serif font-bold text-navy">
+              <span className="text-xl font-serif font-bold text-ink">
                 Delphine, biographe
               </span>
             </a>
             <button
               onClick={closeMenu}
-              className="p-2 text-navy hover:text-gold transition-colors focus:outline-none focus:ring-2 focus:ring-gold rounded"
+              className="p-2 text-ink hover:text-navy transition-colors focus:outline-none focus:ring-2 focus:ring-navy rounded"
               aria-label="Close menu"
             >
               <X size={24} strokeWidth={2.5} />
@@ -145,7 +145,7 @@ export default function Navigation() {
                     <a
                       href={item.href}
                       onClick={closeMenu}
-                      className="block px-4 py-3 text-lg font-semibold text-navy-light hover:text-gold hover:bg-gold/10 rounded-lg transition-colors"
+                      className="block px-4 py-3 text-lg text-ink hover:text-navy-dark hover:bg-cream-dark rounded-lg transition-colors"
                     >
                       {item.label}
                     </a>

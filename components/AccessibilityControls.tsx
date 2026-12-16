@@ -65,7 +65,7 @@ export default function AccessibilityControls() {
       <span className="text-sm hidden sm:inline">Taille du texte</span>
       <button
         onClick={decreaseText}
-        className="hover:text-gold font-bold p-1 transition-colors"
+        className="hover:text-navy font-bold p-1 transition-colors"
         aria-label="Diminuer la taille du texte"
         title="Réduire le texte"
       >
@@ -73,7 +73,7 @@ export default function AccessibilityControls() {
       </button>
       <button
         onClick={resetText}
-        className="hover:text-gold font-bold p-1 transition-colors"
+        className="hover:text-navy font-bold p-1 transition-colors"
         aria-label="Taille du texte par défaut"
         title="Taille par défaut"
       >
@@ -81,7 +81,7 @@ export default function AccessibilityControls() {
       </button>
       <button
         onClick={increaseText}
-        className="hover:text-gold font-bold p-1 transition-colors"
+        className="hover:text-navy font-bold p-1 transition-colors"
         aria-label="Augmenter la taille du texte"
         title="Agrandir le texte"
       >

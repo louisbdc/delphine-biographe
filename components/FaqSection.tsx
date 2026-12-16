@@ -26,12 +26,12 @@ export default function FaqSection({ title, items }: Props) {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
       <div className="container mx-auto px-6 max-w-6xl">
         <div className="text-center mb-12">
-          <h2 className="text-4xl font-serif font-bold text-navy mb-4">{title}</h2>
+          <h2 className="text-4xl font-serif font-bold text-ink mb-4">{title}</h2>
         </div>
         <div className="grid md:grid-cols-2 gap-8">
           {items.map((item) => (
             <div key={item.question} className="bg-white p-6 rounded-2xl shadow-lg">
-              <h3 className="text-xl md:text-2xl font-serif font-bold text-navy mb-3">{item.question}</h3>
+              <h3 className="text-xl md:text-2xl font-serif font-bold text-ink mb-3">{item.question}</h3>
               <p className="text-lg text-navy-light leading-relaxed">{item.answer}</p>
             </div>
           ))}

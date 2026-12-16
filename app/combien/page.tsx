@@ -137,15 +137,15 @@ export default function Combien() {
       <section className="relative py-24 bg-cream overflow-hidden">
 
         <div className="container mx-auto px-6 max-w-4xl relative z-10">
-          <div className="text-center">
-            <h1 className="text-4xl md:text-6xl font-serif text-navy mb-8 leading-tight fade-in">
+          <div className="text-left">
+            <h1 className="text-4xl md:text-6xl font-serif text-ink mb-8 leading-tight fade-in">
               Tarif d&apos;un écrivain biographe&nbsp;: combien coûte une biographie familiale&nbsp;?
             </h1>
             <p className="text-xl md:text-2xl font-serif italic text-navy-light leading-relaxed">
               Offrir le récit de votre vie à vos proches, c&apos;est leur transmettre un trésor.
             </p>
-            <p className="text-lg md:text-xl text-navy leading-relaxed max-w-3xl mx-auto mt-8 text-left md:text-center">
-              Mon tarif est de <strong>55 € de l&apos;heure</strong>. Une séance compte 8 heures (1 h d&apos;entretien et 7 h d&apos;écriture), soit <strong>440 € par séance</strong>, réglée avant chaque entretien. Un récit ciblé revient à environ 4 400 €, une biographie complète à 6 600 € – 8 800 €, impression en plus.
+            <p className="text-lg md:text-xl text-ink leading-relaxed max-w-3xl mt-8 text-left">
+              Mon tarif est de <strong>55 € de l&apos;heure</strong>. Une séance compte 8 heures (1 h d&apos;entretien et 7 h d&apos;écriture), soit 440 € par séance, réglée avant chaque entretien. Un récit ciblé revient à environ 4 400 €, une biographie complète à 6 600 € – 8 800 €, impression en plus.
             </p>
           </div>
         </div>
@@ -159,33 +159,33 @@ export default function Combien() {
             {/* Colonne Explicative */}
             <div>
               <div className="mb-6">
-                <h2 className="text-4xl font-serif text-navy mb-4">
+                <h2 className="text-4xl font-serif text-ink mb-4">
                   Tarif horaire du biographe&nbsp;: un fonctionnement simple,<br />
-                  <span className="text-gold italic">sans surprise.</span>
+                  <span className="text-navy-light italic">sans surprise.</span>
                 </h2>
               </div>
               <p className="text-lg text-navy-light mb-6 leading-relaxed">
                 Parce que chaque histoire est unique, il est difficile de fixer un prix global à l&apos;avance.{" "}
-                <strong>J&apos;ai donc opté pour une tarification à la séance.</strong> Cela vous offre une liberté totale :
+                J&apos;ai donc opté pour une tarification à la séance. Cela vous offre une liberté totale :
                 vous maîtrisez votre budget et la longueur de votre récit.
               </p>
 
               <ul className="space-y-6 mt-8">
                 <li className="flex items-start">
-                  <span className="flex-shrink-0 w-10 h-10 rounded-full bg-cream-dark flex items-center justify-center text-gold mr-4">
+                  <span className="flex-shrink-0 w-10 h-10 rounded-full bg-cream-dark flex items-center justify-center text-navy-light mr-4">
                     <span className="material-symbols-outlined">schedule</span>
                   </span>
                   <div>
-                    <h3 className="text-xl font-serif font-bold text-navy">Travail facturé à la séance</h3>
+                    <h3 className="text-xl font-serif font-bold text-ink">Travail facturé à la séance</h3>
                     <p className="text-navy-light">Après 1h d&apos;entretien, il faut compter 7h de travail d&apos;écriture et de structuration (8 heures / séance).</p>
                   </div>
                 </li>
                 <li className="flex items-start">
-                  <span className="flex-shrink-0 w-10 h-10 rounded-full bg-cream-dark flex items-center justify-center text-gold mr-4">
+                  <span className="flex-shrink-0 w-10 h-10 rounded-full bg-cream-dark flex items-center justify-center text-navy-light mr-4">
                     <span className="material-symbols-outlined">handshake</span>
                   </span>
                   <div>
-                    <h3 className="text-xl font-serif font-bold text-navy">Paiement échelonné</h3>
+                    <h3 className="text-xl font-serif font-bold text-ink">Paiement échelonné</h3>
                     <p className="text-navy-light">Vous ne réglez qu&apos;au fur et à mesure, à chaque séance. Vous pouvez arrêter quand vous le souhaitez.</p>
                   </div>
                 </li>
@@ -194,26 +194,26 @@ export default function Combien() {
 
             {/* La Carte Tarifaire (Design Ticket/Carte) */}
             <div className="relative">
-              <div className="relative bg-navy text-white p-10 rounded-3xl shadow-2xl text-center border border-white/10">
-                <h3 className="text-2xl font-serif mb-2 text-cream">Le tarif horaire</h3>
+              <div className="relative bg-white text-navy-light p-10 rounded-3xl shadow-2xl text-center border border-line">
+                <h3 className="text-2xl font-serif mb-2">Le tarif horaire</h3>
                 <div className="flex justify-center items-baseline gap-2 my-6">
                   <span className="text-6xl font-bold font-serif">55€ / heure</span>
                 </div>
 
-                <div className="w-full h-px bg-white/20 my-6"></div>
+                <div className="w-full h-px bg-line my-6"></div>
 
-                <p className="text-lg mb-6 font-light">Pour mémoire</p>
+                <p className="text-lg mb-6">Pour mémoire</p>
                 <ul className="text-left space-y-3 mb-8 px-4">
                   <li className="flex items-center gap-3">
-                    <span className="material-symbols-outlined text-gold">timer</span>
+                    <span className="material-symbols-outlined text-navy-light">timer</span>
                     <span>Une séance = 8h (1h d&apos;entretien + 7h de travail)</span>
                   </li>
                   <li className="flex items-center gap-3">
-                    <span className="material-symbols-outlined text-gold">payments</span>
+                    <span className="material-symbols-outlined text-navy-light">payments</span>
                     <span>Paiement échelonné au fil des entretiens</span>
                   </li>
                 </ul>
-                <p className="text-sm text-white/50 italic">
+                <p className="text-sm text-navy-light italic">
                   *Chaque séance doit être réglée en avance.
                 </p>
               </div>
@@ -227,7 +227,7 @@ export default function Combien() {
       <section className="py-20 bg-cream">
         <div className="container mx-auto px-6 max-w-5xl">
           <div className="text-center mb-16">
-            <h2 className="text-3xl md:text-4xl font-serif text-navy mb-4">Quel budget prévoir au total ?</h2>
+            <h2 className="text-3xl md:text-4xl font-serif text-ink mb-4">Quel budget prévoir au total ?</h2>
             <p className="text-navy-light text-lg">Voici deux exemples fréquents pour vous aider à estimer votre projet.</p>
           </div>
 
@@ -235,19 +235,19 @@ export default function Combien() {
             {/* Scénario 1 */}
             <a
               href="/contact"
-              className="group relative bg-white p-8 rounded-2xl shadow-sm hover:shadow-2xl hover:-translate-y-2 hover:scale-[1.02] transition-all duration-300 flex flex-col h-full focus:outline-none focus-visible:ring-2 focus-visible:ring-gold focus-visible:ring-offset-2"
+              className="group relative bg-white p-8 rounded-2xl shadow-sm hover:shadow-2xl hover:-translate-y-2 hover:scale-[1.02] transition-all duration-300 flex flex-col h-full focus:outline-none focus-visible:ring-2 focus-visible:ring-navy focus-visible:ring-offset-2"
             >
-              <h3 className="text-2xl font-serif text-navy mb-4">Le récit ciblé</h3>
+              <h3 className="text-2xl font-serif text-ink mb-4">Le récit ciblé</h3>
               <p className="text-navy-light mb-6 min-h-[3rem]">
                 Idéal pour raconter une période précise (enfance, guerre, rencontre) ou un événement marquant.
               </p>
               <div className="flex items-baseline gap-2 mb-2">
-                <span className="text-3xl font-bold text-navy">~ 4 400 €</span>
+                <span className="text-3xl font-bold text-ink">~ 4 400 €</span>
               </div>
-              <p className="text-sm text-gray-400 mb-2">Estimé sur 10 séances</p>
+              <p className="text-sm text-navy-light mb-2">Estimé sur 10 séances</p>
 
-              <div className="mt-auto pt-5 mt-3 border-t border-gold/20 opacity-0 group-hover:opacity-100 group-focus-within:opacity-100 transition-opacity duration-300">
-                <span className="inline-flex items-center justify-center gap-2 w-full px-6 py-3 rounded-full bg-navy text-white font-semibold group-hover:bg-gold group-hover:text-black transition-colors">
+              <div className="mt-auto pt-5 mt-3 border-t border-line opacity-0 group-hover:opacity-100 group-focus-within:opacity-100 transition-opacity duration-300">
+                <span className="inline-flex items-center justify-center gap-2 w-full px-6 py-3 rounded-full bg-navy text-white font-semibold group-hover:bg-navy-dark transition-colors">
                   Me contacter
                   <span className="material-symbols-outlined text-base">arrow_forward</span>
                 </span>
@@ -257,19 +257,19 @@ export default function Combien() {
             {/* Scénario 2 */}
             <a
               href="/contact"
-              className="group relative bg-white p-8 rounded-2xl shadow-sm hover:shadow-2xl hover:-translate-y-2 hover:scale-[1.02] transition-all duration-300 flex flex-col h-full focus:outline-none focus-visible:ring-2 focus-visible:ring-gold focus-visible:ring-offset-2"
+              className="group relative bg-white p-8 rounded-2xl shadow-sm hover:shadow-2xl hover:-translate-y-2 hover:scale-[1.02] transition-all duration-300 flex flex-col h-full focus:outline-none focus-visible:ring-2 focus-visible:ring-navy focus-visible:ring-offset-2"
             >
-              <h3 className="text-2xl font-serif text-navy mb-4">La biographie complète</h3>
+              <h3 className="text-2xl font-serif text-ink mb-4">La biographie complète</h3>
               <p className="text-navy-light mb-6 min-h-[3rem]">
                 Le livre de toute une vie. De votre naissance à aujourd&apos;hui, une œuvre exhaustive et détaillée.
               </p>
               <div className="flex items-baseline gap-2 mb-2">
-                <span className="text-3xl font-bold text-navy">~ 6 600 € à 8 800 €</span>
+                <span className="text-3xl font-bold text-ink">~ 6 600 € à 8 800 €</span>
               </div>
-              <p className="text-sm text-gray-400 mb-2">Estimé entre 15 et 20 séances</p>
+              <p className="text-sm text-navy-light mb-2">Estimé entre 15 et 20 séances</p>
 
-              <div className="mt-auto pt-5 mt-3 border-t border-gold/20 opacity-0 group-hover:opacity-100 group-focus-within:opacity-100 transition-opacity duration-300">
-                <span className="inline-flex items-center justify-center gap-2 w-full px-6 py-3 rounded-full bg-navy text-white font-semibold group-hover:bg-gold group-hover:text-black transition-colors">
+              <div className="mt-auto pt-5 mt-3 border-t border-line opacity-0 group-hover:opacity-100 group-focus-within:opacity-100 transition-opacity duration-300">
+                <span className="inline-flex items-center justify-center gap-2 w-full px-6 py-3 rounded-full bg-navy text-white font-semibold group-hover:bg-navy-dark transition-colors">
                   Me contacter
                   <span className="material-symbols-outlined text-base">arrow_forward</span>
                 </span>
@@ -283,22 +283,22 @@ export default function Combien() {
       <section className="py-20 bg-white">
         <div className="container mx-auto px-6 max-w-3xl">
           <div className="text-center mb-10">
-            <h2 className="text-3xl md:text-4xl font-serif text-navy mb-4">Prix d&apos;une biographie selon le nombre de séances</h2>
+            <h2 className="text-3xl md:text-4xl font-serif text-ink mb-4">Prix d&apos;une biographie selon le nombre de séances</h2>
             <p className="text-navy-light text-lg">
               Chaque séance compte 8 heures à 55 €&nbsp;: 1 heure d&apos;entretien et 7 heures d&apos;écriture. Le prix total dépend donc simplement du nombre d&apos;entretiens.
             </p>
           </div>
-          <div className="overflow-x-auto rounded-2xl border border-gold/20 shadow-sm">
-            <table className="w-full text-left text-navy">
+          <div className="overflow-x-auto rounded-2xl border border-line shadow-sm">
+            <table className="w-full text-left text-ink">
               <caption className="sr-only">Tarif de la biographie selon le nombre de séances, hors impression</caption>
-              <thead className="bg-navy text-white">
+              <thead className="bg-cream-dark text-ink">
                 <tr>
                   <th scope="col" className="px-6 py-4 font-serif">Nombre de séances</th>
                   <th scope="col" className="px-6 py-4 font-serif">Type de projet</th>
                   <th scope="col" className="px-6 py-4 font-serif text-right">Prix (hors impression)</th>
                 </tr>
               </thead>
-              <tbody className="divide-y divide-gold/10 bg-cream/40">
+              <tbody className="divide-y divide-line bg-cream/40">
                 {PRICE_ROWS.map((row) => (
                   <tr key={row.sessions}>
                     <td className="px-6 py-4 font-semibold">{row.sessions} séances</td>
@@ -316,18 +316,18 @@ export default function Combien() {
       {/* Comparer les tarifs des biographes */}
       <section className="py-20 bg-cream">
         <div className="container mx-auto px-6 max-w-4xl">
-          <h2 className="text-3xl md:text-4xl font-serif text-navy mb-4 text-center">Tarifs des écrivains biographes&nbsp;: comment comparer&nbsp;?</h2>
+          <h2 className="text-3xl md:text-4xl font-serif text-ink mb-4 text-center">Tarifs des écrivains biographes&nbsp;: comment comparer&nbsp;?</h2>
           <div className="grid md:grid-cols-3 gap-6">
             <div className="bg-white p-6 rounded-2xl shadow-sm">
-              <h3 className="text-xl font-serif font-bold text-navy mb-3">À l&apos;heure</h3>
+              <h3 className="text-xl font-serif font-bold text-ink mb-3">À l&apos;heure</h3>
               <p className="text-navy-light leading-relaxed">C&apos;est mon choix&nbsp;: vous payez le temps réellement passé, séance par séance, sans engagement sur la durée totale.</p>
             </div>
             <div className="bg-white p-6 rounded-2xl shadow-sm">
-              <h3 className="text-xl font-serif font-bold text-navy mb-3">À la page</h3>
+              <h3 className="text-xl font-serif font-bold text-ink mb-3">À la page</h3>
               <p className="text-navy-light leading-relaxed">Le prix suit la longueur du livre. Vérifiez ce qu&apos;on appelle une «&nbsp;page&nbsp;» et si les entretiens sont comptés en plus.</p>
             </div>
             <div className="bg-white p-6 rounded-2xl shadow-sm">
-              <h3 className="text-xl font-serif font-bold text-navy mb-3">Au forfait</h3>
+              <h3 className="text-xl font-serif font-bold text-ink mb-3">Au forfait</h3>
               <p className="text-navy-light leading-relaxed">Un prix fixé d&apos;avance. Demandez combien d&apos;entretiens et de relectures il comprend, et ce qui se passe s&apos;il en faut davantage.</p>
             </div>
           </div>
@@ -341,32 +341,32 @@ export default function Combien() {
       <section className="py-20 bg-white">
         <div className="container mx-auto px-6 max-w-5xl">
           <div className="text-center mb-12">
-            <h2 className="text-3xl font-serif text-navy mb-4">Les coûts annexes à prévoir</h2>
+            <h2 className="text-3xl font-serif text-ink mb-4">Les coûts annexes à prévoir</h2>
           </div>
 
           <div className="grid md:grid-cols-2 gap-12">
             {/* Impression */}
             <div className="flex gap-6">
               <div className="flex-shrink-0">
-                <div className="w-12 h-12 bg-navy/5 rounded-xl flex items-center justify-center text-navy">
+                <div className="w-12 h-12 bg-navy/5 rounded-xl flex items-center justify-center text-ink">
                   <span className="material-symbols-outlined text-2xl">menu_book</span>
                 </div>
               </div>
               <div>
-                <h3 className="text-xl font-serif text-navy mb-3 font-bold">L&apos;impression des livres</h3>
+                <h3 className="text-xl font-serif text-ink mb-3 font-bold">L&apos;impression des livres</h3>
                 <p className="text-navy-light leading-relaxed mb-4">
                   Ce coût est réglé directement à l&apos;imprimeur à la fin du projet. Le prix dépend du nombre de pages, de photos et de la qualité du papier.
                 </p>
-                <div className="bg-cream p-4 rounded-lg border border-gray-100">
-                  <p className="text-sm font-bold text-navy mb-2">Exemples de tarifs unitaires :</p>
+                <div className="bg-cream p-4 rounded-lg border border-line">
+                  <p className="text-sm font-bold text-ink mb-2">Exemples de tarifs unitaires :</p>
                   <ul className="text-sm text-navy-light space-y-2">
                     <li className="flex justify-between">
                       <span>Livre court (90 pages)</span>
-                      <span className="font-semibold text-navy">~ 17 € / livre</span>
+                      <span className="font-semibold text-ink">~ 17 € / livre</span>
                     </li>
-                    <li className="flex justify-between border-t border-gray-200 pt-2">
+                    <li className="flex justify-between border-t border-line pt-2">
                       <span>Grand livre (460 pages)</span>
-                      <span className="font-semibold text-navy">~ 22 € / livre</span>
+                      <span className="font-semibold text-ink">~ 22 € / livre</span>
                     </li>
                   </ul>
                 </div>
@@ -376,14 +376,14 @@ export default function Combien() {
             {/* Transport */}
             <div className="flex gap-6">
               <div className="flex-shrink-0">
-                <div className="w-12 h-12 bg-navy/5 rounded-xl flex items-center justify-center text-navy">
+                <div className="w-12 h-12 bg-navy/5 rounded-xl flex items-center justify-center text-ink">
                   <span className="material-symbols-outlined text-2xl">train</span>
                 </div>
               </div>
               <div>
-                <h3 className="text-xl font-serif text-navy mb-3 font-bold">Déplacements</h3>
+                <h3 className="text-xl font-serif text-ink mb-3 font-bold">Déplacements</h3>
                 <p className="text-navy-light leading-relaxed mb-4">
-                  Basée dans le <strong>78</strong>, je me déplace dans toute la France.
+                  Basée dans le 78, je me déplace dans toute la France.
                 </p>
                 <p className="text-navy-light leading-relaxed">
                   Si vous résidez en dehors de la région parisienne, les frais de transport (train/voiture) et éventuellement d&apos;hébergement seront à votre charge. Nous pouvons aussi alterner avec des séances en visio pour réduire ces coûts.
@@ -397,25 +397,25 @@ export default function Combien() {
       <FaqSection title="Questions sur les tarifs" items={FAQ_ITEMS} />
 
       {/* CTA Final : Sobre et Direct */}
-      <section className="py-24 bg-navy relative overflow-hidden">
+      <section className="py-24 bg-cream-dark relative overflow-hidden">
 
         <div className="container mx-auto px-6 max-w-3xl text-center relative z-10">
-          <h2 className="text-4xl font-serif text-white mb-6">
+          <h2 className="text-4xl font-serif text-ink mb-6">
             Votre histoire mérite d&apos;être racontée
           </h2>
-          <p className="text-xl text-cream/90 mb-10 font-light">
+          <p className="text-xl mb-10">
             Discutons simplement de votre projet. Le premier contact est gratuit et sans engagement.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <a
               href="/contact"
-              className="bg-gold text-black px-8 py-4 rounded-full font-bold hover:bg-white transition-all duration-300 shadow-lg hover:shadow-gold/20"
+              className="bg-navy text-white px-8 py-4 rounded-full font-bold hover:bg-navy-dark transition-all duration-300 shadow-lg"
             >
               Me contacter
             </a>
             <a
               href="tel:+33619426686"
-              className="px-8 py-4 rounded-full border border-white/30 text-white font-medium hover:bg-white/10 transition-all duration-300"
+              className="px-8 py-4 rounded-full border border-line text-ink font-medium hover:bg-white transition-all duration-300"
             >
               06 19 42 66 86
             </a>

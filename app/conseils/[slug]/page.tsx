@@ -81,10 +81,10 @@ export default async function ArticlePage({ params }: Props) {
 
       <article>
         <header className="py-20 bg-cream">
-          <div className="container mx-auto px-6 max-w-3xl text-center">
-            <h1 className="text-4xl md:text-6xl font-serif text-navy mb-6 leading-tight">{article.title}</h1>
+          <div className="container mx-auto px-6 max-w-3xl text-left">
+            <h1 className="text-4xl md:text-6xl font-serif text-ink mb-6 leading-tight">{article.title}</h1>
             <p className="text-navy-light">
-              Par <a href="/qui-suis-je" className="underline decoration-gold underline-offset-4">Delphine de Lapeyrière</a>, biographe familiale ·{" "}
+              Par <a href="/qui-suis-je" className="underline decoration-navy/40 underline-offset-4">Delphine de Lapeyrière</a>, biographe familiale ·{" "}
               <time dateTime={article.datePublished}>
                 {new Date(article.datePublished).toLocaleDateString("fr-FR", { dateStyle: "long" })}
               </time>
@@ -107,7 +107,7 @@ export default async function ArticlePage({ params }: Props) {
             <div className={PROSE}>{article.content}</div>
 
             <div className="mt-16 p-8 bg-cream-dark rounded-2xl text-center">
-              <p className="text-2xl font-serif text-navy mb-6">Envie de transmettre votre histoire ?</p>
+              <p className="text-2xl font-serif text-ink mb-6">Envie de transmettre votre histoire ?</p>
               <a
                 href="/contact"
                 className="inline-block bg-navy text-white text-2xl font-bold py-5 px-12 rounded-full shadow-md hover:bg-navy-light transition-colors"

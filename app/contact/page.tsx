@@ -69,7 +69,7 @@ export default function ContactPage() {
       <div className="bg-cream flex flex-col items-center py-16 md:py-24 px-4 sm:px-6">
 
         {/* CONTENEUR PRINCIPAL : Plus large (max-w-6xl) pour donner de l'espace */}
-        <h1 className="text-4xl md:text-5xl font-serif text-navy text-center mb-12 max-w-4xl leading-tight">Contacter Delphine de Lapeyrière, biographe familiale</h1>
+        <h1 className="text-4xl md:text-5xl font-serif text-ink mb-12 max-w-4xl leading-tight">Contacter Delphine de Lapeyrière, biographe familiale</h1>
         <ContactCard className="w-full max-w-6xl min-h-[700px]" />
       </div>
       <FaqSection title="Avant de me contacter" items={FAQ_ITEMS} />

@@ -72,7 +72,7 @@ export default function Timeline({ items }: TimelineProps) {
   return (
     <div ref={containerRef} className="relative mt-10 w-full">
       {/* Static track */}
-      <div className="pointer-events-none absolute left-[1.25rem] top-0 h-full w-px bg-navy/20 md:left-1/2 md:-translate-x-1/2" />
+      <div className="pointer-events-none absolute left-[1.25rem] top-0 h-full w-px bg-line md:left-1/2 md:-translate-x-1/2" />
 
       {/* Progress fill tied to viewport center */}
       <div
@@ -81,7 +81,7 @@ export default function Timeline({ items }: TimelineProps) {
         style={{
           height: `${progressPx}px`,
           background:
-            "linear-gradient(to bottom, rgb(var(--color-gold) / 1), rgb(var(--color-gold) / 0))",
+            "linear-gradient(to bottom, rgb(var(--color-ink) / 0.5), rgb(var(--color-ink) / 0))",
         }}
       />
 
@@ -101,7 +101,7 @@ export default function Timeline({ items }: TimelineProps) {
                 : "md:col-start-1 md:text-right"
                 }`}>
                 <h4
-                  className={`text-lg md:text-xl font-serif font-semibold ${isActive ? "text-gold" : "text-navy-light"
+                  className={`text-lg md:text-xl font-serif font-semibold ${isActive ? "text-ink" : "text-navy-light"
                     }`}
                 >
                   {step.title}
@@ -127,12 +127,12 @@ export default function Timeline({ items }: TimelineProps) {
                     checkpointRefs.current[index] = el;
                   }}
                   className={`relative inline-flex h-4 w-4 items-center justify-center rounded-full border-2 ${isActive
-                    ? "border-gold bg-cream"
-                    : "border-navy/40 bg-cream-dark"
+                    ? "border-line bg-cream"
+                    : "border-line bg-cream-dark"
                     }`}
                 >
                   <span
-                    className={`block h-2 w-2 rounded-full ${isActive ? "bg-gold" : "bg-navy/40"
+                    className={`block h-2 w-2 rounded-full ${isActive ? "bg-ink" : "bg-navy-light/40"
                       }`}
                   />
                 </span>
@@ -140,12 +140,12 @@ export default function Timeline({ items }: TimelineProps) {
 
               {/* Content - Right by default, Left when reversed */}
               <div className={`col-start-2 row-start-2 md:row-start-1 ${isReversed
-                ? "md:col-start-1 md:text-right"
+                ? "md:col-start-1"
                 : "md:col-start-3"
                 }`}>
-                <div className="rounded-3xl border border-navy/20 bg-cream p-6 shadow-lg backdrop-blur">
+                <div className="rounded-3xl border border-line bg-cream px-8 py-6 shadow-lg">
                   {step.headline ? (
-                    <h5 className="text-lg md:text-xl font-serif font-semibold text-navy">
+                    <h5 className="text-lg md:text-xl font-serif font-semibold text-ink">
                       {step.headline}
                     </h5>
                   ) : null}

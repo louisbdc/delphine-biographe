@@ -62,11 +62,11 @@ export default function PourQui() {
       <section className="relative py-24 bg-cream overflow-hidden">
 
         <div className="container mx-auto px-6 max-w-4xl relative z-10">
-          <div className="text-center">
-            <h1 className="text-5xl md:text-7xl font-serif text-navy mb-8 leading-tight fade-in">
+          <div className="text-left">
+            <h1 className="text-5xl md:text-7xl font-serif text-ink mb-8 leading-tight fade-in">
               Offrir une biographie, pour qui&nbsp;?
             </h1>
-            <p className="text-lg text-navy-light leading-relaxed max-w-3xl mx-auto">
+            <p className="text-lg text-navy-light leading-relaxed max-w-3xl">
               La biographie familiale s&apos;adresse à tous ceux qui souhaitent préserver et transmettre leurs souvenirs,
               qu&apos;il s&apos;agisse d&apos;un cadeau à offrir, d&apos;un cadeau à se faire, ou d&apos;une manière de ne pas oublier.
             </p>
@@ -75,21 +75,21 @@ export default function PourQui() {
       </section>
 
       {/* Section 1 : Un cadeau à offrir (Layout Image à Droite) */}
-      <section className="py-24 bg-white border-b border-gray-100">
+      <section className="py-24 bg-white border-b border-line">
         <div className="container mx-auto px-6 max-w-6xl">
           <div className="grid md:grid-cols-12 gap-12 items-center">
 
             {/* Colonne Texte (7 cols) */}
             <div className="md:col-span-7 md:pr-12 order-2 md:order-1">
               <div className="mb-8">
-                <h2 className="text-4xl font-serif text-navy mb-4">
+                <h2 className="text-4xl font-serif text-ink mb-4">
                   Offrir une biographie à ses parents ou grands-parents
                 </h2>
               </div>
 
               <div className="text-lg text-navy-light space-y-6 leading-relaxed">
                 <p>
-                  <span className="text-5xl float-left mr-3 mt-[-8px] font-serif text-gold">V</span>
+                  <span className="text-5xl float-left mr-3 mt-[-8px] font-serif text-navy-light">V</span>
                   ous avez une grand-mère qui aime raconter ses souvenirs, ou un grand-père plutôt silencieux
                   mais vous savez que sa vie a été riche. Vous aimez écouter les souvenirs des plus anciens,
                   vous leur posez souvent des questions sur leur vie.
@@ -97,10 +97,10 @@ export default function PourQui() {
 
                 {/* Encart "Highlight" style citation */}
                 <div className="relative bg-cream p-8 rounded-xl mt-8">
-                  <span className="absolute -top-4 -right-4 w-12 h-12 bg-white rounded-full flex items-center justify-center shadow-md text-gold">
+                  <span className="absolute -top-4 -right-4 w-12 h-12 bg-white rounded-full flex items-center justify-center shadow-md text-navy-light">
                     <span className="material-symbols-outlined text-2xl">card_giftcard</span>
                   </span>
-                  <p className="text-navy font-serif text-xl italic">
+                  <p className="text-ink font-serif text-xl italic">
                     Offrez-leur de raconter leurs souvenirs et d&apos;en faire un livre. C&apos;est un magnifique cadeau
                     pour eux et pour vous !
                   </p>
@@ -110,7 +110,7 @@ export default function PourQui() {
 
             {/* Colonne Image (5 cols) */}
             <div className="md:col-span-5 relative order-1 md:order-2">
-              <div className="absolute inset-0 bg-gold/10 transform translate-x-4 translate-y-4 rounded-2xl z-0"></div>
+              <div className="absolute inset-0 bg-cream-dark transform translate-x-4 translate-y-4 rounded-2xl z-0"></div>
               <div className="relative z-10 h-[500px] w-full rounded-2xl overflow-hidden shadow-2xl">
                 <Image
                   src="/present_to_offer.jpg"
@@ -132,7 +132,7 @@ export default function PourQui() {
 
             {/* Colonne Image (5 cols) */}
             <div className="md:col-span-5 relative">
-              <div className="absolute inset-0 bg-sage/10 transform -translate-x-4 translate-y-4 rounded-2xl z-0"></div>
+              <div className="absolute inset-0 bg-cream-dark transform -translate-x-4 translate-y-4 rounded-2xl z-0"></div>
               <div className="relative z-10 h-[500px] w-full rounded-2xl overflow-hidden shadow-2xl">
                 <Image
                   src="/Gift_to_make_yourself.jpg"
@@ -147,10 +147,9 @@ export default function PourQui() {
             {/* Colonne Texte (7 cols) */}
             <div className="md:col-span-7 md:pl-12">
               <div className="mb-8">
-                <h2 className="text-4xl font-serif text-navy mb-4">
+                <h2 className="text-4xl font-serif text-ink mb-4">
                   Un cadeau à se faire
                 </h2>
-                <div className="w-16 h-0.5 bg-sage/50"></div>
               </div>
 
               <div className="text-lg text-navy-light space-y-6 leading-relaxed">
@@ -162,9 +161,9 @@ export default function PourQui() {
                 {/* Encart "Highlight" */}
                 <div className="bg-white p-8 rounded-xl shadow-sm mt-8 flex gap-4">
                   <div className="flex-shrink-0 mt-1">
-                    <span className="material-symbols-outlined text-3xl text-gold">healing</span>
+                    <span className="material-symbols-outlined text-3xl text-navy-light">healing</span>
                   </div>
-                  <p className="text-navy font-medium">
+                  <p className="text-ink font-medium">
                     Écrire votre histoire, c&apos;est aussi un chemin vers la guérison et la transmission de votre
                     expérience unique.
                   </p>
@@ -179,12 +178,12 @@ export default function PourQui() {
       <section className="py-24 bg-white relative">
         <div className="container mx-auto px-6 max-w-4xl">
           <div className="text-center mb-12">
-            <h2 className="text-4xl md:text-5xl font-serif text-navy mb-4">
+            <h2 className="text-4xl md:text-5xl font-serif text-ink mb-4">
               Pour ne pas oublier
             </h2>
           </div>
 
-          <div className="bg-cream-dark rounded-3xl p-8 md:p-12 shadow-xl border border-gray-100 relative">
+          <div className="bg-cream-dark rounded-3xl p-8 md:p-12 shadow-xl border border-line relative">
             {/* Image décorative fondue ou petite illustration */}
             <div className="grid md:grid-cols-2 gap-10 items-center">
               <div className="space-y-6 text-lg text-navy-light leading-relaxed">
@@ -193,7 +192,7 @@ export default function PourQui() {
                   révolue. Que diriez-vous d&apos;en faire un livre en y ajoutant votre touche, des renseignements,
                   des photos, votre témoignage ?
                 </p>
-                <p className="font-serif text-xl text-navy italic border-l-4 border-gold pl-6">
+                <p className="font-serif text-xl text-ink italic border-l-4 border-line pl-6">
                   &quot;Transformez vos archives en un récit vivant qui préservera ces précieux souvenirs pour les
                   générations futures.&quot;
                 </p>
@@ -216,18 +215,18 @@ export default function PourQui() {
       <FaqSection title="Offrir une biographie : vos questions" items={FAQ_ITEMS} />
 
       {/* CTA Final */}
-      <section className="py-24 bg-navy text-white text-center">
+      <section className="py-24 bg-cream-dark text-navy-light text-center">
         <div className="container mx-auto px-6 max-w-3xl">
           <h2 className="text-4xl font-serif font-bold mb-8">
             Prêt à commencer votre histoire ?
           </h2>
-          <p className="text-xl text-cream/90 mb-10 font-light">
+          <p className="text-xl mb-10">
             Que vous souhaitiez offrir ce cadeau précieux ou l&apos;offrir à vous-même,
             je suis là pour vous accompagner dans cette belle aventure.
           </p>
           <a
             href="/contact"
-            className="inline-block bg-gold text-black text-xl font-bold py-4 px-10 rounded-full hover:bg-white transition-all duration-300 shadow-lg hover:shadow-gold/20"
+            className="inline-block bg-navy text-white text-xl font-bold py-4 px-10 rounded-full hover:bg-navy-dark transition-all duration-300 shadow-lg"
           >
             Me contacter
           </a>

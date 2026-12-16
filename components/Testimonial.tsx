@@ -35,7 +35,7 @@ export default function Testimonial() {
   return (
     <section
       id="avis"
-      className="py-24 bg-navy text-cream relative overflow-hidden"
+      className="py-24 bg-cream-dark text-navy-light relative overflow-hidden"
       aria-label="Témoignages clients"
     >
       {/* Décoration d'arrière-plan (Stylo) */}
@@ -55,20 +55,20 @@ export default function Testimonial() {
       <div className="container mx-auto px-4 md:px-6 relative z-10 max-w-5xl">
 
         {/* En-tête de section */}
-        <div className="text-center mb-12">
-          <h2 className="text-3xl md:text-4xl font-serif text-white">
+        <div className="mb-12">
+          <h2 className="text-3xl md:text-4xl font-serif text-ink">
             Ce qu&apos;ils disent de notre aventure
           </h2>
         </div>
 
         {/* Zone du slider interactif */}
         <div
-          className="relative bg-white/5 rounded-3xl p-8 md:p-12 border border-white/10 shadow-2xl backdrop-blur-sm"
+          className="relative bg-white rounded-3xl p-8 md:p-12 border border-line shadow-lg"
           onMouseEnter={() => setIsPaused(true)}
           onMouseLeave={() => setIsPaused(false)}
         >
           {/* Guillemets décoratifs */}
-          <div className="absolute top-6 left-8 text-gold opacity-30 select-none">
+          <div className="absolute top-6 left-8 text-navy-light opacity-30 select-none">
             <span className="material-symbols-outlined text-6xl md:text-8xl">format_quote</span>
           </div>
 
@@ -77,16 +77,16 @@ export default function Testimonial() {
             {testimonials.map((item, index) => (
               <div
                 key={item.id}
-                className={`col-start-1 row-start-1 w-full flex flex-col justify-center items-center text-center transition-opacity duration-1000 ease-in-out px-4 md:px-12 ${index === currentIndex ? "opacity-100 z-10" : "opacity-0 z-0 pointer-events-none"
+                className={`col-start-1 row-start-1 w-full flex flex-col justify-center items-start text-left transition-opacity duration-1000 ease-in-out px-4 md:px-12 ${index === currentIndex ? "opacity-100 z-10" : "opacity-0 z-0 pointer-events-none"
                   }`}
                 aria-hidden={index !== currentIndex}
               >
-                <p className="text-xl md:text-2xl font-serif italic leading-relaxed md:leading-relaxed text-cream mb-8">
+                <p className="text-xl md:text-2xl font-serif italic leading-relaxed md:leading-relaxed mb-8">
                   &quot;{item.text}&quot;
                 </p>
 
                 <div className="mt-4">
-                  <p className="text-gold font-bold text-lg">
+                  <p className="text-navy-light text-lg">
                     {item.author}
                   </p>
                 </div>
@@ -100,7 +100,7 @@ export default function Testimonial() {
             {/* Bouton Précédent */}
             <button
               onClick={prevSlide}
-              className="pointer-events-auto w-12 h-12 rounded-full bg-navy/80 hover:bg-gold text-white hover:text-black border border-white/20 flex items-center justify-center transition-all duration-300 hover:scale-110 focus:outline-none focus:ring-2 focus:ring-gold"
+              className="pointer-events-auto w-12 h-12 rounded-full bg-navy/80 hover:bg-navy-dark text-ink border border-line flex items-center justify-center transition-all duration-300 hover:scale-110 focus:outline-none focus:ring-2 focus:ring-navy"
               aria-label="Témoignage précédent"
               title="Précédent"
             >
@@ -110,7 +110,7 @@ export default function Testimonial() {
             {/* Bouton Suivant */}
             <button
               onClick={nextSlide}
-              className="pointer-events-auto w-12 h-12 rounded-full bg-navy/80 hover:bg-gold text-white hover:text-black border border-white/20 flex items-center justify-center transition-all duration-300 hover:scale-110 focus:outline-none focus:ring-2 focus:ring-gold"
+              className="pointer-events-auto w-12 h-12 rounded-full bg-navy/80 hover:bg-navy-dark text-ink border border-line flex items-center justify-center transition-all duration-300 hover:scale-110 focus:outline-none focus:ring-2 focus:ring-navy"
               aria-label="Témoignage suivant"
               title="Suivant"
             >
@@ -125,8 +125,8 @@ export default function Testimonial() {
                 key={index}
                 onClick={() => setCurrentIndex(index)}
                 className={`h-3 rounded-full transition-all duration-500 ${index === currentIndex
-                  ? "w-8 bg-gold"
-                  : "w-3 bg-white/20 hover:bg-white/40"
+                  ? "w-8 bg-navy"
+                  : "w-3 bg-line hover:bg-navy-light/40"
                   }`}
                 aria-label={`Aller au témoignage ${index + 1}`}
                 aria-current={index === currentIndex ? "true" : "false"}
@@ -135,8 +135,8 @@ export default function Testimonial() {
           </div>
         </div>
 
-        <div className="text-center mt-6">
-          <a href="/avis" className="inline-block mt-6 text-gold font-bold underline underline-offset-4 hover:text-white">
+        <div className="mt-6">
+          <a href="/avis" className="inline-block mt-6 text-navy-dark underline underline-offset-4 hover:text-ink">
             Lire tous les avis sur mon travail de biographe
           </a>
         </div>

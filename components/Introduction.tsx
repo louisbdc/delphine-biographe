@@ -7,7 +7,7 @@ export default function Introduction() {
         <div className="grid md:grid-cols-2 gap-12 items-center">
           {/* Visual for Intro */}
           <div className="order-2 md:order-1 relative">
-            <div className="absolute -top-4 -left-4 w-full h-full border-2 border-gold rounded-2xl z-0"></div>
+            <div className="absolute -top-4 -left-4 w-full h-full border-2 border-line rounded-2xl z-0"></div>
             <Image
               src="/delphine_first_page.jpg"
               alt="Bibliothèque personnelle - Organisation de souvenirs et mémoires"
@@ -20,7 +20,7 @@ export default function Introduction() {
 
           {/* Text Content */}
           <div className="order-1 md:order-2">
-            <h2 className="text-4xl font-serif font-bold text-gold mb-8">
+            <h2 className="text-4xl font-serif font-bold text-navy-light mb-8">
               Écrire le livre de votre vie
             </h2>
 
@@ -28,17 +28,17 @@ export default function Introduction() {
               <p>
                 Je propose de vous prêter mon oreille pour écouter vos souvenirs
                 remonter doucement à la surface. Et avant que le vent ne les emporte{" "}
-                <strong>je les mettrai en mots</strong> pour écrire le livre de votre
+                je les mettrai en mots pour écrire le livre de votre
                 vie.
               </p>
               <p>
                 Lorsque les histoires ne sont pas écrites, elles finissent
                 malheureusement par disparaître. Je m&apos;adapterai à votre style afin que
-                les lecteurs entendent <strong>votre voix</strong> sous ma plume
+                les lecteurs entendent votre voix sous ma plume
                 caméléon.
               </p>
               <p className="bg-cream-dark p-6 rounded-xl">
-                <span className="material-symbols-outlined text-gold float-left mr-3 text-3xl">
+                <span className="material-symbols-outlined text-navy-light float-left mr-3 text-3xl">
                   diversity_3
                 </span>
                 Vous êtes parents, peut-être même déjà grands-parents, ce sera un beau
@@ -46,12 +46,12 @@ export default function Introduction() {
               </p>
               <p>
                 Vous souhaitez plutôt offrir ce livre à un parent ou à un grand-parent ?{" "}
-                <a href="/pour-qui" className="text-gold font-bold underline underline-offset-4 hover:text-navy">
+                <a href="/pour-qui" className="text-navy-dark underline decoration-navy/40 underline-offset-4 hover:text-ink">
                   Offrir une biographie
                 </a>
               </p>
               <p>
-                <a href="/qui-suis-je" className="text-gold font-bold underline underline-offset-4 hover:text-navy">
+                <a href="/qui-suis-je" className="text-navy-dark underline decoration-navy/40 underline-offset-4 hover:text-ink">
                   Découvrir mon parcours
                 </a>
               </p>

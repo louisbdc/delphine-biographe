@@ -29,11 +29,11 @@ export default function Avis() {
       <Navigation />
 
       <section className="py-24 bg-cream">
-        <div className="container mx-auto px-6 max-w-4xl text-center">
-          <h1 className="text-5xl md:text-7xl font-serif text-navy mb-8 leading-tight fade-in">
+        <div className="container mx-auto px-6 max-w-4xl text-left">
+          <h1 className="text-5xl md:text-7xl font-serif text-ink mb-8 leading-tight fade-in">
             Avis&nbsp;: ils m&apos;ont confié leur histoire
           </h1>
-          <p className="text-lg text-navy-light leading-relaxed max-w-3xl mx-auto">
+          <p className="text-lg text-navy-light leading-relaxed max-w-3xl">
             Les personnes que j&apos;ai accompagnées, et les proches qui ont lu leur livre, racontent ici ce que ce travail
             leur a apporté.
           </p>
@@ -43,23 +43,23 @@ export default function Avis() {
       <section className="py-20 bg-white">
         <div className="container mx-auto px-6 max-w-4xl space-y-10">
           {testimonials.map((t) => (
-            <figure key={t.id} className="bg-cream rounded-2xl p-8 md:p-10 shadow-sm border border-gold/20">
-              <blockquote className="text-lg md:text-xl font-serif italic text-navy leading-relaxed">
+            <figure key={t.id} className="bg-cream rounded-2xl p-8 md:p-10 shadow-sm border border-line">
+              <blockquote className="text-lg md:text-xl font-serif italic text-ink leading-relaxed">
                 « {t.text} »
               </blockquote>
-              <figcaption className="mt-6 text-gold font-bold">{t.author}</figcaption>
+              <figcaption className="mt-6 text-navy-light">{t.author}</figcaption>
             </figure>
           ))}
         </div>
       </section>
 
-      <section className="py-20 bg-navy text-cream text-center">
+      <section className="py-20 bg-cream-dark text-navy-light text-center">
         <div className="container mx-auto px-6 max-w-3xl">
           <h2 className="text-4xl font-serif font-bold mb-6">Et si c&apos;était votre histoire&nbsp;?</h2>
-          <p className="text-lg mb-10 opacity-90">Le premier échange est gratuit et sans engagement.</p>
+          <p className="text-lg mb-10">Le premier échange est gratuit et sans engagement.</p>
           <a
             href="/contact"
-            className="inline-block px-8 py-4 bg-gold text-navy font-bold rounded-full hover:bg-white transition-colors"
+            className="inline-block px-8 py-4 bg-navy text-white font-bold rounded-full hover:bg-navy-dark transition-colors"
           >
             Me contacter
           </a>
