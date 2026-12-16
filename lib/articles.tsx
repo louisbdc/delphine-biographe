@@ -179,7 +179,7 @@ export const articles: Article[] = [
         </p>
         <p>
           Avec un biographe, vous n&apos;écrivez pas : vous racontez, une heure à chaque fois, chez vous ou en visio.
-          Après chaque entretien, je consacre environ sept heures à mettre vos mots en récit, en gardant votre ton, puis
+          Après chaque entretien, je consacre sept heures à mettre vos mots en récit, en gardant votre ton, puis
           vous relisez, corrigez, supprimez ou ajoutez ce que vous voulez. Une biographie complète demande 15 à 20
           entretiens, un récit ciblé une dizaine, jusqu&apos;au livre imprimé.
         </p>

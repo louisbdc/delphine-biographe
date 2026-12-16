@@ -108,7 +108,7 @@ export default function Comment() {
               Comment faire écrire sa biographie&nbsp;?
             </h1>
             <p className="text-lg md:text-xl text-ink leading-relaxed max-w-3xl mt-8 text-left">
-              Faire écrire sa biographie avec moi se fait en quelques étapes simples : un premier échange gratuit, des entretiens d&apos;une heure chez vous ou en visio, environ sept heures d&apos;écriture après chaque entretien, votre relecture au fil du récit, puis l&apos;impression de votre livre.
+              Faire écrire sa biographie avec moi se fait en quelques étapes simples : un premier échange gratuit, des entretiens d&apos;une heure chez vous ou en visio, sept heures d&apos;écriture après chaque entretien, votre relecture au fil du récit, puis l&apos;impression de votre livre.
             </p>
           </div>
         </div>

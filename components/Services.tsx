@@ -61,7 +61,7 @@ export default function Services() {
             </div>
             <h3 className="text-2xl font-serif font-semibold leading-tight mb-4 text-ink">Tarifs</h3>
             <p className="text-lg text-navy-light mb-4">
-              Le tarif d&apos;un écrivain biographe, clair et adapté à votre projet.
+              Il faut compter 55 euros × 8 heures par séance. Chaque séance est réglée en avance.
             </p>
             <span className="text-navy-dark underline underline-offset-4 group-hover:text-ink flex items-center gap-2">
               Voir le tarif d&apos;un écrivain biographe{" "}

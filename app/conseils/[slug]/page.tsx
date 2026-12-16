@@ -112,7 +112,7 @@ export default async function ArticlePage({ params }: Props) {
                 href="/contact"
                 className="inline-block bg-navy text-white text-2xl font-bold py-5 px-12 rounded-full shadow-md hover:bg-navy-light transition-colors"
               >
-                Prendre rendez-vous gratuitement
+                Prendre rendez-vous
               </a>
             </div>
           </div>

@@ -155,7 +155,7 @@ export default function Combien() {
               Offrir le récit de votre vie à vos proches, c&apos;est leur transmettre un trésor.
             </p>
             <p className="text-lg md:text-xl text-ink leading-relaxed max-w-3xl mt-8 text-left">
-              Mon tarif est de <strong>55 € de l&apos;heure</strong>. Une séance compte 8 heures (1 h d&apos;entretien et 7 h d&apos;écriture), soit 440 € par séance, réglée avant chaque entretien. Un récit ciblé revient à environ 4 400 €, une biographie complète à 6 600 € – 8 800 €, impression en plus.
+              Il faut compter <strong>55 euros × 8 heures par séance</strong>, soit 440 €. Chaque séance est réglée en avance. Un récit ciblé revient à environ 4 400 €, une biographie complète à 6 600 € – 8 800 €, impression en plus.
             </p>
           </div>
         </div>

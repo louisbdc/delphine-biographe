@@ -33,7 +33,7 @@ export default function Hero() {
               href="#contact"
               className="bg-navy text-white text-xl sm:text-2xl md:text-[1.625rem] font-bold leading-tight sm:leading-none px-8 sm:px-11 py-4 rounded-full shadow-lg hover:bg-navy-dark transition-colors text-center sm:whitespace-nowrap"
             >
-              Prendre rendez-vous gratuitement
+              Prendre rendez-vous
             </a>
             <a
               href="/tarif-biographe"
