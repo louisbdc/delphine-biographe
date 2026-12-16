@@ -22,17 +22,18 @@ export default function Navigation() {
     { href: '/comment', label: 'Comment ?' },
     { href: '/combien', label: 'Tarifs' },
     { href: '/avis', label: 'Avis' },
+    { href: '/conseils', label: 'Conseils' },
     { href: '/contact', label: 'Contact', isButton: true },
   ];
 
   return (
     <>
       <nav className="sticky top-0 z-50 bg-white/95 backdrop-blur-sm border-b border-line">
-        <div className="container mx-auto px-4 md:px-8 py-4 flex flex-row justify-between items-center lg:items-baseline">
+        <div className="container mx-auto px-4 md:px-8 py-4 flex flex-row justify-between items-center">
           {/* Logo */}
           <a
             href="/"
-            className="hover:opacity-80 transition-opacity flex items-baseline gap-3 shrink-0"
+            className="hover:opacity-80 transition-opacity flex items-center gap-3 shrink-0"
             onClick={closeMenu}
           >
             <Image
@@ -40,7 +41,7 @@ export default function Navigation() {
               alt="Delphine de Lapeyrière - Biographe"
               width={128}
               height={128}
-              className="h-12 md:h-16 w-auto self-center"
+              className="h-12 md:h-16 w-auto"
             />
             <span className="text-xl md:text-3xl lg:hidden xl:inline font-serif font-semibold text-ink whitespace-nowrap">
               Delphine, biographe

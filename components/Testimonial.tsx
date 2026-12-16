@@ -63,12 +63,12 @@ export default function Testimonial() {
 
         {/* Zone du slider interactif */}
         <div
-          className="relative bg-white rounded-3xl p-8 md:p-12 border border-line shadow-lg"
+          className="relative bg-white rounded-3xl px-6 py-8 md:p-12 border border-line shadow-lg"
           onMouseEnter={() => setIsPaused(true)}
           onMouseLeave={() => setIsPaused(false)}
         >
           {/* Guillemets décoratifs */}
-          <div className="absolute top-6 left-8 text-navy-light opacity-30 select-none">
+          <div className="absolute top-6 left-8 text-navy-light opacity-30 select-none hidden md:block">
             <span className="material-symbols-outlined text-6xl md:text-8xl">format_quote</span>
           </div>
 
@@ -77,7 +77,7 @@ export default function Testimonial() {
             {testimonials.map((item, index) => (
               <div
                 key={item.id}
-                className={`col-start-1 row-start-1 w-full flex flex-col justify-center items-start text-left transition-opacity duration-1000 ease-in-out px-4 md:px-12 ${index === currentIndex ? "opacity-100 z-10" : "opacity-0 z-0 pointer-events-none"
+                className={`col-start-1 row-start-1 w-full flex flex-col justify-center items-start text-left transition-opacity duration-1000 ease-in-out px-0 md:px-12 ${index === currentIndex ? "opacity-100 z-10" : "opacity-0 z-0 pointer-events-none"
                   }`}
                 aria-hidden={index !== currentIndex}
               >
@@ -100,7 +100,7 @@ export default function Testimonial() {
             {/* Bouton Précédent */}
             <button
               onClick={prevSlide}
-              className="pointer-events-auto w-12 h-12 rounded-full bg-navy/80 hover:bg-navy-dark text-ink border border-line flex items-center justify-center transition-all duration-300 hover:scale-110 focus:outline-none focus:ring-2 focus:ring-navy"
+              className="pointer-events-auto w-12 h-12 rounded-full bg-navy hover:bg-navy-dark text-white flex items-center justify-center transition-all duration-300 hover:scale-110 focus:outline-none focus:ring-2 focus:ring-navy"
               aria-label="Témoignage précédent"
               title="Précédent"
             >
@@ -110,7 +110,7 @@ export default function Testimonial() {
             {/* Bouton Suivant */}
             <button
               onClick={nextSlide}
-              className="pointer-events-auto w-12 h-12 rounded-full bg-navy/80 hover:bg-navy-dark text-ink border border-line flex items-center justify-center transition-all duration-300 hover:scale-110 focus:outline-none focus:ring-2 focus:ring-navy"
+              className="pointer-events-auto w-12 h-12 rounded-full bg-navy hover:bg-navy-dark text-white flex items-center justify-center transition-all duration-300 hover:scale-110 focus:outline-none focus:ring-2 focus:ring-navy"
               aria-label="Témoignage suivant"
               title="Suivant"
             >
@@ -124,7 +124,7 @@ export default function Testimonial() {
               <button
                 key={index}
                 onClick={() => setCurrentIndex(index)}
-                className={`h-3 rounded-full transition-all duration-500 ${index === currentIndex
+                className={`relative h-3 rounded-full transition-all duration-500 before:absolute before:-inset-y-4 before:-inset-x-1.5 before:content-[''] ${index === currentIndex
                   ? "w-8 bg-navy"
                   : "w-3 bg-line hover:bg-navy-light/40"
                   }`}

@@ -120,7 +120,7 @@ export default function Comment() {
 
       {/* Call to Action */}
       <section className="py-20 bg-cream-dark text-navy-light">
-        <div className="container mx-auto px-6 max-w-4xl text-center">
+        <div className="container mx-auto px-6 max-w-4xl text-left sm:text-center">
           <h2 className="text-4xl font-serif font-bold mb-6">
             Prêt à commencer cette belle aventure ?
           </h2>

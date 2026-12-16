@@ -65,7 +65,7 @@ export default function ContactCard({ className = "" }: ContactCardProps) {
                             <p className="flex items-center gap-3 text-cream/70 text-base mb-1">
                                 <Mail className="w-4 h-4" /> E-mail
                             </p>
-                            <a href="mailto:delphine.biographe@gmail.com" className="text-cream/90 text-lg underline-offset-4 hover:underline transition-colors">
+                            <a href="mailto:delphine.biographe@gmail.com" className="inline-block py-2 text-cream/90 text-lg underline-offset-4 hover:underline transition-colors">
                                 delphine.biographe@gmail.com
                             </a>
                         </div>
@@ -74,7 +74,7 @@ export default function ContactCard({ className = "" }: ContactCardProps) {
                             <p className="flex items-center gap-3 text-cream/70 text-base mb-1">
                                 <Phone className="w-4 h-4" /> Téléphone
                             </p>
-                            <a href="tel:+33619426686" className="text-cream/90 text-lg underline-offset-4 hover:underline transition-colors">06 19 42 66 86</a>
+                            <a href="tel:+33619426686" className="inline-block py-2 text-cream/90 text-lg underline-offset-4 hover:underline transition-colors">06 19 42 66 86</a>
                         </div>
                     </div>
                 </div>

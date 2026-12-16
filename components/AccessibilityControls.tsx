@@ -61,11 +61,11 @@ export default function AccessibilityControls() {
   if (!mounted) return null;
 
   return (
-    <div className="flex items-center gap-4" id="accessibility-controls">
-      <span className="text-sm hidden sm:inline">Taille du texte</span>
+    <div className="flex items-center gap-1 sm:gap-2" id="accessibility-controls">
+      <span className="hidden sm:inline mr-2">Taille du texte</span>
       <button
         onClick={decreaseText}
-        className="hover:text-navy font-bold p-1 transition-colors"
+        className="hover:text-navy-dark font-bold min-w-[44px] min-h-[44px] inline-flex items-center justify-center rounded transition-colors"
         aria-label="Diminuer la taille du texte"
         title="Réduire le texte"
       >
@@ -73,7 +73,7 @@ export default function AccessibilityControls() {
       </button>
       <button
         onClick={resetText}
-        className="hover:text-navy font-bold p-1 transition-colors"
+        className="hover:text-navy-dark font-bold min-w-[44px] min-h-[44px] inline-flex items-center justify-center rounded transition-colors"
         aria-label="Taille du texte par défaut"
         title="Taille par défaut"
       >
@@ -81,7 +81,7 @@ export default function AccessibilityControls() {
       </button>
       <button
         onClick={increaseText}
-        className="hover:text-navy font-bold p-1 transition-colors"
+        className="hover:text-navy-dark font-bold min-w-[44px] min-h-[44px] inline-flex items-center justify-center rounded transition-colors"
         aria-label="Augmenter la taille du texte"
         title="Agrandir le texte"
       >

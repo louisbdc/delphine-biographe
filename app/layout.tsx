@@ -97,12 +97,12 @@ export default function RootLayout({
         className={`${playfair.variable} ${lato.variable} ${dancingScript.variable} font-sans antialiased text-navy-light overflow-x-hidden flex flex-col min-h-screen`}
       >
         {/* Accessibility & Top Bar */}
-        <div className="bg-cream-dark text-navy-light border-b border-line py-2 px-4 flex justify-between items-center text-sm md:text-base">
+        <div className="bg-cream-dark text-navy-light border-b border-line py-1 px-4 flex justify-between items-center text-base">
           <span className="hidden lg:inline-flex items-center gap-2">
             <MapPin className="w-4 h-4" />
             Basée en région parisienne, je me déplace dans toute la France
           </span>
-          <a href="tel:+33619426686" className="font-semibold hover:text-navy transition-colors">06 19 42 66 86</a>
+          <a href="tel:+33619426686" className="font-semibold py-3 hover:text-navy-dark transition-colors">06 19 42 66 86</a>
           <AccessibilityControls />
         </div>
         <main className="flex-1">

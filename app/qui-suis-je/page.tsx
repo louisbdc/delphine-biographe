@@ -215,7 +215,7 @@ export default function QuiSuisJe() {
       <BiographyExcerpts />
 
       {/* CTA Final */}
-      <section className="py-24 bg-white text-center relative">
+      <section className="py-24 bg-white text-left sm:text-center relative">
         <div className="container mx-auto px-6 max-w-3xl relative z-10">
           <div className="inline-block p-4 rounded-full bg-cream-dark text-navy-light mb-6">
             <span className="material-symbols-outlined text-4xl">edit_square</span>

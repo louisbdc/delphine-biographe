@@ -53,7 +53,7 @@ export default function Avis() {
         </div>
       </section>
 
-      <section className="py-20 bg-cream-dark text-navy-light text-center">
+      <section className="py-20 bg-cream-dark text-navy-light text-left sm:text-center">
         <div className="container mx-auto px-6 max-w-3xl">
           <h2 className="text-4xl font-serif font-bold mb-6">Et si c&apos;était votre histoire&nbsp;?</h2>
           <p className="text-lg mb-10">Le premier échange est gratuit et sans engagement.</p>

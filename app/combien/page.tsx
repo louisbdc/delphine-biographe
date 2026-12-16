@@ -213,7 +213,7 @@ export default function Combien() {
                     <span>Paiement échelonné au fil des entretiens</span>
                   </li>
                 </ul>
-                <p className="text-sm text-navy-light italic">
+                <p className="text-base text-navy-light italic">
                   *Chaque séance doit être réglée en avance.
                 </p>
               </div>
@@ -244,7 +244,7 @@ export default function Combien() {
               <div className="flex items-baseline gap-2 mb-2">
                 <span className="text-3xl font-bold text-ink">~ 4 400 €</span>
               </div>
-              <p className="text-sm text-navy-light mb-2">Estimé sur 10 séances</p>
+              <p className="text-base text-navy-light mb-2">Estimé sur 10 séances</p>
 
               <div className="mt-auto pt-5 mt-3 border-t border-line opacity-0 group-hover:opacity-100 group-focus-within:opacity-100 transition-opacity duration-300">
                 <span className="inline-flex items-center justify-center gap-2 w-full px-6 py-3 rounded-full bg-navy text-white font-semibold group-hover:bg-navy-dark transition-colors">
@@ -266,7 +266,7 @@ export default function Combien() {
               <div className="flex items-baseline gap-2 mb-2">
                 <span className="text-3xl font-bold text-ink">~ 6 600 € à 8 800 €</span>
               </div>
-              <p className="text-sm text-navy-light mb-2">Estimé entre 15 et 20 séances</p>
+              <p className="text-base text-navy-light mb-2">Estimé entre 15 et 20 séances</p>
 
               <div className="mt-auto pt-5 mt-3 border-t border-line opacity-0 group-hover:opacity-100 group-focus-within:opacity-100 transition-opacity duration-300">
                 <span className="inline-flex items-center justify-center gap-2 w-full px-6 py-3 rounded-full bg-navy text-white font-semibold group-hover:bg-navy-dark transition-colors">
@@ -282,7 +282,7 @@ export default function Combien() {
       {/* Grille de prix par nombre de séances */}
       <section className="py-20 bg-white">
         <div className="container mx-auto px-6 max-w-3xl">
-          <div className="text-center mb-10">
+          <div className="text-left sm:text-center mb-10">
             <h2 className="text-3xl md:text-4xl font-serif text-ink mb-4">Prix d&apos;une biographie selon le nombre de séances</h2>
             <p className="text-navy-light text-lg">
               Chaque séance compte 8 heures à 55 €&nbsp;: 1 heure d&apos;entretien et 7 heures d&apos;écriture. Le prix total dépend donc simplement du nombre d&apos;entretiens.
@@ -293,23 +293,23 @@ export default function Combien() {
               <caption className="sr-only">Tarif de la biographie selon le nombre de séances, hors impression</caption>
               <thead className="bg-cream-dark text-ink">
                 <tr>
-                  <th scope="col" className="px-6 py-4 font-serif">Nombre de séances</th>
-                  <th scope="col" className="px-6 py-4 font-serif">Type de projet</th>
-                  <th scope="col" className="px-6 py-4 font-serif text-right">Prix (hors impression)</th>
+                  <th scope="col" className="px-3 sm:px-6 py-4 font-serif">Séances</th>
+                  <th scope="col" className="px-3 sm:px-6 py-4 font-serif">Type de projet</th>
+                  <th scope="col" className="px-3 sm:px-6 py-4 font-serif text-right">Prix<span className="hidden sm:inline"> (hors impression)</span></th>
                 </tr>
               </thead>
               <tbody className="divide-y divide-line bg-cream/40">
                 {PRICE_ROWS.map((row) => (
                   <tr key={row.sessions}>
-                    <td className="px-6 py-4 font-semibold">{row.sessions} séances</td>
-                    <td className="px-6 py-4 text-navy-light">{row.project}</td>
-                    <td className="px-6 py-4 text-right font-bold whitespace-nowrap">{formatEuro(row.sessions * SESSION_PRICE)}</td>
+                    <td className="px-3 sm:px-6 py-4 font-semibold whitespace-nowrap">{row.sessions} séances</td>
+                    <td className="px-3 sm:px-6 py-4 text-navy-light">{row.project}</td>
+                    <td className="px-3 sm:px-6 py-4 text-right font-bold whitespace-nowrap tabular-nums">{formatEuro(row.sessions * SESSION_PRICE)}</td>
                   </tr>
                 ))}
               </tbody>
             </table>
           </div>
-          <p className="text-sm text-navy-light mt-4 text-center">TVA non applicable. Impression et déplacements hors région parisienne en plus.</p>
+          <p className="text-base text-navy-light mt-4 sm:text-center">TVA non applicable. Impression et déplacements hors région parisienne en plus.</p>
         </div>
       </section>
 
@@ -358,8 +358,8 @@ export default function Combien() {
                   Ce coût est réglé directement à l&apos;imprimeur à la fin du projet. Le prix dépend du nombre de pages, de photos et de la qualité du papier.
                 </p>
                 <div className="bg-cream p-4 rounded-lg border border-line">
-                  <p className="text-sm font-bold text-ink mb-2">Exemples de tarifs unitaires :</p>
-                  <ul className="text-sm text-navy-light space-y-2">
+                  <p className="text-base font-bold text-ink mb-2">Exemples de tarifs unitaires :</p>
+                  <ul className="text-base text-navy-light space-y-2">
                     <li className="flex justify-between">
                       <span>Livre court (90 pages)</span>
                       <span className="font-semibold text-ink">~ 17 € / livre</span>
@@ -399,7 +399,7 @@ export default function Combien() {
       {/* CTA Final : Sobre et Direct */}
       <section className="py-24 bg-cream-dark relative overflow-hidden">
 
-        <div className="container mx-auto px-6 max-w-3xl text-center relative z-10">
+        <div className="container mx-auto px-6 max-w-3xl text-left sm:text-center relative z-10">
           <h2 className="text-4xl font-serif text-ink mb-6">
             Votre histoire mérite d&apos;être racontée
           </h2>

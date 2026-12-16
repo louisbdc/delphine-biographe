@@ -215,7 +215,7 @@ export default function PourQui() {
       <FaqSection title="Offrir une biographie : vos questions" items={FAQ_ITEMS} />
 
       {/* CTA Final */}
-      <section className="py-24 bg-cream-dark text-navy-light text-center">
+      <section className="py-24 bg-cream-dark text-navy-light text-left sm:text-center">
         <div className="container mx-auto px-6 max-w-3xl">
           <h2 className="text-4xl font-serif font-bold mb-8">
             Prêt à commencer votre histoire ?
