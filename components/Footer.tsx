@@ -38,39 +38,39 @@ export default function Footer() {
                   href="/qui-suis-je"
                   className="hover:text-white transition-colors underline-offset-4 hover:underline"
                 >
-                  Qui suis-je ?
+                  Delphine, biographe familiale
                 </a>
               </li>
               <li>
                 <a
-                  href="/pour-quoi-faire"
+                  href="/pourquoi-ecrire-ses-memoires"
                   className="hover:text-white transition-colors underline-offset-4 hover:underline"
                 >
-                  Pourquoi ?
+                  Pourquoi écrire ses mémoires
                 </a>
               </li>
               <li>
                 <a
-                  href="/pour-qui"
+                  href="/offrir-une-biographie"
                   className="hover:text-white transition-colors underline-offset-4 hover:underline"
                 >
-                  Pour qui ?
+                  Offrir une biographie
                 </a>
               </li>
               <li>
                 <a
-                  href="/comment"
+                  href="/faire-ecrire-sa-biographie"
                   className="hover:text-white transition-colors underline-offset-4 hover:underline"
                 >
-                  Comment ?
+                  Faire écrire sa biographie
                 </a>
               </li>
               <li>
                 <a
-                  href="/combien"
+                  href="/tarif-biographe"
                   className="hover:text-white transition-colors underline-offset-4 hover:underline"
                 >
-                  Tarifs
+                  Tarif écrivain biographe
                 </a>
               </li>
               <li>
@@ -78,7 +78,7 @@ export default function Footer() {
                   href="/avis"
                   className="hover:text-white transition-colors underline-offset-4 hover:underline"
                 >
-                  Avis
+                  Avis clients
                 </a>
               </li>
               <li>
@@ -86,7 +86,7 @@ export default function Footer() {
                   href="/conseils"
                   className="hover:text-white transition-colors underline-offset-4 hover:underline"
                 >
-                  Conseils
+                  Conseils et articles
                 </Link>
               </li>
               <li>

@@ -5,7 +5,7 @@ import { testimonials } from "@/lib/data";
 import RelatedLinks from "@/components/RelatedLinks";
 
 export const metadata: Metadata = {
-  title: { absolute: "Avis sur Delphine de Lapeyrière, biographe familiale" },
+  title: { absolute: "Avis biographe : témoignages sur Delphine de Lapeyrière" },
   description: "Ils m'ont confié leur histoire ou ont lu le livre d'un proche : découvrez les avis et témoignages sur mon travail de biographe familiale.",
   alternates: { canonical: "/avis" },
   openGraph: {
@@ -31,7 +31,7 @@ export default function Avis() {
       <section className="py-24 bg-cream">
         <div className="container mx-auto px-6 max-w-4xl text-left">
           <h1 className="text-5xl md:text-7xl font-serif text-ink mb-8 leading-tight fade-in">
-            Avis&nbsp;: ils m&apos;ont confié leur histoire
+            Avis clients&nbsp;: ils m&apos;ont confié leur histoire
           </h1>
           <p className="text-lg text-navy-light leading-relaxed max-w-3xl">
             Les personnes que j&apos;ai accompagnées, et les proches qui ont lu leur livre, racontent ici ce que ce travail
@@ -68,7 +68,7 @@ export default function Avis() {
           <RelatedLinks
         links={[
           { href: "/qui-suis-je", label: "Qui est Delphine de Lapeyrière ?" },
-          { href: "/combien", label: "Le tarif d'un écrivain biographe" },
+          { href: "/tarif-biographe", label: "Le tarif d'un écrivain biographe" },
         ]}
       />
     </>

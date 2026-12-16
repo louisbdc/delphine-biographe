@@ -5,8 +5,8 @@ Ses réponses débloquent la suite du référencement. Rien ici ne sera publié 
 ## 1. Chiffres harmonisés (à faire valider)
 
 Arbitrage du 08/12/2026, aligné sur /combien, la page qu'elle a corrigée en dernier (19/11) :
-- Récit ciblé : **une dizaine de séances, ~4 400 €** (/comment disait « 2 à 6 entretiens »).
-- Biographie complète : **15 à 20 séances, 6 600 € à 8 800 €** (/comment disait « 10 à 20 »).
+- Récit ciblé : **une dizaine de séances, ~4 400 €** (/faire-ecrire-sa-biographie disait « 2 à 6 entretiens »).
+- Biographie complète : **15 à 20 séances, 6 600 € à 8 800 €** (/faire-ecrire-sa-biographie disait « 10 à 20 »).
 - Paiement : **chaque séance réglée à l'avance**.
 - Prix affiché : **440 € la séance** (8 h × 55 €).
 
@@ -24,9 +24,9 @@ Arbitrage du 08/12/2026, aligné sur /combien, la page qu'elle a corrigée en de
 
 ## 3. Questions des clients encore sans réponse sur le site
 
-Quelques lignes chacune, dans ses mots. Elles deviendraient une FAQ sur /combien et /comment.
+Quelques lignes chacune, dans ses mots. Elles deviendraient une FAQ sur /tarif-biographe et /comment.
 
-**Tarifs (/combien)**
+**Tarifs (/tarif-biographe)**
 12. Durée totale d'un projet, du premier café au livre imprimé ? Peut-on viser une date (anniversaire, Noël) ?
 13. Qu'est-ce qui est inclus : mise en page, correction, photos (qui les scanne ?), couverture ?
 14. Exemplaires : minimum de commande ? réimpression possible plus tard ? version PDF ?
@@ -34,14 +34,14 @@ Quelques lignes chacune, dans ses mots. Elles deviendraient une FAQ sur /combien
 16. Y a-t-il une réduction ou un crédit d'impôt ? (Probablement non : à confirmer, la réponse « non » est utile aussi.)
 17. Que se passe-t-il si on arrête en cours de route ?
 
-**Déroulement (/comment)**
+**Déroulement (/faire-ecrire-sa-biographie)**
 18. Visio : possible pour tous les entretiens ? Si le parent ne sait pas l'utiliser ?
 19. Confidentialité : qui écoute les enregistrements, quand sont-ils détruits ? Engagement écrit ?
 20. Qui valide la version finale, et à qui appartient le texte ?
 21. Parent fatigué, malentendant ou avec des troubles de mémoire : comment fait-elle ?
 22. Y a-t-il un devis ou un contrat avant le premier entretien ?
 
-**Offrir (/pour-qui)**
+**Offrir (/offrir-une-biographie)**
 23. Propose-t-elle un bon cadeau ?
 24. Comment aborde-t-elle un parent réticent ?
 25. Peut-on écrire la biographie d'un proche disparu (lettres, photos, témoignages) ?

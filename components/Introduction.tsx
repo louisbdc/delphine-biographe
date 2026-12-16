@@ -46,7 +46,7 @@ export default function Introduction() {
               </p>
               <p>
                 Vous souhaitez plutôt offrir ce livre à un parent ou à un grand-parent ?{" "}
-                <a href="/pour-qui" className="text-navy-dark underline decoration-navy/40 underline-offset-4 hover:text-ink">
+                <a href="/offrir-une-biographie" className="text-navy-dark underline decoration-navy/40 underline-offset-4 hover:text-ink">
                   Offrir une biographie
                 </a>
               </p>

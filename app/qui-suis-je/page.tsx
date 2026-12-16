@@ -6,7 +6,7 @@ import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import RelatedLinks from "@/components/RelatedLinks";
 
 export const metadata: Metadata = {
-  title: { absolute: "Qui suis-je ? Le parcours de Delphine de Lapeyrière" },
+  title: { absolute: "Delphine de Lapeyrière, biographe familiale dans les Yvelines" },
   description: "Découvrez mon parcours de femme de marin à biographe familiale. Une passion pour l'écoute et l'écriture au service de votre histoire.",
   alternates: { canonical: "/qui-suis-je" },
   openGraph: {
@@ -56,10 +56,11 @@ export default function QuiSuisJe() {
             {/* Colonne Texte (7 cols) */}
             <div className="md:col-span-7 order-2 md:order-1">
               <h1 className="text-5xl md:text-7xl font-serif text-ink mb-8 leading-tight fade-in">
-                Qui suis-je ?
+                Qui suis-je&nbsp;?{" "}
+                <span className="block mt-3 text-3xl md:text-4xl leading-tight">Delphine de Lapeyrière, biographe familiale</span>
               </h1>
               <p className="text-2xl md:text-3xl font-serif text-ink mb-6 font-light">
-                Je m&apos;appelle <span className="italic text-ink">Delphine de Lapeyrière</span>.
+                Écrivain biographe dans les Yvelines, près de Versailles.
               </p>
               <p className="text-lg text-navy-light leading-relaxed max-w-2xl">
                 Une passionnée des mots et des histoires de vie, prête à écouter la vôtre avec bienveillance et sensibilité.
@@ -236,8 +237,9 @@ export default function QuiSuisJe() {
       </section>
           <RelatedLinks
         links={[
-          { href: "/comment", label: "Faire écrire sa biographie : comment ça se passe" },
+          { href: "/faire-ecrire-sa-biographie", label: "Comment faire écrire sa biographie" },
           { href: "/avis", label: "Les avis sur mon travail de biographe" },
+          { href: "/tarif-biographe", label: "Le tarif d'un écrivain biographe" },
         ]}
       />
     </>

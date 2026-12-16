@@ -8,15 +8,15 @@ type RouteConfig = {
 };
 
 // Date de la dernière vraie modification du contenu : à mettre à jour à chaque refonte de texte.
-const LAST_MODIFIED = new Date("2026-12-13");
+const LAST_MODIFIED = new Date("2026-12-16");
 
 const ROUTES: RouteConfig[] = [
     { path: "/", priority: 1.0, changeFrequency: "weekly" },
     { path: "/qui-suis-je", priority: 0.9, changeFrequency: "monthly" },
-    { path: "/pour-quoi-faire", priority: 0.8, changeFrequency: "monthly" },
-    { path: "/pour-qui", priority: 0.8, changeFrequency: "monthly" },
-    { path: "/comment", priority: 0.8, changeFrequency: "monthly" },
-    { path: "/combien", priority: 0.9, changeFrequency: "monthly" },
+    { path: "/pourquoi-ecrire-ses-memoires", priority: 0.8, changeFrequency: "monthly" },
+    { path: "/offrir-une-biographie", priority: 0.8, changeFrequency: "monthly" },
+    { path: "/faire-ecrire-sa-biographie", priority: 0.8, changeFrequency: "monthly" },
+    { path: "/tarif-biographe", priority: 0.9, changeFrequency: "monthly" },
     { path: "/avis", priority: 0.7, changeFrequency: "monthly" },
     { path: "/contact", priority: 0.7, changeFrequency: "yearly" },
     { path: "/conseils", priority: 0.6, changeFrequency: "weekly" },

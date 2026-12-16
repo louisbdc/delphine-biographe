@@ -6,13 +6,13 @@ import FaqSection, { type FaqItem } from "@/components/FaqSection";
 import RelatedLinks from "@/components/RelatedLinks";
 
 export const metadata: Metadata = {
-  title: { absolute: "Faire écrire sa biographie : comment ça se passe ?" },
+  title: { absolute: "Faire écrire sa biographie : les étapes avec une biographe" },
   description: "Faire écrire sa biographie par une biographe : premier contact, entretiens, écriture, validation et impression de votre livre, étape par étape.",
-  alternates: { canonical: "/comment" },
+  alternates: { canonical: "/faire-ecrire-sa-biographie" },
   openGraph: {
     title: "Faire écrire sa biographie : comment ça se passe ?",
     description: "Premier contact, entretiens, écriture, validation, impression : ma méthode pas à pas pour écrire votre biographie.",
-    url: "/comment",
+    url: "/faire-ecrire-sa-biographie",
     type: "article",
     images: [{ url: "/entretien.jpg", width: 1280, height: 684, alt: "Entretien de biographie" }],
   },
@@ -57,6 +57,11 @@ const timelineSteps = [
 
 const FAQ_ITEMS: FaqItem[] = [
   {
+    question: "Biographe, prête-plume ou écrivain public : quelle différence ?",
+    answer:
+      "Le biographe écrit le récit d'une vie à partir d'entretiens, et le livre reste le vôtre. Le prête-plume (ou écrivain fantôme) écrit un livre signé par quelqu'un d'autre, souvent destiné à être publié. L'écrivain public rédige surtout des courriers et des documents administratifs. Pour transmettre vos souvenirs à votre famille, c'est le biographe familial qu'il vous faut.",
+  },
+  {
     question: "Combien d'entretiens faut-il pour écrire une biographie ?",
     answer:
       "Tout dépend de ce que vous souhaitez raconter : comptez quinze à vingt entretiens d'une heure pour une biographie complète, et une dizaine pour un récit ciblé sur une période de votre vie.",
@@ -89,7 +94,7 @@ export default function Comment() {
       <BreadcrumbSchema
         items={[
           { name: "Accueil", url: "/" },
-          { name: "Faire écrire sa biographie", url: "/comment" },
+          { name: "Faire écrire sa biographie", url: "/faire-ecrire-sa-biographie" },
         ]}
       />
       <Navigation />
@@ -100,7 +105,7 @@ export default function Comment() {
         <div className="container mx-auto px-6 max-w-4xl relative z-10">
           <div className="text-left">
             <h1 className="text-4xl sm:text-5xl md:text-7xl font-serif text-ink mb-8 leading-tight fade-in">
-              Faire écrire sa biographie&nbsp;: comment ça se passe&nbsp;?
+              Comment faire écrire sa biographie&nbsp;?
             </h1>
             <p className="text-lg md:text-xl text-ink leading-relaxed max-w-3xl mt-8 text-left">
               Faire écrire sa biographie avec moi se fait en quelques étapes simples : un premier échange gratuit, des entretiens d&apos;une heure chez vous ou en visio, environ sept heures d&apos;écriture après chaque entretien, votre relecture au fil du récit, puis l&apos;impression de votre livre.
@@ -138,7 +143,7 @@ export default function Comment() {
       </section>
           <RelatedLinks
         links={[
-          { href: "/combien", label: "Le tarif d'un écrivain biographe" },
+          { href: "/tarif-biographe", label: "Le tarif d'un écrivain biographe" },
           { href: "/avis", label: "Les avis de celles et ceux que j'ai accompagnés" },
           { href: "/conseils/ecrire-sa-biographie", label: "Écrire sa biographie : seul ou accompagné" },
         ]}

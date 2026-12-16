@@ -11,7 +11,7 @@ export default function Services() {
         <div className="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
           {/* Card 1: Pour qui ? */}
           <a
-            href="/pour-qui"
+            href="/offrir-une-biographie"
             className="group bg-white rounded-2xl px-10 py-8 shadow-lg hover:shadow-xl transition-shadow"
           >
             <div className="bg-cream-dark w-16 h-16 rounded-full flex items-center justify-center mb-6 transition-colors">
@@ -31,7 +31,7 @@ export default function Services() {
 
           {/* Card 2: Comment ? */}
           <a
-            href="/comment"
+            href="/faire-ecrire-sa-biographie"
             className="group bg-white rounded-2xl px-10 py-8 shadow-lg hover:shadow-xl transition-shadow"
           >
             <div className="bg-cream-dark w-16 h-16 rounded-full flex items-center justify-center mb-6 transition-colors">
@@ -51,7 +51,7 @@ export default function Services() {
 
           {/* Card 3: Combien ? */}
           <a
-            href="/combien"
+            href="/tarif-biographe"
             className="group bg-white rounded-2xl px-10 py-8 shadow-lg hover:shadow-xl transition-shadow"
           >
             <div className="bg-cream-dark w-16 h-16 rounded-full flex items-center justify-center mb-6 transition-colors">
@@ -64,7 +64,7 @@ export default function Services() {
               Le tarif d&apos;un écrivain biographe, clair et adapté à votre projet.
             </p>
             <span className="text-navy-dark underline underline-offset-4 group-hover:text-ink flex items-center gap-2">
-              Voir le détail des tarifs{" "}
+              Voir le tarif d&apos;un écrivain biographe{" "}
               <span className="material-symbols-outlined text-sm">arrow_forward</span>
             </span>
           </a>

@@ -29,7 +29,7 @@ const dancingScript = Dancing_Script({
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.biographedelphinedelapeyriere.fr"),
   title: {
-    default: "Biographe familiale à Versailles | Delphine de Lapeyrière",
+    default: "Biographe familiale à Versailles et Paris | Delphine de Lapeyrière",
     template: "%s | Delphine de Lapeyrière",
   },
   description: "Écrivain biographe à Versailles et en région parisienne, j'écris le livre de votre vie : biographie familiale, récits de vie, mémoires.",

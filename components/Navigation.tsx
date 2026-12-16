@@ -17,10 +17,10 @@ export default function Navigation() {
 
   const menuItems = [
     { href: '/qui-suis-je', label: 'Qui suis-je ?' },
-    { href: '/pour-quoi-faire', label: 'Pourquoi ?' },
-    { href: '/pour-qui', label: 'Pour qui ?' },
-    { href: '/comment', label: 'Comment ?' },
-    { href: '/combien', label: 'Tarifs' },
+    { href: '/pourquoi-ecrire-ses-memoires', label: 'Pourquoi ?' },
+    { href: '/offrir-une-biographie', label: 'Pour qui ?' },
+    { href: '/faire-ecrire-sa-biographie', label: 'Comment ?' },
+    { href: '/tarif-biographe', label: 'Tarifs' },
     { href: '/avis', label: 'Avis' },
     { href: '/conseils', label: 'Conseils' },
     { href: '/contact', label: 'Contact', isButton: true },

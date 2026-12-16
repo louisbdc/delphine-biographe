@@ -116,14 +116,14 @@ export const articles: Article[] = [
           chez lui, une heure à chaque fois, puis j&apos;écris son récit et le lui fais relire après chaque entretien.
         </p>
         <p>
-          Pour en savoir plus : <a href="/pour-qui" className={link}>offrir une biographie à ses parents ou
-          grands-parents</a>, ou <a href="/comment" className={link}>comment se passe l&apos;écriture d&apos;une
+          Pour en savoir plus : <a href="/offrir-une-biographie" className={link}>offrir une biographie à ses parents ou
+          grands-parents</a>, ou <a href="/faire-ecrire-sa-biographie" className={link}>comment se passe l&apos;écriture d&apos;une
           biographie</a>.
         </p>
       </>
     ),
     related: [
-      { href: "/pour-qui", label: "Offrir une biographie" },
+      { href: "/offrir-une-biographie", label: "Offrir une biographie" },
       { href: "/conseils/ecrire-sa-biographie", label: "Écrire sa biographie : seul ou accompagné" },
     ],
   },
@@ -185,14 +185,216 @@ export const articles: Article[] = [
         </p>
         <p>
           Côté budget, je travaille à 55 € de l&apos;heure, réglés séance par séance. Le détail est sur la page{" "}
-          <a href="/combien" className={link}>tarif d&apos;un écrivain biographe</a>, et le déroulement pas à pas sur{" "}
-          <a href="/comment" className={link}>faire écrire sa biographie</a>.
+          <a href="/tarif-biographe" className={link}>tarif d&apos;un écrivain biographe</a>, et le déroulement pas à pas sur{" "}
+          <a href="/faire-ecrire-sa-biographie" className={link}>faire écrire sa biographie</a>.
         </p>
       </>
     ),
     related: [
-      { href: "/comment", label: "Faire écrire sa biographie" },
-      { href: "/combien", label: "Le tarif d'un écrivain biographe" },
+      { href: "/faire-ecrire-sa-biographie", label: "Faire écrire sa biographie" },
+      { href: "/tarif-biographe", label: "Le tarif d'un écrivain biographe" },
+    ],
+  },
+  {
+    slug: "cadeau-grands-parents",
+    title: "Cadeau pour ses grands-parents : 10 idées qui ont du sens",
+    description:
+      "Un cadeau original pour sa grand-mère ou son grand-père qui a déjà tout : 10 idées personnalisées autour de leurs souvenirs, de l'album photo à la biographie.",
+    datePublished: "2026-12-16",
+    image: "/present_to_offer.jpg",
+    imageAlt: "Cadeau emballé posé sur une table",
+    intro:
+      "Le plus beau cadeau pour des grands-parents qui ont déjà tout, c'est souvent du temps et de l'attention portée à leur histoire : un album photo commenté avec eux, le recueil de leurs recettes, l'enregistrement de leurs souvenirs, ou le livre de leur vie. Voici dix idées, des plus simples aux plus ambitieuses.",
+    content: (
+      <>
+        <h2>Des cadeaux qui partent de leurs souvenirs</h2>
+        <p>
+          Passé un certain âge, on n’a plus besoin de grand-chose. Ce qui touche, c’est qu’on s’intéresse à ce qu’ils ont
+          vécu. Les idées qui suivent ont toutes ce point commun&nbsp;: elles se préparent avec eux, et laissent une trace
+          pour le reste de la famille.
+        </p>
+        <ol>
+          <li>Un album photo commenté. Ressortez les vieilles boîtes de photos et demandez-leur de raconter chaque image&nbsp;: qui est là, où, en quelle année. Notez leurs mots sous chaque photo.</li>
+          <li>Le recueil de leurs recettes. Les plats de grand-mère disparaissent souvent avec elle. Cuisinez ensemble et écrivez les recettes telles qu’elle les dit, avec ses astuces.</li>
+          <li>L’enregistrement de leurs histoires. Un téléphone suffit. Choisissez un thème par séance, l’enfance, la guerre, la rencontre, et gardez les fichiers pour toute la famille.</li>
+          <li>Un arbre généalogique illustré. Remontez ensemble les branches de la famille et faites-le imprimer en grand format.</li>
+          <li>Une journée sur les lieux de leur enfance. Le village, l’école, la maison&nbsp;: les souvenirs reviennent bien plus facilement sur place.</li>
+          <li>Un cahier de lettres des petits-enfants. Chaque petit-enfant écrit ce qu’il aime chez eux ou un souvenir partagé.</li>
+          <li>Un cahier de questions à remplir. Une question par page, à compléter à leur rythme. Pour vous inspirer, voici <Link href="/conseils/questions-a-poser-a-ses-grands-parents" className={link}>40 questions à poser à ses grands-parents</Link>.</li>
+          <li>Un calendrier de famille. Douze photos de toutes les générations, avec les anniversaires de chacun.</li>
+          <li>Un atelier partagé. Un cours de cuisine, de jardinage ou de dessin à faire ensemble&nbsp;: le cadeau, c’est le temps passé.</li>
+          <li>Le livre de leur vie. Une biographie familiale écrite à partir d’entretiens avec eux, imprimée et transmise à toute la famille.</li>
+        </ol>
+        <h2>Le livre de leur vie, un cadeau à part</h2>
+        <p>
+          Les neuf premières idées se préparent en famille. La dernière demande davantage de temps&nbsp;: il faut des
+          entretiens, puis des heures d’écriture pour transformer des souvenirs racontés en un récit qui se lit. C’est là
+          qu’intervient la biographe. Vos grands-parents racontent, je les écoute, j’écris, et ils relisent chaque chapitre
+          avant que le livre ne soit imprimé.
+        </p>
+        <p>
+          C’est un cadeau qui se prépare à plusieurs&nbsp;: les enfants et petits-enfants peuvent se partager le coût. Pour
+          savoir combien prévoir, voici le <Link href="/tarif-biographe" className={link}>tarif d’un écrivain biographe</Link>,
+          détaillé séance par séance. Et pour savoir comment l’annoncer et l’organiser, lisez comment{" "}
+          <Link href="/offrir-une-biographie" className={link}>offrir une biographie à ses grands-parents</Link>.
+        </p>
+      </>
+    ),
+    related: [
+      { href: "/offrir-une-biographie", label: "Offrir une biographie à ses grands-parents" },
+      { href: "/tarif-biographe", label: "Le tarif d'un écrivain biographe" },
+    ],
+  },
+  {
+    slug: "comment-ecrire-ses-memoires",
+    title: "Comment écrire ses mémoires : par où commencer ?",
+    description:
+      "Écrire ses mémoires ou raconter sa vie : comment commencer, dans quel ordre écrire, combien de temps y consacrer, et quand se faire aider par une biographe.",
+    datePublished: "2026-12-16",
+    image: "/to_not_forget.jpg",
+    imageAlt: "Carnet et souvenirs posés sur une table",
+    intro:
+      "Pour écrire ses mémoires, le plus simple est de commencer par une liste de souvenirs, sans ordre, puis de les regrouper par périodes de vie et d'en écrire un à la fois, un peu chaque semaine. Inutile de commencer par la naissance ni de viser la perfection : le récit se construit au fil des souvenirs.",
+    content: (
+      <>
+        <h2>Commencer par une liste, pas par un chapitre</h2>
+        <p>
+          La page blanche fait peur parce qu’on croit devoir tout raconter dans l’ordre. Commencez plutôt par une liste
+          de souvenirs, notés en quelques mots, comme ils viennent&nbsp;: une odeur de cuisine, un prénom d’instituteur,
+          une valise sur un quai de gare. Gardez ce carnet à portée de main pendant quelques semaines&nbsp;: la liste
+          s’allonge toute seule.
+        </p>
+        <h2>Regrouper par périodes de vie</h2>
+        <p>
+          Classez ensuite ces souvenirs par grandes périodes&nbsp;: l’enfance, la jeunesse, le travail, la famille, les
+          voyages. Chaque période deviendra un chapitre. Vous n’êtes pas obligé de suivre la chronologie&nbsp;: certains
+          mémoires s’ouvrent sur un moment fort, puis reviennent en arrière.
+        </p>
+        <h2>Écrire un souvenir à la fois</h2>
+        <p>
+          Choisissez un souvenir de la liste et racontez-le comme si vous le racontiez à un petit-enfant, avec les détails
+          concrets&nbsp;: les lieux, les gens, ce que vous ressentiez. Une à deux pages suffisent. Écrire un peu chaque
+          semaine vaut mieux que de longues séances espacées&nbsp;: le fil ne se perd pas.
+        </p>
+        <h2>Relire avec un proche</h2>
+        <p>
+          Faites lire vos pages à quelqu’un de confiance. Ses questions vous montreront ce qui manque&nbsp;: un prénom, une
+          date, ce que vous avez éprouvé. C’est souvent en répondant qu’on retrouve les meilleurs passages.
+        </p>
+        <h2>Quand se faire aider</h2>
+        <p>
+          Beaucoup de personnes ont l’envie mais pas le temps, ou se sentent mal à l’aise avec l’écriture. Elles préfèrent
+          raconter de vive voix et confier l’écriture à une biographe&nbsp;: c’est ce que je propose, au fil d’entretiens
+          d’une heure, chez vous ou en visio. Pour comparer les deux façons de faire, lisez{" "}
+          <Link href="/conseils/ecrire-sa-biographie" className={link}>écrire sa biographie seul ou avec un biographe</Link>,
+          et pour le déroulé pas à pas, voyez comment <Link href="/faire-ecrire-sa-biographie" className={link}>faire écrire sa biographie</Link>.
+        </p>
+      </>
+    ),
+    related: [
+      { href: "/pourquoi-ecrire-ses-memoires", label: "Pourquoi écrire ses mémoires" },
+      { href: "/tarif-biographe", label: "Le tarif d'un écrivain biographe" },
+    ],
+  },
+  {
+    slug: "biographe-prete-plume-ecrivain-public",
+    title: "Biographe, prête-plume, écrivain public : qui fait quoi ?",
+    description:
+      "Biographe familial, prête-plume (écrivain fantôme) ou écrivain public : trois métiers de l'écriture pour les autres, et lequel choisir pour raconter sa vie.",
+    datePublished: "2026-12-16",
+    image: "/first_contact2.jpg",
+    imageAlt: "Premier rendez-vous autour d'un café",
+    intro:
+      "Le biographe familial écrit le récit de votre vie à partir d'entretiens, pour votre famille. Le prête-plume, aussi appelé écrivain fantôme, écrit un livre qui paraîtra sous le nom de quelqu'un d'autre, souvent pour être publié. L'écrivain public rédige surtout des courriers et des documents. Pour transmettre vos souvenirs, c'est le biographe qu'il vous faut.",
+    content: (
+      <>
+        <h2>Le biographe familial</h2>
+        <p>
+          Il recueille vos souvenirs au cours d’entretiens, puis les met en forme en un récit fidèle à votre voix. Le livre
+          est le vôtre&nbsp;: il est d’abord destiné à vos proches, imprimé en quelques exemplaires. On parle aussi
+          d’écrivain biographe ou d’écrivain privé. C’est mon métier&nbsp;: je raconte la vie de mes clients pour qu’ils la
+          transmettent à leurs enfants et petits-enfants.
+        </p>
+        <h2>Le prête-plume, ou écrivain fantôme</h2>
+        <p>
+          Le prête-plume écrit un livre que signera quelqu’un d’autre&nbsp;: témoignage d’une personnalité, livre
+          d’entreprise, essai. Son nom n’apparaît pas, ou seulement en petit. On l’appelle aussi écrivain fantôme&nbsp;;
+          l’ancien terme de nègre littéraire n’est plus employé aujourd’hui. Le livre vise souvent une publication en
+          librairie, avec un éditeur.
+        </p>
+        <h2>L’écrivain public</h2>
+        <p>
+          L’écrivain public aide à rédiger des écrits du quotidien&nbsp;: lettres, démarches administratives, CV,
+          discours, parfois des textes personnels courts. Il intervient souvent en libéral, en association ou en mairie,
+          et facture généralement à la page ou à la prestation. Certains écrivains publics proposent aussi des récits de
+          vie, mais ce n’est pas le cœur de leur métier.
+        </p>
+        <h2>Lequel choisir pour raconter sa vie&nbsp;?</h2>
+        <p>
+          Si votre but est de laisser une trace à votre famille, le biographe familial est le plus adapté&nbsp;: il prend le
+          temps des entretiens et vous fait relire chaque chapitre. Si vous visez une publication chez un éditeur, tournez-vous
+          vers un prête-plume. Pour une lettre ou un dossier, l’écrivain public est la bonne porte.
+        </p>
+        <p>
+          Les façons de facturer diffèrent aussi&nbsp;: à la page, au forfait ou à l’heure. Pour comparer, regardez ce que
+          comprend le prix. Voici le détail du <Link href="/tarif-biographe" className={link}>tarif d’un écrivain biographe</Link>,
+          et la façon dont se déroulent les <Link href="/faire-ecrire-sa-biographie" className={link}>étapes pour faire écrire sa biographie</Link>.
+        </p>
+      </>
+    ),
+    related: [
+      { href: "/tarif-biographe", label: "Le tarif d'un écrivain biographe" },
+      { href: "/faire-ecrire-sa-biographie", label: "Faire écrire sa biographie" },
+    ],
+  },
+  {
+    slug: "biographie-autobiographie-memoires",
+    title: "Biographie, autobiographie, mémoires : quelle différence ?",
+    description:
+      "Définition simple de la biographie, de l'autobiographie, des mémoires et du récit de vie, avec des exemples, et ce que l'on appelle une biographie familiale.",
+    datePublished: "2026-12-16",
+    image: "/hero.jpg",
+    imageAlt: "Main qui écrit au stylo plume",
+    intro:
+      "Une biographie est le récit de la vie d'une personne écrit par quelqu'un d'autre. Une autobiographie est le récit de sa propre vie, écrit par soi-même. Les mémoires racontent une vie à travers les événements et l'époque traversés. Le récit de vie, lui, désigne tout récit d'une existence, souvent recueilli à l'oral.",
+    content: (
+      <>
+        <h2>La biographie</h2>
+        <p>
+          Du grec bios, la vie, et graphein, écrire&nbsp;: la biographie raconte la vie de quelqu’un, écrite par une autre
+          personne. Elle peut porter sur un personnage célèbre, à partir d’archives, ou sur un particulier, à partir de ses
+          propres souvenirs. Elle s’écrit le plus souvent à la troisième personne, mais une biographie familiale peut aussi
+          être écrite à la première, dans la voix de la personne qui raconte.
+        </p>
+        <h2>L’autobiographie</h2>
+        <p>
+          L’auteur raconte sa propre vie, à la première personne. Les Confessions de Rousseau en sont l’exemple classique.
+          L’autobiographie met l’accent sur la construction d’une personnalité&nbsp;: l’enfance, les choix, les
+          remises en question.
+        </p>
+        <h2>Les mémoires</h2>
+        <p>
+          Proches de l’autobiographie, les mémoires s’intéressent davantage aux événements et à l’époque qu’à
+          l’intimité de celui qui écrit&nbsp;: une guerre, une carrière, un pays traversé. Les Mémoires de guerre du général
+          de Gaulle en sont un exemple célèbre.
+        </p>
+        <h2>Le récit de vie</h2>
+        <p>
+          Terme plus large, le récit de vie désigne toute mise en récit d’une existence, souvent à partir de témoignages
+          oraux. On l’emploie en sociologie, à l’hôpital, dans les associations, et pour les biographies familiales.
+        </p>
+        <h2>Et la biographie familiale&nbsp;?</h2>
+        <p>
+          C’est le récit de la vie d’un particulier, écrit pour sa famille. La personne raconte, la biographe écrit&nbsp;:
+          c’est une biographie par sa méthode, mais une autobiographie par sa voix, puisque le texte reprend vos mots et
+          votre façon de parler. Si vous voulez écrire la vôtre, voici <Link href="/conseils/comment-ecrire-ses-memoires" className={link}>comment écrire ses mémoires</Link>&nbsp;;
+          si vous préférez la confier, découvrez comment <Link href="/faire-ecrire-sa-biographie" className={link}>faire écrire sa biographie</Link>.
+        </p>
+      </>
+    ),
+    related: [
+      { href: "/conseils/comment-ecrire-ses-memoires", label: "Comment écrire ses mémoires" },
+      { href: "/tarif-biographe", label: "Le tarif d'un écrivain biographe" },
     ],
   },
 ];

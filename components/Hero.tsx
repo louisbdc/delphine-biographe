@@ -20,7 +20,7 @@ export default function Hero() {
       <div className="container mx-auto px-6 relative z-20 flex flex-col md:flex-row items-center">
         <div className="md:w-3/4 lg:w-3/5 max-w-3xl text-left py-12 fade-in">
           <h1 className="text-4xl sm:text-5xl md:text-6xl font-serif font-semibold text-ink leading-[1.1]">
-            Delphine de Lapeyrière, biographe familiale
+            Delphine de Lapeyrière, biographe familiale{" "}
             <span className="block mt-4 text-xl sm:text-2xl font-sans font-normal leading-snug text-navy-light">
               à Versailles et en région parisienne
             </span>
@@ -36,10 +36,10 @@ export default function Hero() {
               Prendre rendez-vous gratuitement
             </a>
             <a
-              href="#pour-quoi"
+              href="/tarif-biographe"
               className="inline-block py-2 text-xl text-ink underline underline-offset-4 hover:text-navy-dark whitespace-nowrap"
             >
-              Découvrir ma démarche
+              Voir les tarifs
             </a>
           </div>
         </div>

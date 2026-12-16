@@ -5,19 +5,19 @@ import FaqSection, { type FaqItem } from "@/components/FaqSection";
 import RelatedLinks from "@/components/RelatedLinks";
 
 export const metadata: Metadata = {
-  title: { absolute: "Tarif écrivain biographe : prix d'une biographie (55 €/h)" },
+  title: { absolute: "Tarif écrivain biographe : combien coûte une biographie ?" },
   description: "Tarif d'un écrivain biographe : 55 € de l'heure, payé séance par séance. Récit ciblé environ 4 400 €, biographie complète de 6 600 € à 8 800 €.",
-  alternates: { canonical: "/combien" },
+  alternates: { canonical: "/tarif-biographe" },
   openGraph: {
-    title: "Tarif écrivain biographe : prix d'une biographie (55 €/h)",
+    title: "Tarif écrivain biographe : combien coûte une biographie ?",
     description: "Tarification transparente à 55€/heure. Récit ciblé (~4 400 €) ou biographie complète (~6 600 € à 8 800 €). Paiement échelonné.",
-    url: "/combien",
+    url: "/tarif-biographe",
     type: "website",
     images: [{ url: "/delphine_first_page.jpg", width: 1280, height: 879, alt: "Delphine de Lapeyrière, biographe familiale" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Tarif écrivain biographe : prix d'une biographie (55 €/h)",
+    title: "Tarif écrivain biographe : combien coûte une biographie ?",
     description: "Tarification transparente à 55€/heure. Paiement échelonné, sans engagement.",
     images: ["/delphine_first_page.jpg"],
   },
@@ -60,6 +60,16 @@ const FAQ_ITEMS: FaqItem[] = [
       "Parce que personne ne sait à l'avance combien de souvenirs vont remonter. Avec un tarif à la séance, vous ne payez que le travail réellement fait, vous gardez la main sur la longueur du livre et vous pouvez arrêter à tout moment.",
   },
   {
+    question: "Un biographe coûte-t-il plus cher qu'un écrivain public ?",
+    answer:
+      "Ce n'est pas le même travail. L'écrivain public rédige surtout des courriers, des dossiers ou des discours, souvent facturés à la page ou à la prestation. Une biographie demande des entretiens répétés, puis plusieurs heures d'écriture pour chaque heure d'entretien : c'est pourquoi le biographe facture au temps passé, ici 55 € de l'heure.",
+  },
+  {
+    question: "Peut-on écrire sa biographie gratuitement ?",
+    answer:
+      "Oui, en l'écrivant soi-même : il suffit de temps, d'un cahier et d'un peu de méthode. Faire appel à une biographe est utile si vous manquez de temps, si l'écriture vous intimide ou si vous voulez offrir le livre à un proche. Le premier échange avec moi est gratuit, pour en parler sans engagement.",
+  },
+  {
     question: "Le premier rendez-vous est-il payant ?",
     answer:
       "Non. Le premier contact est gratuit et sans engagement.",
@@ -82,13 +92,13 @@ const formatEuro = (value: number) => `${value.toLocaleString("fr-FR")} €`;
 const serviceSchema = {
   "@context": "https://schema.org",
   "@type": "Service",
-  "@id": "https://www.biographedelphinedelapeyriere.fr/combien#service",
+  "@id": "https://www.biographedelphinedelapeyriere.fr/tarif-biographe#service",
   name: "Écriture de biographie familiale",
   serviceType: "Biographie familiale",
   category: "Écriture biographique",
   provider: { "@id": "https://www.biographedelphinedelapeyriere.fr/#business" },
   areaServed: { "@type": "Country", name: "France" },
-  url: "https://www.biographedelphinedelapeyriere.fr/combien",
+  url: "https://www.biographedelphinedelapeyriere.fr/tarif-biographe",
   description:
     "Écriture de votre biographie familiale par séances. Premier contact gratuit, tarif horaire de 55 €, paiement à la séance. Récit ciblé ou biographie complète. TVA non applicable.",
   offers: [
@@ -128,7 +138,7 @@ export default function Combien() {
       <BreadcrumbSchema
         items={[
           { name: "Accueil", url: "/" },
-          { name: "Tarif d'un écrivain biographe", url: "/combien" },
+          { name: "Tarif d'un écrivain biographe", url: "/tarif-biographe" },
         ]}
       />
       <Navigation />
@@ -139,7 +149,7 @@ export default function Combien() {
         <div className="container mx-auto px-6 max-w-4xl relative z-10">
           <div className="text-left">
             <h1 className="text-4xl md:text-6xl font-serif text-ink mb-8 leading-tight fade-in">
-              Tarif d&apos;un écrivain biographe&nbsp;: combien coûte une biographie familiale&nbsp;?
+              Combien coûte une biographie&nbsp;? Tarif d&apos;un écrivain biographe
             </h1>
             <p className="text-xl md:text-2xl font-serif italic text-navy-light leading-relaxed">
               Offrir le récit de votre vie à vos proches, c&apos;est leur transmettre un trésor.
@@ -424,8 +434,8 @@ export default function Combien() {
       </section>
           <RelatedLinks
         links={[
-          { href: "/comment", label: "Faire écrire sa biographie : les étapes" },
-          { href: "/pour-qui", label: "Offrir une biographie à ses parents" },
+          { href: "/faire-ecrire-sa-biographie", label: "Faire écrire sa biographie : les étapes" },
+          { href: "/offrir-une-biographie", label: "Offrir une biographie à ses parents" },
         ]}
       />
     </>

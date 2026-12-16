@@ -15,6 +15,15 @@ const nextConfig = {
     formats: ["image/avif", "image/webp"],
     minimumCacheTTL: ONE_YEAR,
   },
+  // Anciennes adresses → adresses porteuses du mot-clé (redirection permanente 308).
+  async redirects() {
+    return [
+      { source: "/combien", destination: "/tarif-biographe", permanent: true },
+      { source: "/comment", destination: "/faire-ecrire-sa-biographie", permanent: true },
+      { source: "/pour-qui", destination: "/offrir-une-biographie", permanent: true },
+      { source: "/pour-quoi-faire", destination: "/pourquoi-ecrire-ses-memoires", permanent: true },
+    ];
+  },
   async headers() {
     return [
       { source: "/:path*", headers: securityHeaders },

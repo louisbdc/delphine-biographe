@@ -5,20 +5,20 @@ import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import RelatedLinks from "@/components/RelatedLinks";
 
 export const metadata: Metadata = {
-  title: "Pourquoi écrire sa biographie ?",
-  description: "Transmettre un trésor inestimable, guérir des blessures ou simplement ne pas oublier. Découvrez le sens profond d'écrire le récit de votre vie.",
-  alternates: { canonical: "/pour-quoi-faire" },
+  title: { absolute: "Pourquoi écrire ses mémoires et transmettre son histoire" },
+  description: "Écrire ses mémoires pour transmettre son histoire de famille, guérir une blessure ou ne pas oublier : le sens d'un récit de vie, et comment s'y prendre avec une biographe.",
+  alternates: { canonical: "/pourquoi-ecrire-ses-memoires" },
   openGraph: {
-    title: "Pourquoi écrire sa biographie ? Transmission et mémoire",
+    title: "Pourquoi écrire ses mémoires et transmettre son histoire",
     description: "Le sens profond d'écrire le récit de votre vie : transmettre un trésor, guérir une blessure, éclairer le passé.",
-    url: "/pour-quoi-faire",
+    url: "/pourquoi-ecrire-ses-memoires",
     type: "article",
     images: [{ url: "/sea.jpg", width: 1280, height: 853, alt: "Phare éclairant la mer" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Pourquoi écrire sa biographie ?",
-    description: "Le sens profond d'écrire le récit de votre vie.",
+    title: "Pourquoi écrire ses mémoires ?",
+    description: "Le sens d'un récit de vie : transmettre son histoire de famille.",
     images: ["/sea.jpg"],
   },
 };
@@ -29,7 +29,7 @@ export default function PourQuoi() {
       <BreadcrumbSchema
         items={[
           { name: "Accueil", url: "/" },
-          { name: "Pourquoi écrire sa biographie", url: "/pour-quoi-faire" },
+          { name: "Pourquoi écrire ses mémoires", url: "/pourquoi-ecrire-ses-memoires" },
         ]}
       />
       <Navigation />
@@ -40,8 +40,14 @@ export default function PourQuoi() {
         <div className="container mx-auto px-6 max-w-4xl relative z-10">
           <div className="text-left">
             <h1 className="text-5xl md:text-7xl font-serif text-ink mb-10 leading-tight fade-in">
-              Pourquoi écrire sa biographie&nbsp;?
+              Pourquoi écrire ses mémoires&nbsp;?
             </h1>
+            <p className="text-lg md:text-xl text-navy-light leading-relaxed max-w-3xl mb-12">
+              Écrire ses mémoires, c&apos;est mettre en mots une vie pour qu&apos;elle ne se perde pas&nbsp;: raconter son
+              histoire de famille à ses enfants et petits-enfants, laisser une trace d&apos;une époque, parfois aussi
+              apaiser un souvenir. Que vous écriviez seul ou avec une biographe, ce récit de vie devient un livre que
+              l&apos;on se transmet.
+            </p>
 
             {/* Citation encadrée proprement */}
             <div className="bg-white p-8 md:p-12 rounded-xl border border-line shadow-sm relative max-w-3xl">
@@ -177,7 +183,7 @@ export default function PourQuoi() {
                 </p>
                 <div className="text-center md:text-left">
                   <a
-                    href="/pour-qui"
+                    href="/offrir-une-biographie"
                     className="inline-block bg-navy text-white font-bold py-4 px-8 rounded-full hover:bg-navy-dark transition-colors duration-300 shadow-lg"
                   >
                     Offrir ce cadeau
@@ -190,8 +196,10 @@ export default function PourQuoi() {
       </section>
           <RelatedLinks
         links={[
-          { href: "/pour-qui", label: "Offrir une biographie à ses parents" },
-          { href: "/comment", label: "Faire écrire sa biographie, étape par étape" },
+          { href: "/offrir-une-biographie", label: "Offrir une biographie à ses parents" },
+          { href: "/faire-ecrire-sa-biographie", label: "Faire écrire sa biographie, étape par étape" },
+          { href: "/tarif-biographe", label: "Le tarif d'un écrivain biographe" },
+          { href: "/conseils/comment-ecrire-ses-memoires", label: "Comment écrire ses mémoires" },
         ]}
       />
     </>

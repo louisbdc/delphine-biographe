@@ -6,13 +6,13 @@ import FaqSection, { type FaqItem } from "@/components/FaqSection";
 import RelatedLinks from "@/components/RelatedLinks";
 
 export const metadata: Metadata = {
-  title: { absolute: "Offrir une biographie à ses parents ou grands-parents" },
-  description: "Offrir une biographie à ses parents ou grands-parents, ou l'écrire pour soi-même : la biographie s'adresse à toute personne souhaitant transmettre son histoire.",
-  alternates: { canonical: "/pour-qui" },
+  title: { absolute: "Offrir une biographie : un cadeau unique pour ses grands-parents" },
+  description: "Un cadeau original pour sa grand-mère, son grand-père ou ses parents : offrir le livre de leur vie, écrit à partir de leurs souvenirs. Ou se l'offrir à soi-même.",
+  alternates: { canonical: "/offrir-une-biographie" },
   openGraph: {
     title: "Offrir une biographie à ses parents ou grands-parents",
     description: "Cadeau pour vos aînés, démarche personnelle ou simple envie de ne pas oublier : pour qui s'adresse une biographie familiale.",
-    url: "/pour-qui",
+    url: "/offrir-une-biographie",
     type: "article",
     images: [{ url: "/delphine_first_page.jpg", width: 1280, height: 879, alt: "Delphine de Lapeyrière, biographe familiale" }],
   },
@@ -53,7 +53,7 @@ export default function PourQui() {
       <BreadcrumbSchema
         items={[
           { name: "Accueil", url: "/" },
-          { name: "Offrir une biographie", url: "/pour-qui" },
+          { name: "Offrir une biographie", url: "/offrir-une-biographie" },
         ]}
       />
       <Navigation />
@@ -64,9 +64,10 @@ export default function PourQui() {
         <div className="container mx-auto px-6 max-w-4xl relative z-10">
           <div className="text-left">
             <h1 className="text-5xl md:text-7xl font-serif text-ink mb-8 leading-tight fade-in">
-              Offrir une biographie, pour qui&nbsp;?
+              Pour qui&nbsp;? Offrir une biographie à ses parents ou grands-parents
             </h1>
             <p className="text-lg text-navy-light leading-relaxed max-w-3xl">
+              Vous cherchez un cadeau original pour vos grands-parents ou vos parents, qui ont déjà tout&nbsp;?
               La biographie familiale s&apos;adresse à tous ceux qui souhaitent préserver et transmettre leurs souvenirs,
               qu&apos;il s&apos;agisse d&apos;un cadeau à offrir, d&apos;un cadeau à se faire, ou d&apos;une manière de ne pas oublier.
             </p>
@@ -234,8 +235,8 @@ export default function PourQui() {
       </section>
           <RelatedLinks
         links={[
-          { href: "/combien", label: "Le tarif d'un écrivain biographe" },
-          { href: "/pour-quoi-faire", label: "Pourquoi écrire sa biographie" },
+          { href: "/tarif-biographe", label: "Le tarif d'un écrivain biographe" },
+          { href: "/pourquoi-ecrire-ses-memoires", label: "Pourquoi écrire ses mémoires" },
           { href: "/conseils/questions-a-poser-a-ses-grands-parents", label: "Questions à poser à ses grands-parents" },
         ]}
       />
