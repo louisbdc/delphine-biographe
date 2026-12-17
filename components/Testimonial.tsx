@@ -56,7 +56,7 @@ export default function Testimonial() {
 
         {/* En-tête de section */}
         <div className="mb-12">
-          <h2 className="text-3xl md:text-4xl font-serif text-ink">
+          <h2 className="text-3xl md:text-4xl font-serif font-bold text-ink leading-tight">
             Ce qu&apos;ils disent de notre aventure
           </h2>
         </div>
@@ -82,7 +82,7 @@ export default function Testimonial() {
                 aria-hidden={index !== currentIndex}
               >
                 <p className="text-xl md:text-2xl font-serif italic leading-relaxed md:leading-relaxed mb-8">
-                  &quot;{item.text}&quot;
+                  «&nbsp;{item.text}&nbsp;»
                 </p>
 
                 <div className="mt-4">
@@ -119,12 +119,12 @@ export default function Testimonial() {
           </div>
 
           {/* Indicateurs (Points) en bas */}
-          <div className="flex justify-center gap-3 mt-8 md:mt-12">
+          <div className="flex justify-center gap-5 mt-8 md:mt-12">
             {testimonials.map((_, index) => (
               <button
                 key={index}
                 onClick={() => setCurrentIndex(index)}
-                className={`relative h-3 rounded-full transition-all duration-500 before:absolute before:-inset-y-4 before:-inset-x-1.5 before:content-[''] ${index === currentIndex
+                className={`relative h-3 rounded-full transition-all duration-500 before:absolute before:-inset-y-4 before:-inset-x-2.5 before:content-[''] ${index === currentIndex
                   ? "w-8 bg-navy"
                   : "w-3 bg-line hover:bg-navy-light/40"
                   }`}

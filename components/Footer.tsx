@@ -107,8 +107,8 @@ export default function Footer() {
             </h3>
             <div className="flex flex-col gap-3 text-base-lg text-cream/80">
               <p className="flex items-center gap-2">
-                <span className="material-symbols-outlined text-navy-light">location_on</span>
-                <span>Région parisienne</span>
+                <span className="material-symbols-outlined text-line">location_on</span>
+                <span>Versailles, Yvelines et région parisienne</span>
               </p>
               <p>
                 <a href="tel:+33619426686" className="hover:text-white transition-colors">

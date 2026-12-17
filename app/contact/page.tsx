@@ -35,19 +35,19 @@ const contactSchema = {
 
 const FAQ_ITEMS: FaqItem[] = [
   {
-    question: "Le premier contact est-il payant ?",
+    question: "Le premier contact est-il payant ?",
     answer:
-      "Non. Le premier échange est gratuit et sans engagement : vous m'expliquez votre projet et je réponds à vos questions.",
+      "Non. Le premier échange est gratuit et sans engagement : vous m'expliquez votre projet et je réponds à vos questions.",
   },
   {
-    question: "Comment se passe la première rencontre ?",
+    question: "Comment se passe la première rencontre ?",
     answer:
       "Après un premier contact téléphonique, si vous habitez Paris ou sa proche banlieue, je vous propose une rencontre informelle autour d'un café. Si vous habitez plus loin, elle se fait en visio.",
   },
   {
-    question: "Puis-je vous contacter pour un parent ?",
+    question: "Puis-je vous contacter pour un parent ?",
     answer:
-      "Oui. Vous pouvez me contacter pour offrir une biographie à un parent ou à un grand-parent : nous en parlons d'abord ensemble, puis je le rencontre.",
+      "Oui. Vous pouvez me contacter pour offrir une biographie à un parent ou à un grand-parent : nous en parlons d'abord ensemble, puis je le rencontre.",
   },
 ];
 
@@ -69,7 +69,7 @@ export default function ContactPage() {
       <div className="bg-cream flex flex-col items-center py-16 md:py-24 px-4 sm:px-6">
 
         {/* CONTENEUR PRINCIPAL : Plus large (max-w-6xl) pour donner de l'espace */}
-        <h1 className="text-4xl md:text-5xl font-serif text-ink mb-12 max-w-4xl leading-tight">Contacter Delphine de Lapeyrière, biographe familiale</h1>
+        <h1 className="text-4xl md:text-6xl font-serif text-ink leading-tight mb-12 max-w-4xl">Contacter Delphine de Lapeyrière, biographe familiale</h1>
         <ContactCard className="w-full max-w-6xl min-h-[700px]" />
       </div>
       <FaqSection title="Avant de me contacter" items={FAQ_ITEMS} />

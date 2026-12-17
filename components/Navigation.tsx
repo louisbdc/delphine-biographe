@@ -74,7 +74,7 @@ export default function Navigation() {
           {/* Mobile Hamburger Button */}
           <button
             onClick={toggleMenu}
-            className="lg:hidden p-2 text-ink hover:text-navy transition-colors focus:outline-none focus:ring-2 focus:ring-navy rounded"
+            className="lg:hidden p-3 text-ink hover:text-navy transition-colors focus:outline-none focus:ring-2 focus:ring-navy rounded"
             aria-label="Toggle menu"
             aria-expanded={isMenuOpen}
           >
@@ -122,7 +122,7 @@ export default function Navigation() {
             </a>
             <button
               onClick={closeMenu}
-              className="p-2 text-ink hover:text-navy transition-colors focus:outline-none focus:ring-2 focus:ring-navy rounded"
+              className="p-3 text-ink hover:text-navy transition-colors focus:outline-none focus:ring-2 focus:ring-navy rounded"
               aria-label="Close menu"
             >
               <X size={24} strokeWidth={2.5} />
@@ -138,7 +138,7 @@ export default function Navigation() {
                     <a
                       href={item.href}
                       onClick={closeMenu}
-                      className="block px-5 py-3 bg-navy text-white rounded-full hover:bg-navy-light transition-colors shadow-lg text-center font-semibold"
+                      className="block px-5 py-3 bg-navy text-white rounded-full hover:bg-navy-dark transition-colors shadow-lg text-center font-semibold"
                     >
                       {item.label}
                     </a>

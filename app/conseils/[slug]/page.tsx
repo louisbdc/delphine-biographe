@@ -45,7 +45,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 // Styles du corps d'article : le contenu vient de lib/articles.tsx en JSX brut.
 const PROSE =
-  "space-y-6 text-lg text-navy-light leading-relaxed [&_h2]:text-3xl [&_h2]:font-serif [&_h2]:font-bold [&_h2]:text-navy [&_h2]:pt-6 [&_ul]:list-disc [&_ol]:list-decimal [&_ul]:pl-6 [&_ol]:pl-6 [&_li]:mb-2 [&_li]:text-xl [&_strong]:text-navy";
+  "space-y-6 text-lg text-navy-light leading-relaxed [&_h2]:text-3xl [&_h2]:font-serif [&_h2]:font-bold [&_h2]:text-ink [&_h2]:pt-6 [&_ul]:list-disc [&_ol]:list-decimal [&_ul]:pl-6 [&_ol]:pl-6 [&_li]:mb-2 [&_li]:text-xl [&_strong]:text-navy";
 
 export default async function ArticlePage({ params }: Props) {
   const article = getArticle((await params).slug);
@@ -60,7 +60,7 @@ export default async function ArticlePage({ params }: Props) {
     description: article.description,
     image: `${SITE_URL}${article.image}`,
     datePublished: article.datePublished,
-    dateModified: article.datePublished,
+    dateModified: article.dateModified ?? article.datePublished,
     inLanguage: "fr-FR",
     mainEntityOfPage: url,
     author: { "@id": `${SITE_URL}/#person` },
@@ -82,7 +82,7 @@ export default async function ArticlePage({ params }: Props) {
       <article>
         <header className="py-20 bg-cream">
           <div className="container mx-auto px-6 max-w-3xl text-left">
-            <h1 className="text-4xl md:text-6xl font-serif text-ink mb-6 leading-tight">{article.title}</h1>
+            <h1 className="text-4xl md:text-6xl font-serif text-ink leading-tight mb-6">{article.title}</h1>
             <p className="text-navy-light">
               Par <a href="/qui-suis-je" className="underline decoration-navy/40 underline-offset-4">Delphine de Lapeyrière</a>, biographe familiale ·{" "}
               <time dateTime={article.datePublished}>
@@ -110,7 +110,7 @@ export default async function ArticlePage({ params }: Props) {
               <p className="text-2xl font-serif text-ink mb-6">Envie de transmettre votre histoire ?</p>
               <a
                 href="/contact"
-                className="inline-block bg-navy text-white text-2xl font-bold py-5 px-12 rounded-full shadow-md hover:bg-navy-light transition-colors"
+                className="btn-primary"
               >
                 Prendre rendez-vous
               </a>

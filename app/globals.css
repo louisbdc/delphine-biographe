@@ -5,11 +5,18 @@
 :root {
   --color-cream: 253 251 247;
   --color-cream-dark: 245 242 235;
-  --color-navy: 63 139 141;
+  --color-navy: 50 118 120;
   --color-navy-light: 74 90 108;
-  --color-navy-dark: 47 110 112;
+  --color-navy-dark: 38 92 94;
   --color-ink: 34 48 63;
   --color-line: 216 223 231;
+}
+
+/* Bouton principal unique du site (texte blanc ≥ 5:1 sur sarcelle) */
+@layer components {
+  .btn-primary {
+    @apply inline-flex min-h-14 items-center justify-center px-10 py-4 text-xl font-bold rounded-full bg-navy text-white shadow-md hover:bg-navy-dark transition-colors;
+  }
 }
 
 body {

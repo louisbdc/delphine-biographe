@@ -85,7 +85,7 @@ export default function ContactCard({ className = "" }: ContactCardProps) {
 
                 {/* En-tête de la section Contact */}
                 <div className="mb-10">
-                    <h2 className="text-4xl md:text-5xl font-serif text-ink mb-6">
+                    <h2 className="text-3xl md:text-4xl font-serif font-bold text-ink leading-tight mb-6">
                         Envoyez-moi un message
                     </h2>
                     <p className="text-navy-light text-lg leading-relaxed max-w-2xl">
@@ -164,7 +164,7 @@ export default function ContactCard({ className = "" }: ContactCardProps) {
 
                             {status === 'success' && (
                                 <>
-                                    <span>Message envoyé !</span>
+                                    <span>Message envoyé !</span>
                                     <CheckCircle className="w-5 h-5 animate-bounce" />
                                 </>
                             )}

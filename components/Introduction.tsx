@@ -6,11 +6,10 @@ export default function Introduction() {
       <div className="container mx-auto px-6 max-w-5xl">
         <div className="grid md:grid-cols-2 gap-12 items-center">
           {/* Visual for Intro */}
-          <div className="order-2 md:order-1 relative">
-            <div className="absolute -top-4 -left-4 w-full h-full border-2 border-line rounded-2xl z-0"></div>
+          <div className="relative">
             <Image
               src="/delphine_first_page.jpg"
-              alt="Bibliothèque personnelle - Organisation de souvenirs et mémoires"
+              alt="Delphine de Lapeyrière, biographe familiale"
               width={800}
               sizes="(min-width: 768px) 45vw, 100vw"
               height={600}
@@ -19,8 +18,8 @@ export default function Introduction() {
           </div>
 
           {/* Text Content */}
-          <div className="order-1 md:order-2">
-            <h2 className="text-4xl font-serif font-bold text-navy-light mb-8">
+          <div>
+            <h2 className="text-3xl md:text-4xl font-serif font-bold text-ink leading-tight mb-8">
               Écrire le livre de votre vie
             </h2>
 

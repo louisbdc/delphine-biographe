@@ -13,6 +13,7 @@ export default function Hero() {
           alt="Journal intime écrit à la main - Illustration biographie familiale"
           fill
           className="object-cover object-[60%_center] md:object-[70%_center]"
+          sizes="(max-width: 767px) 250vw, 100vw"
           priority
         />
       </div>

@@ -9,6 +9,7 @@ export interface Article {
   title: string;
   description: string;
   datePublished: string; // ISO 8601 (AAAA-MM-JJ)
+  dateModified?: string; // à renseigner quand le texte change vraiment
   image: string;
   imageAlt: string;
   intro: string; // réponse directe, première phrase lue par Google et les IA
@@ -21,98 +22,98 @@ const link = "text-navy-dark underline decoration-navy/40 underline-offset-4 hov
 export const articles: Article[] = [
   {
     slug: "questions-a-poser-a-ses-grands-parents",
-    title: "Questions à poser à ses grands-parents : 40 idées",
+    title: "Questions à poser à ses grands-parents : 40 idées",
     description:
-      "Les bonnes questions à poser à ses grands-parents pour recueillir leurs souvenirs : enfance, jeunesse, travail, famille, valeurs. Conseils d'une biographe familiale.",
+      "Les bonnes questions à poser à ses grands-parents pour recueillir leurs souvenirs : enfance, jeunesse, travail, famille, valeurs. Conseils d'une biographe familiale.",
     datePublished: "2026-12-13",
     image: "/entretien.jpg",
     imageAlt: "Entretien de biographie autour d'une table",
     intro:
-      "Pour recueillir les souvenirs de ses grands-parents, mieux vaut poser des questions ouvertes, une période de vie à la fois, en commençant par l'enfance : où ils sont nés, la maison, l'école, les jeux. Voici 40 questions classées par thème, et quelques conseils pour que la conversation vienne naturellement.",
+      "Pour recueillir les souvenirs de ses grands-parents, mieux vaut poser des questions ouvertes, une période de vie à la fois, en commençant par l'enfance : où ils sont nés, la maison, l'école, les jeux. Voici 40 questions classées par thème, et quelques conseils pour que la conversation vienne naturellement.",
     content: (
       <>
         <h2>Avant de commencer</h2>
         <p>
-          « Racontez-moi votre école » fait parler bien plus que « Vous aimiez l&apos;école ? ». Préférez les questions
-          ouvertes, et laissez venir les silences : un souvenir met parfois quelques secondes à remonter. Pendant mes
+          « Racontez-moi votre école » fait parler bien plus que « Vous aimiez l&apos;école ? ». Préférez les questions
+          ouvertes, et laissez venir les silences : un souvenir met parfois quelques secondes à remonter. Pendant mes
           entretiens, je pose d&apos;ailleurs peu de questions, c&apos;est la personne qui mène le récit.
         </p>
         <p>
-          Sortez un vieil album, une lettre, un objet : ils réveillent des souvenirs bien enfouis. Et ne dépassez pas une
-          heure. Au-delà, la fatigue s&apos;installe ; mieux vaut plusieurs rendez-vous réguliers qu&apos;une longue
-          après-midi. Si vos grands-parents sont d&apos;accord, enregistrez la conversation avec un téléphone : vous
+          Sortez un vieil album, une lettre, un objet : ils réveillent des souvenirs bien enfouis. Et ne dépassez pas une
+          heure. Au-delà, la fatigue s&apos;installe ; mieux vaut plusieurs rendez-vous réguliers qu&apos;une longue
+          après-midi. Si vos grands-parents sont d&apos;accord, enregistrez la conversation avec un téléphone : vous
           pourrez vérifier plus tard un nom, une date, une expression.
         </p>
 
         <h2>L&apos;enfance</h2>
         <ol>
-          <li>Où êtes-vous né, et comment était la maison de votre enfance ?</li>
-          <li>Que faisaient vos parents ? Comment étaient-ils avec vous ?</li>
-          <li>Aviez-vous des frères et sœurs ? Quelle place aviez-vous parmi eux ?</li>
-          <li>À quoi jouiez-vous ? Avec qui ?</li>
-          <li>Comment se passait l&apos;école ? Vous souvenez-vous d&apos;un maître ou d&apos;une maîtresse ?</li>
-          <li>Que mangeait-on à la maison ? Y avait-il un plat de fête ?</li>
-          <li>Comment fêtait-on Noël ou les anniversaires ?</li>
-          <li>Quel est votre plus ancien souvenir ?</li>
+          <li>Où êtes-vous né, et comment était la maison de votre enfance ?</li>
+          <li>Que faisaient vos parents ? Comment étaient-ils avec vous ?</li>
+          <li>Aviez-vous des frères et sœurs ? Quelle place aviez-vous parmi eux ?</li>
+          <li>À quoi jouiez-vous ? Avec qui ?</li>
+          <li>Comment se passait l&apos;école ? Vous souvenez-vous d&apos;un maître ou d&apos;une maîtresse ?</li>
+          <li>Que mangeait-on à la maison ? Y avait-il un plat de fête ?</li>
+          <li>Comment fêtait-on Noël ou les anniversaires ?</li>
+          <li>Quel est votre plus ancien souvenir ?</li>
         </ol>
 
         <h2>La jeunesse</h2>
         <ol start={9}>
-          <li>À quel âge avez-vous quitté l&apos;école ? Pourquoi ?</li>
-          <li>Quels étaient vos rêves à vingt ans ?</li>
-          <li>Que faisiez-vous le samedi soir ?</li>
-          <li>Quelle musique, quels films, quels livres aimiez-vous ?</li>
-          <li>Avez-vous fait votre service militaire ? Qu&apos;en gardez-vous ?</li>
-          <li>Quel grand événement de l&apos;époque vous a marqué, et où étiez-vous ce jour-là ?</li>
-          <li>Qui étaient vos meilleurs amis ? Les avez-vous gardés ?</li>
+          <li>À quel âge avez-vous quitté l&apos;école ? Pourquoi ?</li>
+          <li>Quels étaient vos rêves à vingt ans ?</li>
+          <li>Que faisiez-vous le samedi soir ?</li>
+          <li>Quelle musique, quels films, quels livres aimiez-vous ?</li>
+          <li>Avez-vous fait votre service militaire ? Qu&apos;en gardez-vous ?</li>
+          <li>Quel grand événement de l&apos;époque vous a marqué, et où étiez-vous ce jour-là ?</li>
+          <li>Qui étaient vos meilleurs amis ? Les avez-vous gardés ?</li>
         </ol>
 
         <h2>La rencontre et la vie de couple</h2>
         <ol start={16}>
-          <li>Comment avez-vous rencontré grand-père (ou grand-mère) ?</li>
-          <li>Qu&apos;est-ce qui vous a plu chez lui, chez elle ?</li>
-          <li>Comment s&apos;est passé votre mariage ?</li>
-          <li>Où avez-vous vécu au début ? À quoi ressemblait votre premier logement ?</li>
-          <li>Quelle a été la période la plus heureuse de votre vie à deux ?</li>
+          <li>Comment avez-vous rencontré grand-père (ou grand-mère) ?</li>
+          <li>Qu&apos;est-ce qui vous a plu chez lui, chez elle ?</li>
+          <li>Comment s&apos;est passé votre mariage ?</li>
+          <li>Où avez-vous vécu au début ? À quoi ressemblait votre premier logement ?</li>
+          <li>Quelle a été la période la plus heureuse de votre vie à deux ?</li>
         </ol>
 
         <h2>Le travail</h2>
         <ol start={21}>
-          <li>Quel a été votre premier emploi ? Combien gagniez-vous ?</li>
-          <li>Avez-vous choisi votre métier, ou s&apos;est-il imposé ?</li>
+          <li>Quel a été votre premier emploi ? Combien gagniez-vous ?</li>
+          <li>Avez-vous choisi votre métier, ou s&apos;est-il imposé ?</li>
           <li>Racontez-moi une journée de travail type.</li>
-          <li>De quoi êtes-vous le plus fier dans votre vie professionnelle ?</li>
-          <li>Qu&apos;auriez-vous aimé faire d&apos;autre ?</li>
+          <li>De quoi êtes-vous le plus fier dans votre vie professionnelle ?</li>
+          <li>Qu&apos;auriez-vous aimé faire d&apos;autre ?</li>
         </ol>
 
         <h2>Les enfants et la famille</h2>
         <ol start={26}>
-          <li>Comment avez-vous vécu la naissance de votre premier enfant ?</li>
-          <li>Comment étiez-vous comme parent ? Qu&apos;avez-vous fait autrement que vos propres parents ?</li>
-          <li>Quelles bêtises faisaient vos enfants ?</li>
-          <li>Où partiez-vous en vacances ?</li>
-          <li>Quelles traditions familiales aimeriez-vous qu&apos;on garde ?</li>
-          <li>Qui, dans la famille, vous a le plus marqué ?</li>
+          <li>Comment avez-vous vécu la naissance de votre premier enfant ?</li>
+          <li>Comment étiez-vous comme parent ? Qu&apos;avez-vous fait autrement que vos propres parents ?</li>
+          <li>Quelles bêtises faisaient vos enfants ?</li>
+          <li>Où partiez-vous en vacances ?</li>
+          <li>Quelles traditions familiales aimeriez-vous qu&apos;on garde ?</li>
+          <li>Qui, dans la famille, vous a le plus marqué ?</li>
         </ol>
 
         <h2>Les épreuves et les valeurs</h2>
         <ol start={32}>
-          <li>Quel a été le moment le plus difficile de votre vie ? Comment l&apos;avez-vous traversé ?</li>
-          <li>Avez-vous connu la guerre ou une période de privations ?</li>
-          <li>Y a-t-il une décision que vous regrettez ?</li>
-          <li>Qu&apos;est-ce qui compte le plus pour vous aujourd&apos;hui ?</li>
-          <li>Quel conseil donneriez-vous à vos petits-enfants ?</li>
-          <li>Comment le monde a-t-il changé depuis votre jeunesse ? En mieux, en moins bien ?</li>
-          <li>Y a-t-il une histoire de famille que personne ne connaît ?</li>
-          <li>De quoi aimeriez-vous qu&apos;on se souvienne de vous ?</li>
-          <li>Si votre vie était un livre, quel en serait le titre ?</li>
+          <li>Quel a été le moment le plus difficile de votre vie ? Comment l&apos;avez-vous traversé ?</li>
+          <li>Avez-vous connu la guerre ou une période de privations ?</li>
+          <li>Y a-t-il une décision que vous regrettez ?</li>
+          <li>Qu&apos;est-ce qui compte le plus pour vous aujourd&apos;hui ?</li>
+          <li>Quel conseil donneriez-vous à vos petits-enfants ?</li>
+          <li>Comment le monde a-t-il changé depuis votre jeunesse ? En mieux, en moins bien ?</li>
+          <li>Y a-t-il une histoire de famille que personne ne connaît ?</li>
+          <li>De quoi aimeriez-vous qu&apos;on se souvienne de vous ?</li>
+          <li>Si votre vie était un livre, quel en serait le titre ?</li>
         </ol>
 
         <h2>Garder une trace</h2>
         <p>
           Ces conversations sont précieuses, mais les enregistrements finissent souvent dans un tiroir. Pour que ces
           souvenirs se transmettent, ils gagnent à être mis en mots et rassemblés dans un livre. Vous pouvez le faire
-          vous-même, ou confier ce travail à une biographe : c&apos;est mon métier. Je rencontre votre parent ou grand-parent
+          vous-même, ou confier ce travail à une biographe : c&apos;est mon métier. Je rencontre votre parent ou grand-parent
           chez lui, une heure à chaque fois, puis j&apos;écris son récit et le lui fais relire après chaque entretien.
         </p>
         <p>
@@ -129,10 +130,11 @@ export const articles: Article[] = [
   },
   {
     slug: "ecrire-sa-biographie",
-    title: "Écrire sa biographie : seul ou avec un biographe ?",
+    title: "Écrire sa biographie : seul ou avec un biographe ?",
     description:
-      "Écrire sa biographie soi-même ou la confier à un biographe : comment s'y prendre, par où commencer, combien de temps et quel budget prévoir.",
+      "Écrire sa biographie soi-même ou la confier à un biographe : comment s'y prendre, par où commencer, combien de temps et quel budget prévoir.",
     datePublished: "2026-12-13",
+    dateModified: "2026-12-17",
     image: "/writing_job.jpg",
     imageAlt: "Cahier et stylo pour écrire le récit d'une vie",
     intro:
@@ -141,16 +143,16 @@ export const articles: Article[] = [
       <>
         <h2>Choisir ce que l&apos;on veut raconter</h2>
         <p>
-          Avant d&apos;écrire la première ligne, posez-vous deux questions : pour qui écrivez-vous, et quoi ? Un livre
+          Avant d&apos;écrire la première ligne, posez-vous deux questions : pour qui écrivez-vous, et quoi ? Un livre
           destiné à vos petits-enfants ne se raconte pas comme un témoignage sur votre métier. Vous pouvez retracer
-          toute votre vie, de la naissance à aujourd&apos;hui, ou vous concentrer sur une période précise : l&apos;enfance,
+          toute votre vie, de la naissance à aujourd&apos;hui, ou vous concentrer sur une période précise : l&apos;enfance,
           une guerre, une rencontre, un événement qui a tout changé.
         </p>
 
         <h2>Rassembler la matière</h2>
         <p>
-          Photos, lettres, carnets, papiers officiels, objets : sortez tout ce qui peut réveiller des souvenirs. Notez
-          les dates clés, les lieux, les noms. Interrogez aussi vos proches : un frère, une cousine se souviennent
+          Photos, lettres, carnets, papiers officiels, objets : sortez tout ce qui peut réveiller des souvenirs. Notez
+          les dates clés, les lieux, les noms. Interrogez aussi vos proches : un frère, une cousine se souviennent
           parfois de ce que vous avez oublié. Si vous manquez d&apos;idées pour démarrer, la liste de{" "}
           <Link href="/conseils/questions-a-poser-a-ses-grands-parents" className={link}>
             questions à poser à ses grands-parents
@@ -158,33 +160,30 @@ export const articles: Article[] = [
           fonctionne aussi pour s&apos;interroger soi-même.
         </p>
 
-        <h2>Écrire par petites séances</h2>
+        <h2>Écrire seul&nbsp;: ce que cela demande</h2>
         <p>
-          Inutile de vouloir tout écrire d&apos;un coup. Mieux vaut fixer un rendez-vous régulier avec
-          soi-même et traiter un souvenir, ou une période, à chaque fois. Écrivez comme vous parlez : c&apos;est votre
-          voix que vos proches veulent retrouver, pas un style d&apos;écrivain. Vous corrigerez plus tard.
+          Écrire seul ne coûte que l&apos;impression, mais demande du temps et de la régularité&nbsp;: plusieurs mois
+          de séances d&apos;écriture, puis la relecture, la mise en page, le choix des photos et le bon à tirer de
+          l&apos;imprimeur. Si vous choisissez cette voie, la méthode pas à pas est détaillée dans{" "}
+          <Link href="/conseils/comment-ecrire-ses-memoires" className={link}>
+            comment écrire ses mémoires
+          </Link>
+          .
         </p>
 
-        <h2>Relire, puis faire imprimer</h2>
+        <h2>Avec un biographe&nbsp;: ce qui change</h2>
         <p>
-          Une fois le récit terminé, faites-le relire par une personne de confiance. Ajoutez les photos qui comptent,
-          puis passez par un imprimeur : il vous enverra un bon à tirer à vérifier avant de lancer les exemplaires.
-        </p>
-
-        <h2>Seul ou avec un biographe ?</h2>
-        <p>
-          Écrire seul ne coûte que l&apos;impression, mais demande du temps, de la régularité et l&apos;envie de se
-          relire. Se raconter à quelqu&apos;un est aussi plus facile que de se raconter à une page blanche : la parole
+          Se raconter à quelqu&apos;un est souvent plus facile que de se raconter à une page blanche : la parole
           vient souvent plus librement que l&apos;écriture.
         </p>
         <p>
-          Avec un biographe, vous n&apos;écrivez pas : vous racontez, une heure à chaque fois, chez vous ou en visio.
+          Avec un biographe, vous n&apos;écrivez pas : vous racontez, une heure à chaque fois, chez vous ou en visio.
           Après chaque entretien, je consacre sept heures à mettre vos mots en récit, en gardant votre ton, puis
           vous relisez, corrigez, supprimez ou ajoutez ce que vous voulez. Une biographie complète demande 15 à 20
           entretiens, un récit ciblé une dizaine, jusqu&apos;au livre imprimé.
         </p>
         <p>
-          Côté budget, je travaille à 55 € de l&apos;heure, réglés séance par séance. Le détail est sur la page{" "}
+          Côté budget, il faut compter 55 euros × 8 heures par séance, chaque séance étant réglée en avance. Le détail est sur la page{" "}
           <a href="/tarif-biographe" className={link}>tarif d&apos;un écrivain biographe</a>, et le déroulement pas à pas sur{" "}
           <a href="/faire-ecrire-sa-biographie" className={link}>faire écrire sa biographie</a>.
         </p>
@@ -197,14 +196,14 @@ export const articles: Article[] = [
   },
   {
     slug: "cadeau-grands-parents",
-    title: "Cadeau pour ses grands-parents : 10 idées qui ont du sens",
+    title: "Cadeau pour ses grands-parents : 10 idées qui ont du sens",
     description:
-      "Un cadeau original pour sa grand-mère ou son grand-père qui a déjà tout : 10 idées personnalisées autour de leurs souvenirs, de l'album photo à la biographie.",
+      "Un cadeau original pour sa grand-mère ou son grand-père qui a déjà tout : 10 idées personnalisées autour de leurs souvenirs, de l'album photo à la biographie.",
     datePublished: "2026-12-16",
     image: "/present_to_offer.jpg",
     imageAlt: "Cadeau emballé posé sur une table",
     intro:
-      "Le plus beau cadeau pour des grands-parents qui ont déjà tout, c'est souvent du temps et de l'attention portée à leur histoire : un album photo commenté avec eux, le recueil de leurs recettes, l'enregistrement de leurs souvenirs, ou le livre de leur vie. Voici dix idées, des plus simples aux plus ambitieuses.",
+      "Le plus beau cadeau pour des grands-parents qui ont déjà tout, c'est souvent du temps et de l'attention portée à leur histoire : un album photo commenté avec eux, le recueil de leurs recettes, l'enregistrement de leurs souvenirs, ou le livre de leur vie. Voici dix idées, des plus simples aux plus ambitieuses.",
     content: (
       <>
         <h2>Des cadeaux qui partent de leurs souvenirs</h2>
@@ -247,14 +246,14 @@ export const articles: Article[] = [
   },
   {
     slug: "comment-ecrire-ses-memoires",
-    title: "Comment écrire ses mémoires : par où commencer ?",
+    title: "Comment écrire ses mémoires : par où commencer ?",
     description:
-      "Écrire ses mémoires ou raconter sa vie : comment commencer, dans quel ordre écrire, combien de temps y consacrer, et quand se faire aider par une biographe.",
+      "Écrire ses mémoires ou raconter sa vie : comment commencer, dans quel ordre écrire, combien de temps y consacrer, et quand se faire aider par une biographe.",
     datePublished: "2026-12-16",
     image: "/to_not_forget.jpg",
     imageAlt: "Carnet et souvenirs posés sur une table",
     intro:
-      "Pour écrire ses mémoires, le plus simple est de commencer par une liste de souvenirs, sans ordre, puis de les regrouper par périodes de vie et d'en écrire un à la fois, un peu chaque semaine. Inutile de commencer par la naissance ni de viser la perfection : le récit se construit au fil des souvenirs.",
+      "Pour écrire ses mémoires, le plus simple est de commencer par une liste de souvenirs, sans ordre, puis de les regrouper par périodes de vie et d'en écrire un à la fois, un peu chaque semaine. Inutile de commencer par la naissance ni de viser la perfection : le récit se construit au fil des souvenirs.",
     content: (
       <>
         <h2>Commencer par une liste, pas par un chapitre</h2>
@@ -298,9 +297,9 @@ export const articles: Article[] = [
   },
   {
     slug: "biographe-prete-plume-ecrivain-public",
-    title: "Biographe, prête-plume, écrivain public : qui fait quoi ?",
+    title: "Biographe, prête-plume, écrivain public : qui fait quoi ?",
     description:
-      "Biographe familial, prête-plume (écrivain fantôme) ou écrivain public : trois métiers de l'écriture pour les autres, et lequel choisir pour raconter sa vie.",
+      "Biographe familial, prête-plume (écrivain fantôme) ou écrivain public : trois métiers de l'écriture pour les autres, et lequel choisir pour raconter sa vie.",
     datePublished: "2026-12-16",
     image: "/first_contact2.jpg",
     imageAlt: "Premier rendez-vous autour d'un café",
@@ -349,7 +348,7 @@ export const articles: Article[] = [
   },
   {
     slug: "biographie-autobiographie-memoires",
-    title: "Biographie, autobiographie, mémoires : quelle différence ?",
+    title: "Biographie, autobiographie, mémoires : quelle différence ?",
     description:
       "Définition simple de la biographie, de l'autobiographie, des mémoires et du récit de vie, avec des exemples, et ce que l'on appelle une biographie familiale.",
     datePublished: "2026-12-16",

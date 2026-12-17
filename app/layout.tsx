@@ -32,7 +32,7 @@ export const metadata: Metadata = {
     default: "Biographe familiale à Versailles et Paris | Delphine de Lapeyrière",
     template: "%s | Delphine de Lapeyrière",
   },
-  description: "Écrivain biographe à Versailles et en région parisienne, j'écris le livre de votre vie : biographie familiale, récits de vie, mémoires.",
+  description: "Écrivain biographe à Versailles et en région parisienne, j'écris le livre de votre vie : biographie familiale, récits de vie, mémoires.",
   authors: [{ name: "Delphine de Lapeyrière" }],
   creator: "Delphine de Lapeyrière",
   publisher: "Delphine de Lapeyrière",

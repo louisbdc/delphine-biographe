@@ -26,22 +26,22 @@ export default function MentionsLegales() {
               </h2>
               <div className="space-y-2 text-navy-light">
                 <p>
-                  <strong>Nom :</strong> Delphine de Lapeyrière
+                  <strong>Nom :</strong> Delphine de Lapeyrière
                 </p>
                 <p>
-                  <strong>Statut :</strong> Entrepreneur individuel
+                  <strong>Statut :</strong> Entrepreneur individuel
                 </p>
                 <p>
-                  <strong>SIREN :</strong> 831 925 516
+                  <strong>SIREN :</strong> 831 925 516
                 </p>
                 <p>
-                  <strong>Siège social :</strong> Saint-Cyr-l&apos;École (78210)
+                  <strong>Siège social :</strong> Saint-Cyr-l&apos;École (78210)
                 </p>
                 <p>
-                  <strong>TVA :</strong> TVA non applicable, art. 293 B du CGI
+                  <strong>TVA :</strong> TVA non applicable, art. 293 B du CGI
                 </p>
                 <p>
-                  <strong>Email :</strong>{" "}
+                  <strong>Email :</strong>{" "}
                   <a
                     href="mailto:delphine.biographe@gmail.com"
                     className="text-navy-dark hover:text-ink transition-colors underline-offset-4 hover:underline"
@@ -50,7 +50,7 @@ export default function MentionsLegales() {
                   </a>
                 </p>
                 <p>
-                  <strong>Téléphone :</strong> 06 19 42 66 86
+                  <strong>Téléphone :</strong> 06 19 42 66 86
                 </p>
               </div>
             </section>
@@ -62,7 +62,7 @@ export default function MentionsLegales() {
               </h2>
               <p className="text-navy-light">
                 Ce site est hébergé par <strong>Vercel Inc.</strong><br />
-                Adresse : 440 N Barranca Ave #4133, Covina, CA 91723, États-Unis<br />
+                Adresse : 440 N Barranca Ave #4133, Covina, CA 91723, États-Unis<br />
                 (Le nom de domaine est géré par IONOS)
               </p>
             </section>
@@ -92,7 +92,7 @@ export default function MentionsLegales() {
                 4. Protection des données personnelles
               </h2>
               <p className="text-navy-light mb-4">
-                Conformément à la loi &quot;Informatique et Libertés&quot; du 6 janvier
+                Conformément à la loi «&nbsp;Informatique et Libertés&nbsp;» du 6 janvier
                 1978 modifiée et au Règlement Général sur la Protection des
                 Données (RGPD), vous disposez d&apos;un droit d&apos;accès, de
                 rectification, de suppression et d&apos;opposition aux données

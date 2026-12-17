@@ -5,11 +5,11 @@ import FaqSection, { type FaqItem } from "@/components/FaqSection";
 import RelatedLinks from "@/components/RelatedLinks";
 
 export const metadata: Metadata = {
-  title: { absolute: "Tarif écrivain biographe : combien coûte une biographie ?" },
-  description: "Tarif d'un écrivain biographe : 55 € de l'heure, payé séance par séance. Récit ciblé environ 4 400 €, biographie complète de 6 600 € à 8 800 €.",
+  title: { absolute: "Tarif écrivain biographe : combien coûte une biographie ?" },
+  description: "Tarif d'un écrivain biographe : 55 € de l'heure, payé séance par séance. Récit ciblé environ 4 400 €, biographie complète de 6 600 € à 8 800 €.",
   alternates: { canonical: "/tarif-biographe" },
   openGraph: {
-    title: "Tarif écrivain biographe : combien coûte une biographie ?",
+    title: "Tarif écrivain biographe : combien coûte une biographie ?",
     description: "Tarification transparente à 55€/heure. Récit ciblé (~4 400 €) ou biographie complète (~6 600 € à 8 800 €). Paiement échelonné.",
     url: "/tarif-biographe",
     type: "website",
@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Tarif écrivain biographe : combien coûte une biographie ?",
+    title: "Tarif écrivain biographe : combien coûte une biographie ?",
     description: "Tarification transparente à 55€/heure. Paiement échelonné, sans engagement.",
     images: ["/delphine_first_page.jpg"],
   },
@@ -25,52 +25,52 @@ export const metadata: Metadata = {
 
 const FAQ_ITEMS: FaqItem[] = [
   {
-    question: "Combien coûte une séance avec une biographe ?",
+    question: "Combien coûte une séance avec une biographe ?",
     answer:
-      "440 €. Une séance compte 8 heures au tarif de 55 € de l'heure : 1 heure d'entretien et 7 heures d'écriture et de structuration.",
+      "440 €. Une séance compte 8 heures au tarif de 55 € de l'heure : 1 heure d'entretien et 7 heures d'écriture et de structuration.",
   },
   {
-    question: "Quel budget prévoir pour une biographie complète ?",
+    question: "Quel budget prévoir pour une biographie complète ?",
     answer:
       "Comptez 6 600 € à 8 800 €, soit 15 à 20 séances. Un récit ciblé sur une période précise revient à environ 4 400 € (une dizaine de séances).",
   },
   {
-    question: "L'impression est-elle comprise dans le tarif ?",
+    question: "L'impression est-elle comprise dans le tarif ?",
     answer:
-      "Non. L'impression est réglée directement à l'imprimeur à la fin du projet : environ 17 € par livre de 90 pages et 22 € par livre de 460 pages, selon le nombre de pages, de photos et la qualité du papier.",
+      "Non. L'impression est réglée directement à l'imprimeur à la fin du projet : environ 17 € par livre de 90 pages et 22 € par livre de 460 pages, selon le nombre de pages, de photos et la qualité du papier.",
   },
   {
-    question: "Comment se règlent les séances ?",
+    question: "Comment se règlent les séances ?",
     answer:
-      "Séance par séance : chaque séance est réglée à l'avance. Vous ne payez que ce qui est réalisé, et vous pouvez arrêter quand vous le souhaitez.",
+      "Séance par séance : chaque séance est réglée à l'avance. Vous ne payez que ce qui est réalisé, et vous pouvez arrêter quand vous le souhaitez.",
   },
   {
-    question: "Les déplacements sont-ils en plus ?",
+    question: "Les déplacements sont-ils en plus ?",
     answer:
-      "Je suis basée dans les Yvelines et je me déplace dans toute la France. En dehors de la région parisienne, les frais de transport et éventuellement d'hébergement sont à votre charge ; nous pouvons alterner avec des séances en visio pour les réduire.",
+      "Je suis basée dans les Yvelines et je me déplace dans toute la France. En dehors de la région parisienne, les frais de transport et éventuellement d'hébergement sont à votre charge ; nous pouvons alterner avec des séances en visio pour les réduire.",
   },
   {
-    question: "Quel est le tarif d'un écrivain privé ?",
+    question: "Quel est le tarif d'un écrivain privé ?",
     answer:
-      "Écrivain privé, écrivain biographe ou biographe familial désignent le même métier : écrire le livre de votre vie à partir de vos souvenirs. Mon tarif est de 55 € de l'heure, soit 440 € par séance de 8 heures. Selon les professionnels, le prix est calculé à l'heure, à la page ou au forfait : pour comparer, regardez toujours ce que comprend le prix (entretiens, écriture, relectures, mise en page, impression).",
+      "Écrivain privé, écrivain biographe ou biographe familial désignent le même métier : écrire le livre de votre vie à partir de vos souvenirs. Mon tarif est de 55 € de l'heure, soit 440 € par séance de 8 heures. Selon les professionnels, le prix est calculé à l'heure, à la page ou au forfait : pour comparer, regardez toujours ce que comprend le prix (entretiens, écriture, relectures, mise en page, impression).",
   },
   {
-    question: "Pourquoi un tarif à la séance plutôt qu'un forfait ?",
+    question: "Pourquoi un tarif à la séance plutôt qu'un forfait ?",
     answer:
       "Parce que personne ne sait à l'avance combien de souvenirs vont remonter. Avec un tarif à la séance, vous ne payez que le travail réellement fait, vous gardez la main sur la longueur du livre et vous pouvez arrêter à tout moment.",
   },
   {
-    question: "Un biographe coûte-t-il plus cher qu'un écrivain public ?",
+    question: "Un biographe coûte-t-il plus cher qu'un écrivain public ?",
     answer:
-      "Ce n'est pas le même travail. L'écrivain public rédige surtout des courriers, des dossiers ou des discours, souvent facturés à la page ou à la prestation. Une biographie demande des entretiens répétés, puis plusieurs heures d'écriture pour chaque heure d'entretien : c'est pourquoi le biographe facture au temps passé, ici 55 € de l'heure.",
+      "Ce n'est pas le même travail. L'écrivain public rédige surtout des courriers, des dossiers ou des discours, souvent facturés à la page ou à la prestation. Une biographie demande des entretiens répétés, puis plusieurs heures d'écriture pour chaque heure d'entretien : c'est pourquoi le biographe facture au temps passé, ici 55 € de l'heure.",
   },
   {
-    question: "Peut-on écrire sa biographie gratuitement ?",
+    question: "Peut-on écrire sa biographie gratuitement ?",
     answer:
-      "Oui, en l'écrivant soi-même : il suffit de temps, d'un cahier et d'un peu de méthode. Faire appel à une biographe est utile si vous manquez de temps, si l'écriture vous intimide ou si vous voulez offrir le livre à un proche. Le premier échange avec moi est gratuit, pour en parler sans engagement.",
+      "Oui, en l'écrivant soi-même : il suffit de temps, d'un cahier et d'un peu de méthode. Faire appel à une biographe est utile si vous manquez de temps, si l'écriture vous intimide ou si vous voulez offrir le livre à un proche. Le premier échange avec moi est gratuit, pour en parler sans engagement.",
   },
   {
-    question: "Le premier rendez-vous est-il payant ?",
+    question: "Le premier rendez-vous est-il payant ?",
     answer:
       "Non. Le premier contact est gratuit et sans engagement.",
   },
@@ -112,7 +112,7 @@ const serviceSchema = {
     {
       "@type": "Offer",
       name: "Récit ciblé",
-      description: "Estimation : une période précise (enfance, guerre, rencontre) ou un événement marquant.",
+      description: "Estimation : une période précise (enfance, guerre, rencontre) ou un événement marquant.",
       priceCurrency: "EUR",
       price: "4400",
       availability: "https://schema.org/InStock",
@@ -120,7 +120,7 @@ const serviceSchema = {
     {
       "@type": "Offer",
       name: "Biographie complète",
-      description: "Estimation : le livre de toute une vie, de la naissance à aujourd'hui.",
+      description: "Estimation : le livre de toute une vie, de la naissance à aujourd'hui.",
       priceCurrency: "EUR",
       priceSpecification: { "@type": "PriceSpecification", minPrice: "6600", maxPrice: "8800", priceCurrency: "EUR" },
       availability: "https://schema.org/InStock",
@@ -148,14 +148,14 @@ export default function Combien() {
 
         <div className="container mx-auto px-6 max-w-4xl relative z-10">
           <div className="text-left">
-            <h1 className="text-4xl md:text-6xl font-serif text-ink mb-8 leading-tight fade-in">
+            <h1 className="text-4xl md:text-6xl font-serif text-ink leading-tight mb-8 fade-in">
               Combien coûte une biographie&nbsp;? Tarif d&apos;un écrivain biographe
             </h1>
-            <p className="text-xl md:text-2xl font-serif italic text-navy-light leading-relaxed">
-              Offrir le récit de votre vie à vos proches, c&apos;est leur transmettre un trésor.
-            </p>
-            <p className="text-lg md:text-xl text-ink leading-relaxed max-w-3xl mt-8 text-left">
+            <p className="text-lg md:text-xl text-ink leading-relaxed max-w-3xl text-left">
               Il faut compter <strong>55 euros × 8 heures par séance</strong>, soit 440 €. Chaque séance est réglée en avance. Un récit ciblé revient à environ 4 400 €, une biographie complète à 6 600 € – 8 800 €, impression en plus.
+            </p>
+            <p className="text-xl md:text-2xl font-serif italic text-navy-light leading-relaxed mt-6">
+              Offrir le récit de votre vie à vos proches, c&apos;est leur transmettre un trésor.
             </p>
           </div>
         </div>
@@ -169,31 +169,24 @@ export default function Combien() {
             {/* Colonne Explicative */}
             <div>
               <div className="mb-6">
-                <h2 className="text-4xl font-serif text-ink mb-4">
-                  Tarif horaire du biographe&nbsp;: un fonctionnement simple,<br />
-                  <span className="text-navy-light italic">sans surprise.</span>
+                <h2 className="text-3xl md:text-4xl font-serif font-bold text-ink leading-tight mb-4">
+                  Tarif horaire du biographe&nbsp;: un fonctionnement simple, sans surprise
                 </h2>
               </div>
               <p className="text-lg text-navy-light mb-6 leading-relaxed">
                 Parce que chaque histoire est unique, il est difficile de fixer un prix global à l&apos;avance.{" "}
-                J&apos;ai donc opté pour une tarification à la séance. Cela vous offre une liberté totale :
+                J&apos;ai donc opté pour une tarification à la séance. Cela vous offre une liberté totale :
                 vous maîtrisez votre budget et la longueur de votre récit.
               </p>
 
               <ul className="space-y-6 mt-8">
                 <li className="flex items-start">
-                  <span className="flex-shrink-0 w-10 h-10 rounded-full bg-cream-dark flex items-center justify-center text-navy-light mr-4">
-                    <span className="material-symbols-outlined">schedule</span>
-                  </span>
                   <div>
                     <h3 className="text-xl font-serif font-bold text-ink">Travail facturé à la séance</h3>
                     <p className="text-navy-light">Après 1h d&apos;entretien, il faut compter 7h de travail d&apos;écriture et de structuration (8 heures / séance).</p>
                   </div>
                 </li>
                 <li className="flex items-start">
-                  <span className="flex-shrink-0 w-10 h-10 rounded-full bg-cream-dark flex items-center justify-center text-navy-light mr-4">
-                    <span className="material-symbols-outlined">handshake</span>
-                  </span>
                   <div>
                     <h3 className="text-xl font-serif font-bold text-ink">Paiement échelonné</h3>
                     <p className="text-navy-light">Vous ne réglez qu&apos;au fur et à mesure, à chaque séance. Vous pouvez arrêter quand vous le souhaitez.</p>
@@ -205,9 +198,9 @@ export default function Combien() {
             {/* La Carte Tarifaire (Design Ticket/Carte) */}
             <div className="relative">
               <div className="relative bg-white text-navy-light p-10 rounded-3xl shadow-2xl text-center border border-line">
-                <h3 className="text-2xl font-serif mb-2">Le tarif horaire</h3>
+                <h3 className="text-2xl font-serif text-ink mb-2">Le tarif horaire</h3>
                 <div className="flex justify-center items-baseline gap-2 my-6">
-                  <span className="text-6xl font-bold font-serif">55€ / heure</span>
+                  <span className="text-6xl font-bold font-serif text-ink tabular-nums">55&nbsp;€ / heure</span>
                 </div>
 
                 <div className="w-full h-px bg-line my-6"></div>
@@ -237,7 +230,7 @@ export default function Combien() {
       <section className="py-20 bg-cream">
         <div className="container mx-auto px-6 max-w-5xl">
           <div className="text-center mb-16">
-            <h2 className="text-3xl md:text-4xl font-serif text-ink mb-4">Quel budget prévoir au total ?</h2>
+            <h2 className="text-3xl md:text-4xl font-serif font-bold text-ink leading-tight mb-4">Quel budget prévoir au total ?</h2>
             <p className="text-navy-light text-lg">Voici deux exemples fréquents pour vous aider à estimer votre projet.</p>
           </div>
 
@@ -293,7 +286,7 @@ export default function Combien() {
       <section className="py-20 bg-white">
         <div className="container mx-auto px-6 max-w-3xl">
           <div className="text-left sm:text-center mb-10">
-            <h2 className="text-3xl md:text-4xl font-serif text-ink mb-4">Prix d&apos;une biographie selon le nombre de séances</h2>
+            <h2 className="text-3xl md:text-4xl font-serif font-bold text-ink leading-tight mb-4">Prix d&apos;une biographie selon le nombre de séances</h2>
             <p className="text-navy-light text-lg">
               Chaque séance compte 8 heures à 55 €&nbsp;: 1 heure d&apos;entretien et 7 heures d&apos;écriture. Le prix total dépend donc simplement du nombre d&apos;entretiens.
             </p>
@@ -326,7 +319,7 @@ export default function Combien() {
       {/* Comparer les tarifs des biographes */}
       <section className="py-20 bg-cream">
         <div className="container mx-auto px-6 max-w-4xl">
-          <h2 className="text-3xl md:text-4xl font-serif text-ink mb-4 text-center">Tarifs des écrivains biographes&nbsp;: comment comparer&nbsp;?</h2>
+          <h2 className="text-3xl md:text-4xl font-serif font-bold text-ink leading-tight mb-4 text-center">Tarifs des écrivains biographes&nbsp;: comment comparer&nbsp;?</h2>
           <div className="grid md:grid-cols-3 gap-6">
             <div className="bg-white p-6 rounded-2xl shadow-sm">
               <h3 className="text-xl font-serif font-bold text-ink mb-3">À l&apos;heure</h3>
@@ -351,17 +344,12 @@ export default function Combien() {
       <section className="py-20 bg-white">
         <div className="container mx-auto px-6 max-w-5xl">
           <div className="text-center mb-12">
-            <h2 className="text-3xl font-serif text-ink mb-4">Les coûts annexes à prévoir</h2>
+            <h2 className="text-3xl md:text-4xl font-serif font-bold text-ink leading-tight mb-4">Les coûts annexes à prévoir</h2>
           </div>
 
           <div className="grid md:grid-cols-2 gap-12">
             {/* Impression */}
             <div className="flex gap-6">
-              <div className="flex-shrink-0">
-                <div className="w-12 h-12 bg-navy/5 rounded-xl flex items-center justify-center text-ink">
-                  <span className="material-symbols-outlined text-2xl">menu_book</span>
-                </div>
-              </div>
               <div>
                 <h3 className="text-xl font-serif text-ink mb-3 font-bold">L&apos;impression des livres</h3>
                 <p className="text-navy-light leading-relaxed mb-4">
@@ -385,11 +373,6 @@ export default function Combien() {
 
             {/* Transport */}
             <div className="flex gap-6">
-              <div className="flex-shrink-0">
-                <div className="w-12 h-12 bg-navy/5 rounded-xl flex items-center justify-center text-ink">
-                  <span className="material-symbols-outlined text-2xl">train</span>
-                </div>
-              </div>
               <div>
                 <h3 className="text-xl font-serif text-ink mb-3 font-bold">Déplacements</h3>
                 <p className="text-navy-light leading-relaxed mb-4">
@@ -410,7 +393,7 @@ export default function Combien() {
       <section className="py-24 bg-cream-dark relative overflow-hidden">
 
         <div className="container mx-auto px-6 max-w-3xl text-left sm:text-center relative z-10">
-          <h2 className="text-4xl font-serif text-ink mb-6">
+          <h2 className="text-3xl md:text-4xl font-serif font-bold text-ink leading-tight mb-6">
             Votre histoire mérite d&apos;être racontée
           </h2>
           <p className="text-xl mb-10">
@@ -419,7 +402,7 @@ export default function Combien() {
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <a
               href="/contact"
-              className="bg-navy text-white px-8 py-4 rounded-full font-bold hover:bg-navy-dark transition-all duration-300 shadow-lg"
+              className="btn-primary"
             >
               Me contacter
             </a>

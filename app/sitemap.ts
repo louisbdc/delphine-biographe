@@ -8,7 +8,7 @@ type RouteConfig = {
 };
 
 // Date de la dernière vraie modification du contenu : à mettre à jour à chaque refonte de texte.
-const LAST_MODIFIED = new Date("2026-12-16");
+const LAST_MODIFIED = new Date("2026-12-17");
 
 const ROUTES: RouteConfig[] = [
     { path: "/", priority: 1.0, changeFrequency: "weekly" },
@@ -31,9 +31,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
         changeFrequency,
         priority,
     }));
-    const posts: MetadataRoute.Sitemap = articles.map(({ slug, datePublished }) => ({
+    const posts: MetadataRoute.Sitemap = articles.map(({ slug, datePublished, dateModified }) => ({
         url: `${baseUrl}/conseils/${slug}`,
-        lastModified: new Date(datePublished),
+        lastModified: new Date(dateModified ?? datePublished),
         changeFrequency: "yearly",
         priority: 0.6,
     }));

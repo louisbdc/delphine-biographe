@@ -30,9 +30,9 @@ export default function Conseils() {
 
       <section className="py-20 bg-cream">
         <div className="container mx-auto px-6 max-w-4xl text-left">
-          <h1 className="text-5xl md:text-6xl font-serif text-ink mb-6">Conseils pour écrire et transmettre</h1>
+          <h1 className="text-4xl md:text-6xl font-serif text-ink leading-tight mb-6">Conseils pour écrire et transmettre</h1>
           <p className="text-lg text-navy-light max-w-2xl">
-            Recueillir les souvenirs d&apos;un proche, écrire sa propre histoire, la transmettre : quelques repères tirés de
+            Recueillir les souvenirs d&apos;un proche, écrire sa propre histoire, la transmettre : quelques repères tirés de
             mon métier de biographe familiale.
           </p>
         </div>

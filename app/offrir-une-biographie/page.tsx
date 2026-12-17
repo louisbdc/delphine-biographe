@@ -6,12 +6,12 @@ import FaqSection, { type FaqItem } from "@/components/FaqSection";
 import RelatedLinks from "@/components/RelatedLinks";
 
 export const metadata: Metadata = {
-  title: { absolute: "Offrir une biographie : un cadeau unique pour ses grands-parents" },
-  description: "Un cadeau original pour sa grand-mère, son grand-père ou ses parents : offrir le livre de leur vie, écrit à partir de leurs souvenirs. Ou se l'offrir à soi-même.",
+  title: { absolute: "Offrir une biographie à ses parents ou grands-parents" },
+  description: "Offrir le livre de leur vie à ses parents ou grands-parents : des entretiens chez eux, un récit qu'ils relisent chapitre par chapitre, un livre pour toute la famille.",
   alternates: { canonical: "/offrir-une-biographie" },
   openGraph: {
     title: "Offrir une biographie à ses parents ou grands-parents",
-    description: "Cadeau pour vos aînés, démarche personnelle ou simple envie de ne pas oublier : pour qui s'adresse une biographie familiale.",
+    description: "Cadeau pour vos aînés, démarche personnelle ou simple envie de ne pas oublier : pour qui s'adresse une biographie familiale.",
     url: "/offrir-une-biographie",
     type: "article",
     images: [{ url: "/delphine_first_page.jpg", width: 1280, height: 879, alt: "Delphine de Lapeyrière, biographe familiale" }],
@@ -19,29 +19,29 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Offrir une biographie à ses parents ou grands-parents",
-    description: "Pour qui s'adresse une biographie familiale ?",
+    description: "Pour qui s'adresse une biographie familiale ?",
     images: ["/delphine_first_page.jpg"],
   },
 };
 
 const FAQ_ITEMS: FaqItem[] = [
   {
-    question: "Comment offrir une biographie à ses parents ?",
+    question: "Comment offrir une biographie à ses parents ?",
     answer:
       "Contactez-moi pour un premier échange, gratuit et sans engagement. Je rencontre ensuite votre parent autour d'un café, ou en visio s'il habite loin de Paris, puis nous fixons des entretiens d'une heure, chez lui, à son rythme.",
   },
   {
-    question: "Combien coûte une biographie offerte ?",
+    question: "Combien coûte une biographie offerte ?",
     answer:
-      "Mon tarif est de 55 € de l'heure, réglé séance par séance : environ 4 400 € pour un récit ciblé, 6 600 € à 8 800 € pour une biographie complète, hors impression.",
+      "Mon tarif est de 55 € de l'heure, réglé séance par séance : environ 4 400 € pour un récit ciblé, 6 600 € à 8 800 € pour une biographie complète, hors impression.",
   },
   {
-    question: "Mon parent pourra-t-il relire son livre ?",
+    question: "Mon parent pourra-t-il relire son livre ?",
     answer:
-      "Oui. Après chaque entretien, je lui soumets le texte : il valide, corrige, supprime ou ajoute ce qu'il souhaite. Je ne raconte que ce qu'il a bien voulu me confier.",
+      "Oui. Après chaque entretien, je lui soumets le texte : il valide, corrige, supprime ou ajoute ce qu'il souhaite. Je ne raconte que ce qu'il a bien voulu me confier.",
   },
   {
-    question: "Peut-on offrir un exemplaire à chaque membre de la famille ?",
+    question: "Peut-on offrir un exemplaire à chaque membre de la famille ?",
     answer:
       "Oui. À la fin, vous commandez à l'imprimeur le nombre d'exemplaires que vous souhaitez, pour environ 17 € à 22 € par livre selon le nombre de pages.",
   },
@@ -63,12 +63,12 @@ export default function PourQui() {
 
         <div className="container mx-auto px-6 max-w-4xl relative z-10">
           <div className="text-left">
-            <h1 className="text-5xl md:text-7xl font-serif text-ink mb-8 leading-tight fade-in">
-              Pour qui&nbsp;? Offrir une biographie à ses parents ou grands-parents
+            <h1 className="text-4xl md:text-6xl font-serif text-ink leading-tight mb-8 fade-in">
+              Offrir une biographie à ses parents ou grands-parents
             </h1>
             <p className="text-lg text-navy-light leading-relaxed max-w-3xl">
-              Vous cherchez un cadeau original pour vos grands-parents ou vos parents, qui ont déjà tout&nbsp;?
-              La biographie familiale s&apos;adresse à tous ceux qui souhaitent préserver et transmettre leurs souvenirs,
+              Offrir une biographie, c&apos;est offrir à un parent des entretiens chez lui et le livre de sa vie,
+              qu&apos;il relit chapitre par chapitre. La biographie familiale s&apos;adresse à tous ceux qui souhaitent préserver et transmettre leurs souvenirs,
               qu&apos;il s&apos;agisse d&apos;un cadeau à offrir, d&apos;un cadeau à se faire, ou d&apos;une manière de ne pas oublier.
             </p>
           </div>
@@ -83,8 +83,8 @@ export default function PourQui() {
             {/* Colonne Texte (7 cols) */}
             <div className="md:col-span-7 md:pr-12 order-2 md:order-1">
               <div className="mb-8">
-                <h2 className="text-4xl font-serif text-ink mb-4">
-                  Offrir une biographie à ses parents ou grands-parents
+                <h2 className="text-3xl md:text-4xl font-serif font-bold text-ink leading-tight mb-4">
+                  Un cadeau à offrir
                 </h2>
               </div>
 
@@ -103,7 +103,7 @@ export default function PourQui() {
                   </span>
                   <p className="text-ink font-serif text-xl italic">
                     Offrez-leur de raconter leurs souvenirs et d&apos;en faire un livre. C&apos;est un magnifique cadeau
-                    pour eux et pour vous !
+                    pour eux et pour vous !
                   </p>
                 </div>
               </div>
@@ -148,7 +148,7 @@ export default function PourQui() {
             {/* Colonne Texte (7 cols) */}
             <div className="md:col-span-7 md:pl-12">
               <div className="mb-8">
-                <h2 className="text-4xl font-serif text-ink mb-4">
+                <h2 className="text-3xl md:text-4xl font-serif font-bold text-ink leading-tight mb-4">
                   Un cadeau à se faire
                 </h2>
               </div>
@@ -178,8 +178,8 @@ export default function PourQui() {
       {/* Section 3 : Pour ne pas oublier (Layout Centré / Éditorial) */}
       <section className="py-24 bg-white relative">
         <div className="container mx-auto px-6 max-w-4xl">
-          <div className="text-center mb-12">
-            <h2 className="text-4xl md:text-5xl font-serif text-ink mb-4">
+          <div className="mb-12">
+            <h2 className="text-3xl md:text-4xl font-serif font-bold text-ink leading-tight mb-4">
               Pour ne pas oublier
             </h2>
           </div>
@@ -191,11 +191,11 @@ export default function PourQui() {
                 <p>
                   Vous avez retrouvé des lettres émouvantes, touchantes, importantes, photographie d&apos;une époque
                   révolue. Que diriez-vous d&apos;en faire un livre en y ajoutant votre touche, des renseignements,
-                  des photos, votre témoignage ?
+                  des photos, votre témoignage ?
                 </p>
                 <p className="font-serif text-xl text-ink italic border-l-4 border-line pl-6">
-                  &quot;Transformez vos archives en un récit vivant qui préservera ces précieux souvenirs pour les
-                  générations futures.&quot;
+                  «&nbsp;Transformez vos archives en un récit vivant qui préservera ces précieux souvenirs pour les
+                  générations futures.&nbsp;»
                 </p>
               </div>
 
@@ -213,13 +213,13 @@ export default function PourQui() {
         </div>
       </section>
 
-      <FaqSection title="Offrir une biographie : vos questions" items={FAQ_ITEMS} />
+      <FaqSection title="Offrir une biographie : vos questions" items={FAQ_ITEMS} />
 
       {/* CTA Final */}
       <section className="py-24 bg-cream-dark text-navy-light text-left sm:text-center">
         <div className="container mx-auto px-6 max-w-3xl">
-          <h2 className="text-4xl font-serif font-bold mb-8">
-            Prêt à commencer votre histoire ?
+          <h2 className="text-3xl md:text-4xl font-serif font-bold text-ink leading-tight mb-8">
+            Envie de commencer votre histoire&nbsp;?
           </h2>
           <p className="text-xl mb-10">
             Que vous souhaitiez offrir ce cadeau précieux ou l&apos;offrir à vous-même,
@@ -227,7 +227,7 @@ export default function PourQui() {
           </p>
           <a
             href="/contact"
-            className="inline-block bg-navy text-white text-xl font-bold py-4 px-10 rounded-full hover:bg-navy-dark transition-all duration-300 shadow-lg"
+            className="btn-primary"
           >
             Me contacter
           </a>

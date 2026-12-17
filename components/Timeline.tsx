@@ -1,8 +1,4 @@
-"use client";
-
 import Image from "next/image";
-
-import { useEffect, useMemo, useRef, useState } from "react";
 
 export type TimelineItem = {
   title: string;
@@ -19,146 +15,48 @@ type TimelineProps = {
   items: TimelineItem[];
 };
 
-export default function Timeline({ items }: TimelineProps) {
-  const containerRef = useRef<HTMLDivElement | null>(null);
-  const checkpointRefs = useRef<(HTMLSpanElement | null)[]>([]);
+const SENTENCES_PER_PARAGRAPH = 3;
 
-  const [progressPx, setProgressPx] = useState(0);
-  const [activeMap, setActiveMap] = useState<Record<number, boolean>>({});
-
-  const itemIndices = useMemo(() => items.map((_, i) => i), [items]);
-
-  useEffect(() => {
-    let rafId = 0;
-    const onScrollOrResize = () => {
-      if (rafId) return;
-      rafId = window.requestAnimationFrame(() => {
-        rafId = 0;
-        const container = containerRef.current;
-        if (!container) return;
-
-        const rect = container.getBoundingClientRect();
-        const viewportCenter = window.innerHeight / 2;
-        const containerTopPage = window.scrollY + rect.top;
-        const containerHeight = rect.height;
-        const centerPageY = window.scrollY + viewportCenter;
-
-        // Progress is the distance from container top to the viewport center
-        const nextProgress = Math.max(0, Math.min(containerHeight, centerPageY - containerTopPage));
-        setProgressPx(nextProgress);
-
-        // Determine which checkpoints are above the viewport center
-        const nextActiveMap: Record<number, boolean> = {};
-        checkpointRefs.current.forEach((el, index) => {
-          if (!el) return;
-          const cpRect = el.getBoundingClientRect();
-          const cpCenterPageY = window.scrollY + cpRect.top + cpRect.height / 2;
-          nextActiveMap[index] = cpCenterPageY <= centerPageY;
-        });
-        setActiveMap(nextActiveMap);
-      });
-    };
-
-    onScrollOrResize();
-    window.addEventListener("scroll", onScrollOrResize, { passive: true });
-    window.addEventListener("resize", onScrollOrResize);
-    return () => {
-      window.removeEventListener("scroll", onScrollOrResize);
-      window.removeEventListener("resize", onScrollOrResize);
-      if (rafId) cancelAnimationFrame(rafId);
-    };
-  }, []);
-
-  return (
-    <div ref={containerRef} className="relative mt-10 w-full">
-      {/* Static track */}
-      <div className="pointer-events-none absolute left-[1.25rem] top-0 h-full w-px bg-line md:left-1/2 md:-translate-x-1/2" />
-
-      {/* Progress fill tied to viewport center */}
-      <div
-        aria-hidden
-        className="pointer-events-none absolute left-[1.25rem] top-0 z-10 w-[2px] rounded md:left-1/2 md:-translate-x-1/2"
-        style={{
-          height: `${progressPx}px`,
-          background:
-            "linear-gradient(to bottom, rgb(var(--color-ink) / 0.5), rgb(var(--color-ink) / 0))",
-        }}
-      />
-
-      <div className="space-y-10 md:space-y-16">
-        {itemIndices.map((index) => {
-          const step = items[index];
-          const isActive = !!activeMap[index];
-          const isReversed = step.reverse;
-          return (
-            <div
-              key={`${step.title}-${index}`}
-              className="grid grid-cols-[2.5rem_minmax(0,1fr)] items-start gap-x-4 gap-y-6 md:grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)] md:gap-x-16"
-            >
-              {/* Title - Left by default, Right when reversed */}
-              <div className={`col-start-2 text-left md:pl-0 md:row-start-1 ${isReversed
-                ? "md:col-start-3 md:text-left"
-                : "md:col-start-1 md:text-right"
-                }`}>
-                <h4
-                  className={`text-lg md:text-xl font-serif font-semibold ${isActive ? "text-ink" : "text-navy-light"
-                    }`}
-                >
-                  {step.title}
-                </h4>
-                {step.image ? (
-                  <div className="mt-6">
-                    <Image
-                      src={step.image}
-                      alt={step.alt || step.title}
-                      width={step.width || 800}
-                      sizes="(min-width: 768px) 45vw, 100vw"
-                      height={step.height || 600}
-                      className="w-full rounded-2xl shadow-lg h-auto"
-                    />
-                  </div>
-                ) : null}
-              </div>
-
-              {/* Center checkpoint - aligned with title */}
-              <div className="col-start-1 row-span-2 flex h-full items-center justify-center md:col-start-2 md:row-start-1 md:items-start md:justify-center">
-                <span
-                  ref={(el) => {
-                    checkpointRefs.current[index] = el;
-                  }}
-                  className={`relative inline-flex h-4 w-4 items-center justify-center rounded-full border-2 ${isActive
-                    ? "border-line bg-cream"
-                    : "border-line bg-cream-dark"
-                    }`}
-                >
-                  <span
-                    className={`block h-2 w-2 rounded-full ${isActive ? "bg-ink" : "bg-navy-light/40"
-                      }`}
-                  />
-                </span>
-              </div>
-
-              {/* Content - Right by default, Left when reversed */}
-              <div className={`col-start-2 row-start-2 md:row-start-1 ${isReversed
-                ? "md:col-start-1"
-                : "md:col-start-3"
-                }`}>
-                <div className="rounded-3xl border border-line bg-cream px-8 py-6 shadow-lg">
-                  {step.headline ? (
-                    <h5 className="text-lg md:text-xl font-serif font-semibold text-ink">
-                      {step.headline}
-                    </h5>
-                  ) : null}
-                  {step.body ? (
-                    <p className="mt-3 text-base md:text-lg text-navy-light leading-relaxed">{step.body}</p>
-                  ) : null}
-                </div>
-              </div>
-            </div>
-          );
-        })}
-      </div>
-    </div>
-  );
+// Découpe un long texte en paragraphes de quelques phrases, plus faciles à lire.
+function toParagraphs(text: string): string[] {
+  const sentences = text.match(/[^.!?]+[.!?]+(?:\s|$)/g) ?? [text];
+  const paragraphs: string[] = [];
+  for (let i = 0; i < sentences.length; i += SENTENCES_PER_PARAGRAPH) {
+    paragraphs.push(sentences.slice(i, i + SENTENCES_PER_PARAGRAPH).join("").trim());
+  }
+  return paragraphs;
 }
 
+export default function Timeline({ items }: TimelineProps) {
+  return (
+    <ol className="mx-auto mt-10 max-w-3xl space-y-16">
+      {items.map((step, index) => (
+        <li key={step.title} className="border-l-2 border-line pl-6 md:pl-10">
+          <p className="text-lg font-semibold text-navy-light">
+            Étape {index + 1}&nbsp;: {step.title}
+          </p>
+          {step.headline ? (
+            <h3 className="mt-2 text-2xl md:text-3xl font-serif font-bold text-ink leading-tight">{step.headline}</h3>
+          ) : null}
+          {step.body ? (
+            <div className="mt-4 space-y-4 text-lg text-navy-light leading-relaxed">
+              {toParagraphs(step.body).map((paragraph) => (
+                <p key={paragraph.slice(0, 40)}>{paragraph}</p>
+              ))}
+            </div>
+          ) : null}
+          {step.image ? (
+            <Image
+              src={step.image}
+              alt={step.alt || step.title}
+              width={step.width || 800}
+              height={step.height || 600}
+              sizes="(min-width: 768px) 720px, 100vw"
+              className="mt-6 h-64 md:h-80 w-full rounded-2xl object-cover shadow-md"
+            />
+          ) : null}
+        </li>
+      ))}
+    </ol>
+  );
+}

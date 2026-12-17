@@ -6,19 +6,19 @@ import RelatedLinks from "@/components/RelatedLinks";
 
 export const metadata: Metadata = {
   title: { absolute: "Pourquoi écrire ses mémoires et transmettre son histoire" },
-  description: "Écrire ses mémoires pour transmettre son histoire de famille, guérir une blessure ou ne pas oublier : le sens d'un récit de vie, et comment s'y prendre avec une biographe.",
+  description: "Écrire ses mémoires pour transmettre son histoire de famille, guérir une blessure ou ne pas oublier : le sens d'un récit de vie, et comment s'y prendre avec une biographe.",
   alternates: { canonical: "/pourquoi-ecrire-ses-memoires" },
   openGraph: {
     title: "Pourquoi écrire ses mémoires et transmettre son histoire",
-    description: "Le sens profond d'écrire le récit de votre vie : transmettre un trésor, guérir une blessure, éclairer le passé.",
+    description: "Le sens profond d'écrire le récit de votre vie : transmettre un trésor, guérir une blessure, éclairer le passé.",
     url: "/pourquoi-ecrire-ses-memoires",
     type: "article",
     images: [{ url: "/sea.jpg", width: 1280, height: 853, alt: "Phare éclairant la mer" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Pourquoi écrire ses mémoires ?",
-    description: "Le sens d'un récit de vie : transmettre son histoire de famille.",
+    title: "Pourquoi écrire ses mémoires ?",
+    description: "Le sens d'un récit de vie : transmettre son histoire de famille.",
     images: ["/sea.jpg"],
   },
 };
@@ -39,7 +39,7 @@ export default function PourQuoi() {
 
         <div className="container mx-auto px-6 max-w-4xl relative z-10">
           <div className="text-left">
-            <h1 className="text-5xl md:text-7xl font-serif text-ink mb-10 leading-tight fade-in">
+            <h1 className="text-4xl md:text-6xl font-serif text-ink leading-tight mb-10 fade-in">
               Pourquoi écrire ses mémoires&nbsp;?
             </h1>
             <p className="text-lg md:text-xl text-navy-light leading-relaxed max-w-3xl mb-12">
@@ -69,7 +69,7 @@ export default function PourQuoi() {
       <section className="py-20 bg-white">
         <div className="container mx-auto px-6 max-w-5xl text-center">
           <div className="text-center mb-10">
-            <h2 className="text-3xl font-serif text-ink mb-4">
+            <h2 className="text-3xl md:text-4xl font-serif font-bold text-ink leading-tight mb-4">
               Des mots qui résonnent
             </h2>
           </div>
@@ -88,7 +88,7 @@ export default function PourQuoi() {
           </div>
 
           <p className="text-2xl font-serif text-ink italic">
-            Ces mots vous évoquent-ils quelque chose ? <br />
+            Ces mots vous évoquent-ils quelque chose ? <br />
             <span className="text-navy-light not-italic text-lg mt-2 block">Vous êtes au bon endroit.</span>
           </p>
         </div>
@@ -124,7 +124,7 @@ export default function PourQuoi() {
             {/* Texte Principal : Très lisible */}
             <div className="md:col-span-7 md:pl-8 space-y-8">
               <div>
-                <h2 className="text-3xl md:text-4xl font-serif text-ink mb-6">Un éclairage pour l&apos;avenir</h2>
+                <h2 className="text-3xl md:text-4xl font-serif font-bold text-ink leading-tight mb-6">Un éclairage pour l&apos;avenir</h2>
               </div>
 
               <div className="text-lg md:text-xl text-navy-light leading-relaxed space-y-6 md:text-left">
@@ -133,7 +133,7 @@ export default function PourQuoi() {
                   <span className="text-ink">haque vie mérite d&apos;être racontée et j&apos;ai la conviction que pour bien avancer dans la vie, il faut savoir d&apos;où l&apos;on vient.</span>
                 </p>
                 <p>
-                  Qui mieux que vous peut raconter votre vie, vos joies, vos souffrances, vos doutes, vos réussites ?
+                  Qui mieux que vous peut raconter votre vie, vos joies, vos souffrances, vos doutes, vos réussites ?
                 </p>
               </div>
 
@@ -149,7 +149,7 @@ export default function PourQuoi() {
           <div className="inline-block p-5 rounded-full bg-cream-dark text-navy-light mb-8">
             <span className="material-symbols-outlined text-4xl">history_edu</span>
           </div>
-          <h2 className="text-3xl md:text-4xl font-serif text-ink mb-8">Passion & Émotion</h2>
+          <h2 className="text-3xl md:text-4xl font-serif font-bold text-ink leading-tight mb-8">Passion & Émotion</h2>
 
 
           <p className="text-xl md:text-2xl text-navy-light leading-relaxed">
@@ -179,12 +179,12 @@ export default function PourQuoi() {
 
               <div className="bg-white p-8 rounded-xl border border-line">
                 <p className="text-xl font-serif italic leading-relaxed mb-8">
-                  &quot;Coucher sur le papier quelques bribes de sa vie, un événement important ou sa vie entière est un magnifique cadeau à faire aux générations futures.&quot;
+                  «&nbsp;Coucher sur le papier quelques bribes de sa vie, un événement important ou sa vie entière est un magnifique cadeau à faire aux générations futures.&nbsp;»
                 </p>
                 <div className="text-center md:text-left">
                   <a
                     href="/offrir-une-biographie"
-                    className="inline-block bg-navy text-white font-bold py-4 px-8 rounded-full hover:bg-navy-dark transition-colors duration-300 shadow-lg"
+                    className="btn-primary"
                   >
                     Offrir ce cadeau
                   </a>

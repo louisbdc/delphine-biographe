@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   description: "Découvrez mon parcours de femme de marin à biographe familiale. Une passion pour l'écoute et l'écriture au service de votre histoire.",
   alternates: { canonical: "/qui-suis-je" },
   openGraph: {
-    title: "Qui suis-je ? Le parcours de Delphine, biographe familiale",
+    title: "Qui suis-je ? Le parcours de Delphine, biographe familiale",
     description: "Femme de marin devenue biographe familiale après une formation chez Anne-Sylvie Pinel. Mon parcours, ma passion pour l'écoute et l'écriture.",
     url: "/qui-suis-je",
     type: "article",
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Qui suis-je ? Le parcours de Delphine, biographe",
+    title: "Qui suis-je ? Le parcours de Delphine, biographe",
     description: "Femme de marin devenue biographe familiale. Mon parcours, ma passion pour l'écoute et l'écriture.",
     images: ["/Delphine.jpg"],
   },
@@ -55,21 +55,18 @@ export default function QuiSuisJe() {
           <div className="grid md:grid-cols-12 gap-12 items-center">
             {/* Colonne Texte (7 cols) */}
             <div className="md:col-span-7 order-2 md:order-1">
-              <h1 className="text-5xl md:text-7xl font-serif text-ink mb-8 leading-tight fade-in">
+              <h1 className="text-4xl md:text-6xl font-serif text-ink leading-tight mb-8 fade-in">
                 Qui suis-je&nbsp;?{" "}
                 <span className="block mt-3 text-3xl md:text-4xl leading-tight">Delphine de Lapeyrière, biographe familiale</span>
               </h1>
-              <p className="text-2xl md:text-3xl font-serif text-ink mb-6 font-light">
-                Écrivain biographe dans les Yvelines, près de Versailles.
-              </p>
-              <p className="text-lg text-navy-light leading-relaxed max-w-2xl">
-                Une passionnée des mots et des histoires de vie, prête à écouter la vôtre avec bienveillance et sensibilité.
+              <p className="text-xl text-navy-light leading-relaxed max-w-2xl">
+                Écrivain biographe dans les Yvelines, près de Versailles, formée à la Plume Académie. Passionnée des mots
+                et des histoires de vie, je suis prête à écouter la vôtre avec bienveillance et sensibilité.
               </p>
             </div>
 
             {/* Colonne Image (5 cols) - Style Album photo unifié */}
             <div className="md:col-span-5 order-1 md:order-2 relative">
-              <div className="absolute inset-0 bg-cream-dark transform translate-x-4 translate-y-4 rounded-xl z-0"></div>
               <div className="relative z-10 h-[500px] w-full rounded-xl overflow-hidden shadow-xl">
                 <Image
                   src="/Delphine.jpg"
@@ -92,11 +89,8 @@ export default function QuiSuisJe() {
           <div className="flex flex-col md:flex-row gap-16 items-start">
 
             {/* Colonne Visuelle "Chapitre" */}
-            <div className="md:w-1/3 flex flex-col items-center text-center md:sticky md:top-32">
-              <div className="w-20 h-20 bg-cream-dark rounded-full flex items-center justify-center mb-6 text-navy-light">
-                <span className="material-symbols-outlined text-4xl">menu_book</span>
-              </div>
-              <h2 className="text-3xl font-serif font-bold text-ink mb-4">Dévoreuse de livres</h2>
+            <div className="md:w-1/3 flex flex-col items-start text-left md:sticky md:top-32">
+              <h2 className="text-3xl md:text-4xl font-serif font-bold text-ink leading-tight mb-4">Dévoreuse de livres</h2>
             </div>
 
             {/* Colonne Récit */}
@@ -108,14 +102,14 @@ export default function QuiSuisJe() {
 
               <div className="pl-6 border-l-4 border-line italic text-ink my-8">
                 <p className="mb-4">
-                  En même temps que la lecture, j&apos;ai commencé à écrire, mon journal secret. Je me revois dans notre maison familiale, j&apos;avais aménagé un petit coin tranquille dans lequel j&apos;avais installé mon bureau. Tous les soirs, consciencieusement j&apos;y consignais ma journée, mes joies, mes états d&apos;âmes et aussi le menu de la cantine !
+                  En même temps que la lecture, j&apos;ai commencé à écrire, mon journal secret. Je me revois dans notre maison familiale, j&apos;avais aménagé un petit coin tranquille dans lequel j&apos;avais installé mon bureau. Tous les soirs, consciencieusement j&apos;y consignais ma journée, mes joies, mes états d&apos;âme et aussi le menu de la cantine !
                 </p>
               </div>
 
               <div className="bg-cream p-8 rounded-xl border border-line relative">
                 <span className="material-symbols-outlined text-navy-light absolute top-6 right-6 text-2xl opacity-20">edit_note</span>
                 <p>
-                  Plus tard, j&apos;ai écrit des lettres, des poèmes exprimant mon mal-être, racontant mes chagrins d&apos;amour ou mes révoltes, des nouvelles, un roman même ! Au fil de la vie, mes écrits se sont plus tournés vers les autres. En plus des lettres, à mon mari, mes enfants et ceux que j&apos;aime, je me suis mise à écrire des biographies.
+                  Plus tard, j&apos;ai écrit des lettres, des poèmes exprimant mon mal-être, racontant mes chagrins d&apos;amour ou mes révoltes, des nouvelles, un roman même ! Au fil de la vie, mes écrits se sont plus tournés vers les autres. En plus des lettres, à mon mari, mes enfants et ceux que j&apos;aime, je me suis mise à écrire des biographies.
                 </p>
               </div>
             </div>
@@ -131,11 +125,8 @@ export default function QuiSuisJe() {
           <div className="flex flex-col md:flex-row-reverse gap-16 items-start">
 
             {/* Colonne Visuelle "Chapitre" */}
-            <div className="md:w-1/3 flex flex-col items-center text-center md:sticky md:top-32">
-              <div className="w-20 h-20 bg-white rounded-full flex items-center justify-center mb-6 text-navy-light border border-line">
-                <span className="material-symbols-outlined text-4xl">public</span>
-              </div>
-              <h2 className="text-3xl font-serif font-bold text-ink mb-4">Femme de marin</h2>
+            <div className="md:w-1/3 flex flex-col items-start text-left md:sticky md:top-32">
+              <h2 className="text-3xl md:text-4xl font-serif font-bold text-ink leading-tight mb-4">Femme de marin</h2>
             </div>
 
             {/* Colonne Récit */}
@@ -145,7 +136,7 @@ export default function QuiSuisJe() {
               </p>
 
               <p className="text-xl text-ink font-serif italic">
-                &quot;J&apos;ai le grand bonheur d&apos;avoir un mari merveilleux, six enfants et une belle-fille en or et depuis quelques temps, un trésor de petite-fille.&quot;
+                «&nbsp;J&apos;ai le grand bonheur d&apos;avoir un mari merveilleux, six enfants et une belle-fille en or et depuis quelque temps, un trésor de petite-fille.&nbsp;»
               </p>
 
               <p>
@@ -154,7 +145,7 @@ export default function QuiSuisJe() {
 
               <div className="bg-white p-8 rounded-xl border-l-2 border-line">
                 <p>
-                  Une vie trépidante au cours de laquelle il faut sans cesse se réadapter et qui laisse peu de place à la routine, encore moins à l&apos;écriture d&apos;un grand roman ! Cependant l&apos;écriture ne m&apos;a finalement jamais complètement abandonnée, j&apos;ai toujours éprouvé le besoin de coucher des mots sur le papier et sans écrire de grands romans, ma plume m&apos;a souvent démangée.
+                  Une vie trépidante au cours de laquelle il faut sans cesse se réadapter et qui laisse peu de place à la routine, encore moins à l&apos;écriture d&apos;un grand roman ! Cependant l&apos;écriture ne m&apos;a finalement jamais complètement abandonnée, j&apos;ai toujours éprouvé le besoin de coucher des mots sur le papier et sans écrire de grands romans, ma plume m&apos;a souvent démangée.
                 </p>
               </div>
             </div>
@@ -168,11 +159,8 @@ export default function QuiSuisJe() {
           <div className="flex flex-col md:flex-row gap-16 items-start">
 
             {/* Colonne Visuelle "Chapitre" */}
-            <div className="md:w-1/3 flex flex-col items-center text-center md:sticky md:top-32">
-              <div className="w-20 h-20 bg-cream-dark rounded-full flex items-center justify-center mb-6 text-navy-light">
-                <span className="material-symbols-outlined text-4xl">history_edu</span>
-              </div>
-              <h2 className="text-3xl font-serif font-bold text-ink mb-4 leading-tight">
+            <div className="md:w-1/3 flex flex-col items-start text-left md:sticky md:top-32">
+              <h2 className="text-3xl md:text-4xl font-serif font-bold text-ink leading-tight mb-4">
                 Plume d&apos;un recueil unique<br />
                 <span className="text-lg font-sans font-normal text-navy-light block mt-2">pour des personnes uniques</span>
               </h2>
@@ -221,15 +209,15 @@ export default function QuiSuisJe() {
           <div className="inline-block p-4 rounded-full bg-cream-dark text-navy-light mb-6">
             <span className="material-symbols-outlined text-4xl">edit_square</span>
           </div>
-          <h2 className="text-4xl font-serif font-bold text-ink mb-6">
-            Prêt à écrire votre histoire ensemble ?
+          <h2 className="text-3xl md:text-4xl font-serif font-bold text-ink leading-tight mb-6">
+            Envie d&apos;écrire votre histoire ensemble&nbsp;?
           </h2>
           <p className="text-xl text-navy-light mb-10 leading-relaxed">
             Je suis là pour vous accompagner dans cette belle aventure qu&apos;est l&apos;écriture de votre biographie.
           </p>
           <a
             href="/contact"
-            className="inline-block bg-navy text-white text-xl font-bold py-4 px-10 rounded-full hover:bg-navy-dark transition-all duration-300 shadow-xl"
+            className="btn-primary"
           >
             Me contacter
           </a>

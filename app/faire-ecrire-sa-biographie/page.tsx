@@ -6,19 +6,19 @@ import FaqSection, { type FaqItem } from "@/components/FaqSection";
 import RelatedLinks from "@/components/RelatedLinks";
 
 export const metadata: Metadata = {
-  title: { absolute: "Faire écrire sa biographie : les étapes avec une biographe" },
-  description: "Faire écrire sa biographie par une biographe : premier contact, entretiens, écriture, validation et impression de votre livre, étape par étape.",
+  title: { absolute: "Faire écrire sa biographie : les étapes avec une biographe" },
+  description: "Faire écrire sa biographie par une biographe : premier contact, entretiens, écriture, validation et impression de votre livre, étape par étape.",
   alternates: { canonical: "/faire-ecrire-sa-biographie" },
   openGraph: {
-    title: "Faire écrire sa biographie : comment ça se passe ?",
-    description: "Premier contact, entretiens, écriture, validation, impression : ma méthode pas à pas pour écrire votre biographie.",
+    title: "Faire écrire sa biographie : comment ça se passe ?",
+    description: "Premier contact, entretiens, écriture, validation, impression : ma méthode pas à pas pour écrire votre biographie.",
     url: "/faire-ecrire-sa-biographie",
     type: "article",
     images: [{ url: "/entretien.jpg", width: 1280, height: 684, alt: "Entretien de biographie" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Faire écrire sa biographie : comment ça se passe ?",
+    title: "Faire écrire sa biographie : comment ça se passe ?",
     description: "Premier contact, entretiens, écriture, validation, impression.",
     images: ["/entretien.jpg"],
   },
@@ -47,7 +47,7 @@ const timelineSteps = [
   {
     title: "Mon travail d'écriture",
     headline: "Je transforme vos mots en récit littéraire",
-    body: "Après chaque entretien, j'ai, en moyenne, sept heures de travail d'écriture. Je retranscris de façon plus littéraire, je construis un récit vivant tout en gardant votre style, votre ton. C'est votre histoire, elle doit être à votre image, je ne raconterai que ce que vous avez bien voulu me confier. Je vous soumets mes écrits après chaque entretien afin que vous validiez, que vous corrigiez, que vous supprimiez ou rajoutiez des éléments. Nous sommes alors prêts pour l'entretien suivant.",
+    body: "Après chaque entretien, j'ai sept heures de travail d'écriture. Je retranscris de façon plus littéraire, je construis un récit vivant tout en gardant votre style, votre ton. C'est votre histoire, elle doit être à votre image, je ne raconterai que ce que vous avez bien voulu me confier. Je vous soumets mes écrits après chaque entretien afin que vous validiez, que vous corrigiez, que vous supprimiez ou rajoutiez des éléments. Nous sommes alors prêts pour l'entretien suivant.",
     image: "/writing_job.jpg",
     alt: "Travail d'écriture et de rédaction de récit de vie",
     width: 1280,
@@ -57,32 +57,32 @@ const timelineSteps = [
 
 const FAQ_ITEMS: FaqItem[] = [
   {
-    question: "Biographe, prête-plume ou écrivain public : quelle différence ?",
+    question: "Biographe, prête-plume ou écrivain public : quelle différence ?",
     answer:
       "Le biographe écrit le récit d'une vie à partir d'entretiens, et le livre reste le vôtre. Le prête-plume (ou écrivain fantôme) écrit un livre signé par quelqu'un d'autre, souvent destiné à être publié. L'écrivain public rédige surtout des courriers et des documents administratifs. Pour transmettre vos souvenirs à votre famille, c'est le biographe familial qu'il vous faut.",
   },
   {
-    question: "Combien d'entretiens faut-il pour écrire une biographie ?",
+    question: "Combien d'entretiens faut-il pour écrire une biographie ?",
     answer:
-      "Tout dépend de ce que vous souhaitez raconter : comptez quinze à vingt entretiens d'une heure pour une biographie complète, et une dizaine pour un récit ciblé sur une période de votre vie.",
+      "Tout dépend de ce que vous souhaitez raconter : comptez quinze à vingt entretiens d'une heure pour une biographie complète, et une dizaine pour un récit ciblé sur une période de votre vie.",
   },
   {
-    question: "À quel rythme se déroulent les entretiens ?",
+    question: "À quel rythme se déroulent les entretiens ?",
     answer:
       "Je suggère un entretien tous les quinze jours maximum pour éviter de perdre le fil de vos souvenirs.",
   },
   {
-    question: "Les entretiens peuvent-ils se faire en visio ?",
+    question: "Les entretiens peuvent-ils se faire en visio ?",
     answer:
-      "Oui. Un entretien se passe généralement chez vous, dans un café si vous préférez, ou en visio. Je privilégie la rencontre chez vous ; si vous habitez loin de Paris, nous pouvons alterner avec des séances en visio.",
+      "Oui. Un entretien se passe généralement chez vous, dans un café si vous préférez, ou en visio. Je privilégie la rencontre chez vous ; si vous habitez loin de Paris, nous pouvons alterner avec des séances en visio.",
   },
   {
-    question: "Ce que je raconte reste-t-il confidentiel ?",
+    question: "Ce que je raconte reste-t-il confidentiel ?",
     answer:
       "Je ne raconte que ce que vous avez bien voulu me confier. Après chaque entretien, vous relisez le texte et vous corrigez, supprimez ou ajoutez ce que vous voulez. L'enregistrement me sert seulement à vérifier un nom ou une date.",
   },
   {
-    question: "Comment se passe l'impression du livre ?",
+    question: "Comment se passe l'impression du livre ?",
     answer:
       "Une fois votre récit validé, les photos choisies et le titre trouvé, j'envoie le fichier à un imprimeur qui imprime d'abord un bon à tirer. Après relecture et corrections éventuelles, vous commandez le nombre d'exemplaires que vous souhaitez.",
   },
@@ -104,11 +104,11 @@ export default function Comment() {
 
         <div className="container mx-auto px-6 max-w-4xl relative z-10">
           <div className="text-left">
-            <h1 className="text-4xl sm:text-5xl md:text-7xl font-serif text-ink mb-8 leading-tight fade-in">
+            <h1 className="text-4xl md:text-6xl font-serif text-ink leading-tight mb-8 fade-in">
               Comment faire écrire sa biographie&nbsp;?
             </h1>
             <p className="text-lg md:text-xl text-ink leading-relaxed max-w-3xl mt-8 text-left">
-              Faire écrire sa biographie avec moi se fait en quelques étapes simples : un premier échange gratuit, des entretiens d&apos;une heure chez vous ou en visio, sept heures d&apos;écriture après chaque entretien, votre relecture au fil du récit, puis l&apos;impression de votre livre.
+              Faire écrire sa biographie avec moi se fait en quelques étapes simples : un premier échange gratuit, des entretiens d&apos;une heure chez vous ou en visio, sept heures d&apos;écriture après chaque entretien, votre relecture au fil du récit, puis l&apos;impression de votre livre.
             </p>
           </div>
         </div>
@@ -126,8 +126,8 @@ export default function Comment() {
       {/* Call to Action */}
       <section className="py-20 bg-cream-dark text-navy-light">
         <div className="container mx-auto px-6 max-w-4xl text-left sm:text-center">
-          <h2 className="text-4xl font-serif font-bold mb-6">
-            Prêt à commencer cette belle aventure ?
+          <h2 className="text-3xl md:text-4xl font-serif font-bold text-ink leading-tight mb-6">
+            Envie de commencer cette belle aventure&nbsp;?
           </h2>
           <p className="text-xl mb-8">
             Contactez-moi pour une première discussion sans engagement et découvrons ensemble
@@ -135,7 +135,7 @@ export default function Comment() {
           </p>
           <a
             href="/contact"
-            className="inline-block bg-navy text-white text-xl font-bold py-4 px-8 rounded-lg hover:bg-navy-dark transition-colors shadow-lg"
+            className="btn-primary"
           >
             Me contacter
           </a>
