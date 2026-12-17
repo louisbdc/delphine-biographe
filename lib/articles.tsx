@@ -396,6 +396,149 @@ export const articles: Article[] = [
       { href: "/tarif-biographe", label: "Le tarif d'un écrivain biographe" },
     ],
   },
+  {
+    slug: "combien-de-temps-ecrire-une-biographie",
+    title: "Combien de temps faut-il pour écrire une biographie ?",
+    description:
+      "Combien de temps pour écrire une biographie avec une biographe : nombre d'entretiens, rythme, écriture, relecture et impression, étape par étape.",
+    datePublished: "2026-12-17",
+    image: "/writing_job.jpg",
+    imageAlt: "Travail d'écriture d'une biographie",
+    intro:
+      "Une biographie complète demande quinze à vingt entretiens d'une heure, un récit ciblé une dizaine. À raison d'un entretien par semaine ou par quinzaine, il faut donc compter plusieurs mois d'entretiens, puis le temps de la mise en page et de l'impression.",
+    content: (
+      <>
+        <h2>Le nombre d’entretiens</h2>
+        <p>
+          Tout dépend de ce que vous voulez raconter. Une biographie complète, qui retrace toute une vie, demande de
+          quinze à vingt entretiens d’une heure. Un récit ciblé sur une période (l’enfance, la guerre, une rencontre) en
+          demande une dizaine.
+        </p>
+        <h2>Le rythme des séances</h2>
+        <p>
+          Je suggère un entretien tous les quinze jours au maximum, pour ne pas perdre le fil des souvenirs. Après chaque
+          entretien, j’ai sept heures d’écriture, puis je vous soumets le texte avant la séance suivante. Au rythme
+          d’un entretien par semaine, quinze séances prennent un peu moins de quatre mois&nbsp;; au rythme d’un
+          entretien par quinzaine, vingt séances prennent un peu plus de neuf mois.
+        </p>
+        <h2>La relecture et l’impression</h2>
+        <p>
+          Comme vous relisez chaque chapitre au fil des entretiens, il n’y a pas de longue relecture à la fin. Une fois le
+          récit validé, les photos choisies et le titre trouvé, j’envoie le fichier à l’imprimeur, qui imprime d’abord
+          un bon à tirer. Après corrections éventuelles, vous commandez vos exemplaires. Voir{" "}
+          <Link href="/conseils/imprimer-sa-biographie" className={link}>comment imprimer sa biographie</Link>.
+        </p>
+        <h2>Pour un cadeau à date fixe</h2>
+        <p>
+          Si le livre doit être prêt pour un anniversaire ou une fête de famille, prévenez-moi dès le premier échange&nbsp;:
+          nous choisirons ensemble entre un récit ciblé et une biographie complète, et le rythme des séances. Les{" "}
+          <Link href="/faire-ecrire-sa-biographie" className={link}>étapes pour faire écrire sa biographie</Link>{" "}
+          sont détaillées ici.
+        </p>
+      </>
+    ),
+    related: [
+      { href: "/faire-ecrire-sa-biographie", label: "Faire écrire sa biographie" },
+      { href: "/tarif-biographe", label: "Le tarif d'un écrivain biographe" },
+    ],
+  },
+  {
+    slug: "imprimer-sa-biographie",
+    title: "Imprimer sa biographie : prix, format et nombre d'exemplaires",
+    description:
+      "Comment imprimer sa biographie ou un livre de famille : bon à tirer, choix des photos, prix d'impression par livre et nombre d'exemplaires.",
+    datePublished: "2026-12-17",
+    image: "/present_to_offer.jpg",
+    imageAlt: "Livre de biographie offert en cadeau",
+    intro:
+      "Imprimer sa biographie coûte environ 17 € par livre de 90 pages et 22 € par livre de 460 pages, selon le nombre de pages, de photos et la qualité du papier. L'impression est réglée directement à l'imprimeur, après validation d'un bon à tirer.",
+    content: (
+      <>
+        <h2>Les étapes avant l’impression</h2>
+        <p>
+          Une fois votre récit validé, il reste à choisir les photos et à trouver le titre. J’envoie ensuite le fichier à
+          un imprimeur, qui imprime d’abord un bon à tirer&nbsp;: un exemplaire d’essai que l’on relit pour corriger les
+          dernières coquilles ou une photo mal placée.
+        </p>
+        <h2>Le prix d’impression</h2>
+        <p>
+          Comptez environ 17&nbsp;€ par livre de 90 pages et 22&nbsp;€ par livre de 460 pages. Le prix varie selon le
+          nombre de pages, le nombre de photos et la qualité du papier. Il est réglé directement à l’imprimeur, à la fin
+          du projet, et s’ajoute au{" "}
+          <Link href="/tarif-biographe" className={link}>tarif de la biographe</Link>.
+        </p>
+        <h2>Combien d’exemplaires commander&nbsp;?</h2>
+        <p>
+          Vous commandez le nombre d’exemplaires que vous souhaitez. Faites la liste avant de commander&nbsp;: un
+          exemplaire pour chaque enfant et petit-enfant, un pour le conjoint, parfois un pour les frères et sœurs ou les
+          amis proches. Il est souvent plus simple d’en commander quelques-uns de plus en une fois que de relancer une
+          impression plus tard.
+        </p>
+        <h2>Les photos dans le livre</h2>
+        <p>
+          Les photos que vous apportez aux entretiens aident à retrouver des souvenirs, et certaines trouvent leur place
+          dans le livre. Choisissez-les pour ce qu’elles racontent&nbsp;: un visage, une maison, un moment. Plus il y a
+          de photos, plus le prix par exemplaire augmente.
+        </p>
+      </>
+    ),
+    related: [
+      { href: "/tarif-biographe", label: "Le tarif d'un écrivain biographe" },
+      { href: "/offrir-une-biographie", label: "Offrir une biographie" },
+    ],
+  },
+  {
+    slug: "choisir-son-biographe",
+    title: "Comment choisir son biographe : les questions à poser",
+    description:
+      "Choisir un écrivain biographe : la rencontre, l'écoute, la relecture, ce que comprend le prix et les questions à poser avant de se lancer.",
+    datePublished: "2026-12-17",
+    image: "/first_contact2.jpg",
+    imageAlt: "Premier rendez-vous avec une biographe autour d'un café",
+    intro:
+      "Pour choisir son biographe, rencontrez-le avant de vous engager, vérifiez que vous relirez le texte au fil de l'écriture, et demandez ce que comprend son prix : entretiens, écriture, relectures, mise en page, impression.",
+    content: (
+      <>
+        <h2>Le rencontrer avant de s’engager</h2>
+        <p>
+          Vous allez confier vos souvenirs, parfois intimes, à cette personne pendant des mois. La confiance compte
+          autant que la plume. Un premier échange, en personne ou en visio, permet de savoir si le courant passe. Chez
+          moi, ce premier rendez-vous se fait autour d’un café, sans engagement.
+        </p>
+        <h2>Lire quelques pages</h2>
+        <p>
+          Demandez à lire des extraits de livres déjà écrits, avec l’accord des familles. Vous verrez si l’écriture vous
+          plaît et si le biographe sait garder la voix de la personne qu’il raconte, plutôt que d’imposer la sienne. Vous
+          pouvez lire{" "}
+          <Link href="/avis" className={link}>les avis de mes clients</Link>.
+        </p>
+        <h2>Relire au fil de l’écriture</h2>
+        <p>
+          Vérifiez que vous pourrez relire et corriger le texte au fur et à mesure, et pas seulement à la fin. Je vous
+          soumets mes écrits après chaque entretien&nbsp;: vous validez, corrigez, supprimez ou ajoutez ce que vous
+          voulez, et je ne raconte que ce que vous avez bien voulu me confier.
+        </p>
+        <h2>Comprendre ce que comprend le prix</h2>
+        <p>
+          Les biographes facturent à l’heure, à la page ou au forfait. Pour comparer, demandez ce qui est inclus&nbsp;:
+          le nombre d’entretiens, l’écriture, les relectures, la mise en page et l’impression. Voici mon{" "}
+          <Link href="/tarif-biographe" className={link}>tarif d’écrivain biographe</Link>, détaillé séance par séance.
+        </p>
+        <h2>Les questions à poser</h2>
+        <ul>
+          <li>Où se passent les entretiens&nbsp;: chez moi, en visio&nbsp;?</li>
+          <li>Combien d’entretiens faut-il pour le livre que j’imagine&nbsp;?</li>
+          <li>Pourrai-je relire chaque chapitre&nbsp;?</li>
+          <li>Que comprend le prix, et comment se règle-t-il&nbsp;?</li>
+          <li>Qui s’occupe de l’impression, et combien coûte un exemplaire&nbsp;?</li>
+        </ul>
+      </>
+    ),
+    related: [
+      { href: "/qui-suis-je", label: "Qui suis-je ?" },
+      { href: "/conseils/biographe-prete-plume-ecrivain-public", label: "Biographe, prête-plume, écrivain public" },
+    ],
+  },
 ];
 
 export function getArticle(slug: string): Article | undefined {
