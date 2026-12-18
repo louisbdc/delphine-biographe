@@ -18,9 +18,8 @@ const config: Config = {
         'line': 'rgb(var(--color-line) / <alpha-value>)',
       },
       fontFamily: {
-        serif: ['var(--font-playfair)', 'serif'],
-        sans: ['var(--font-lato)', 'sans-serif'],
-        dancing: ['var(--font-dancing)', 'cursive'],
+        serif: ['var(--font-serif)', 'Georgia', 'serif'],
+        sans: ['var(--font-sans)', 'system-ui', 'sans-serif'],
       },
       // Ombres superposées : plusieurs petites ombres teintées plutôt qu'une grosse ombre grise.
       boxShadow: {

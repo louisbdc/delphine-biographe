@@ -84,20 +84,19 @@ export default function QuiSuisJe() {
       </section>
 
       {/* Chapitre 1 : Dévoreuse de livres (Fond Blanc) */}
-      <section className="py-24 bg-white">
+      <section className="py-24">
         <div className="container mx-auto px-6 max-w-5xl">
           <div className="flex flex-col md:flex-row gap-16 items-start">
 
             {/* Colonne Visuelle "Chapitre" */}
             <div className="md:w-1/3 flex flex-col items-start text-left md:sticky md:top-32">
-              <h2 className="text-3xl md:text-4xl font-serif font-bold text-ink leading-tight mb-4">Dévoreuse de livres</h2>
+              <h2 className="text-3xl md:text-4xl font-serif font-medium text-ink leading-tight mb-4">Dévoreuse de livres</h2>
             </div>
 
             {/* Colonne Récit */}
             <div className="md:w-2/3 space-y-8 text-lg text-navy-light leading-relaxed">
               <p>
-                <span className="text-5xl float-left mr-3 mt-[-8px] font-serif text-navy-light">D</span>
-                ès que j&apos;ai su lire, j&apos;ai dévoré tout ce qui me tombait sous la main, à une vitesse folle paraît-il. Mes parents avaient du mal à suivre et moi je suivais le bibliobus dans tous ses déplacements dans mon quartier.
+                Dès que j&apos;ai su lire, j&apos;ai dévoré tout ce qui me tombait sous la main, à une vitesse folle paraît-il. Mes parents avaient du mal à suivre et moi je suivais le bibliobus dans tous ses déplacements dans mon quartier.
               </p>
 
               <div className="pl-6 border-l-4 border-line italic text-ink my-8">
@@ -106,8 +105,7 @@ export default function QuiSuisJe() {
                 </p>
               </div>
 
-              <div className="bg-cream p-8 rounded-xl border border-line relative">
-                <span className="material-symbols-outlined text-navy-light absolute top-6 right-6 text-2xl opacity-20">edit_note</span>
+              <div className="bg-cream p-8 rounded-xl relative">
                 <p>
                   Plus tard, j&apos;ai écrit des lettres, des poèmes exprimant mon mal-être, racontant mes chagrins d&apos;amour ou mes révoltes, des nouvelles, un roman même ! Au fil de la vie, mes écrits se sont plus tournés vers les autres. En plus des lettres, à mon mari, mes enfants et ceux que j&apos;aime, je me suis mise à écrire des biographies.
                 </p>
@@ -126,7 +124,7 @@ export default function QuiSuisJe() {
 
             {/* Colonne Visuelle "Chapitre" */}
             <div className="md:w-1/3 flex flex-col items-start text-left md:sticky md:top-32">
-              <h2 className="text-3xl md:text-4xl font-serif font-bold text-ink leading-tight mb-4">Femme de marin</h2>
+              <h2 className="text-3xl md:text-4xl font-serif font-medium text-ink leading-tight mb-4">Femme de marin</h2>
             </div>
 
             {/* Colonne Récit */}
@@ -160,7 +158,7 @@ export default function QuiSuisJe() {
 
             {/* Colonne Visuelle "Chapitre" */}
             <div className="md:w-1/3 flex flex-col items-start text-left md:sticky md:top-32">
-              <h2 className="text-3xl md:text-4xl font-serif font-bold text-ink leading-tight mb-4">
+              <h2 className="text-3xl md:text-4xl font-serif font-medium text-ink leading-tight mb-4">
                 Plume d&apos;un recueil unique<br />
                 <span className="text-lg font-sans font-normal text-navy-light block mt-2">pour des personnes uniques</span>
               </h2>
@@ -176,7 +174,6 @@ export default function QuiSuisJe() {
               </p>
 
               <div className="flex gap-4 bg-white p-6 rounded-xl shadow-sm">
-                <span className="material-symbols-outlined text-navy-light text-3xl flex-shrink-0">sentiment_dissatisfied</span>
                 <p className="italic text-ink">
                   Mon seul regret est de ne pas les avoir questionnés plus sur certains événements, certaines décisions qu&apos;ils avaient pu prendre. Ils n&apos;étaient plus là pour me répondre…
                 </p>
@@ -184,12 +181,9 @@ export default function QuiSuisJe() {
 
               {/* Bloc Formation / Crédibilité */}
               <div className="mt-12 pt-12 border-t border-line">
-                <div className="flex flex-col md:flex-row gap-6 items-center bg-cream-dark p-8 rounded-2xl border border-line">
-                  <div className="bg-white p-4 rounded-full shadow-sm text-navy-light">
-                    <span className="material-symbols-outlined text-4xl">school</span>
-                  </div>
+                <div className="flex flex-col md:flex-row gap-6 items-center bg-cream-dark p-8 rounded-2xl">
                   <div>
-                    <h3 className="font-serif font-bold text-ink text-xl mb-2">Une formation reconnue</h3>
+                    <h3 className="font-serif font-medium text-ink text-xl mb-2">Une formation reconnue</h3>
                     <p className="text-base">
                       Avant de me lancer et de proposer mes services à un cercle plus élargi que la famille, j&apos;ai suivi la formation <a href="https://plume-academie.com/" target="_blank" rel="noopener noreferrer" className="underline hover:text-navy">Plume Académie</a> d&apos;Anne-Sylvie Pinel. Biographe renommée depuis de nombreuses années, sa formation est de grande qualité. J&apos;y ai appris une méthodologie, les différentes manières de conduire un entretien, toutes les facettes de ce métier si passionnant !
                     </p>
@@ -204,12 +198,9 @@ export default function QuiSuisJe() {
       <BiographyExcerpts />
 
       {/* CTA Final */}
-      <section className="py-24 bg-white text-left sm:text-center relative">
+      <section className="py-24 text-left sm:text-center relative">
         <div className="container mx-auto px-6 max-w-3xl relative z-10">
-          <div className="inline-block p-4 rounded-full bg-cream-dark text-navy-light mb-6">
-            <span className="material-symbols-outlined text-4xl">edit_square</span>
-          </div>
-          <h2 className="text-3xl md:text-4xl font-serif font-bold text-ink leading-tight mb-6">
+          <h2 className="text-3xl md:text-4xl font-serif font-medium text-ink leading-tight mb-6">
             Envie d&apos;écrire votre histoire ensemble&nbsp;?
           </h2>
           <p className="text-xl text-navy-light mb-10 leading-relaxed">

@@ -38,12 +38,12 @@ export default function Conseils() {
         </div>
       </section>
 
-      <section className="py-16 bg-white">
+      <section className="py-16">
         <div className="container mx-auto px-6 max-w-4xl">
           <ul className="grid gap-8">
             {articles.map((article) => (
               <li key={article.slug} className="bg-cream-dark p-8 rounded-2xl shadow-lg">
-                <h2 className="text-2xl md:text-3xl font-serif font-bold text-ink mb-3">
+                <h2 className="text-2xl md:text-3xl font-serif font-medium text-ink mb-3">
                   <a href={`/conseils/${article.slug}`} className="hover:text-navy">
                     {article.title}
                   </a>

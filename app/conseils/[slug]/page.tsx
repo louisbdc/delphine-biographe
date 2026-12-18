@@ -45,7 +45,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 // Styles du corps d'article : le contenu vient de lib/articles.tsx en JSX brut.
 const PROSE =
-  "space-y-6 text-lg text-navy-light leading-relaxed [&_h2]:text-3xl [&_h2]:font-serif [&_h2]:font-bold [&_h2]:text-ink [&_h2]:pt-6 [&_ul]:list-disc [&_ol]:list-decimal [&_ul]:pl-6 [&_ol]:pl-6 [&_li]:mb-2 [&_li]:text-xl [&_strong]:text-navy";
+  "space-y-6 text-lg text-navy-light leading-relaxed [&_h2]:text-3xl [&_h2]:font-serif [&_h2]:font-medium [&_h2]:text-ink [&_h2]:pt-6 [&_ul]:list-disc [&_ol]:list-decimal [&_ul]:pl-6 [&_ol]:pl-6 [&_li]:mb-2 [&_li]:text-xl [&_strong]:text-navy";
 
 export default async function ArticlePage({ params }: Props) {
   const article = getArticle((await params).slug);

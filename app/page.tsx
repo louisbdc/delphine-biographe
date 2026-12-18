@@ -1,8 +1,7 @@
 import Navigation from "@/components/Navigation";
 import Hero from "@/components/Hero";
 import Introduction from "@/components/Introduction";
-import Services from "@/components/Services";
-import Testimonial from "@/components/Testimonial";
+import { FeaturedQuote, Steps, Pricing, Reviews } from "@/components/HomeSections";
 import Contact from "@/components/Contact";
 import FaqSection, { type FaqItem } from "@/components/FaqSection";
 
@@ -34,9 +33,11 @@ export default function Home() {
     <>
       <Navigation />
       <Hero />
+      <FeaturedQuote />
       <Introduction />
-      <Services />
-      <Testimonial />
+      <Steps />
+      <Pricing />
+      <Reviews />
       <FaqSection title="Biographe familiale : vos questions" items={FAQ_ITEMS} />
       <Contact />
     </>

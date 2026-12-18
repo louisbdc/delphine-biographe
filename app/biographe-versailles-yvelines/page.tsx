@@ -37,7 +37,7 @@ const FAQ_ITEMS: FaqItem[] = [
   },
 ];
 
-const H2 = "text-3xl md:text-4xl font-serif font-bold text-ink leading-tight mb-6";
+const H2 = "text-3xl md:text-4xl font-serif font-medium text-ink leading-tight mb-6";
 const LINK = "text-navy-dark underline decoration-navy/40 underline-offset-4 hover:text-ink";
 
 export default function BiographeVersaillesYvelines() {
@@ -67,7 +67,7 @@ export default function BiographeVersaillesYvelines() {
         </div>
       </section>
 
-      <section className="py-20 bg-white">
+      <section className="py-20">
         <div className="container mx-auto px-6 max-w-3xl space-y-14 text-lg text-navy-light leading-relaxed">
           <div>
             <h2 className={H2}>Où se passent les entretiens&nbsp;?</h2>

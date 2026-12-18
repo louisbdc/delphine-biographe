@@ -22,10 +22,10 @@ export default function FaqSection({ title, items }: Props) {
   };
 
   return (
-    <section className="py-16 md:py-20 bg-white">
+    <section className="py-[72px] md:py-[104px]">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
       <div className="container mx-auto px-6 max-w-3xl">
-        <h2 className="text-3xl md:text-4xl font-serif font-bold text-ink leading-tight mb-8">{title}</h2>
+        <h2 className="text-3xl md:text-4xl font-serif font-medium text-ink leading-tight mb-8">{title}</h2>
         {/* <details> natif : accessible au clavier, réponses présentes dans le HTML pour Google et les IA */}
         <div className="border-t border-line">
           {items.map((item) => (

@@ -36,7 +36,7 @@ export default function Timeline({ items }: TimelineProps) {
             Étape {index + 1}&nbsp;: {step.title}
           </p>
           {step.headline ? (
-            <h3 className="mt-2 text-2xl md:text-3xl font-serif font-bold text-ink leading-tight">{step.headline}</h3>
+            <h3 className="mt-2 text-2xl md:text-3xl font-serif font-medium text-ink leading-tight">{step.headline}</h3>
           ) : null}
           {step.body ? (
             <div className="mt-4 space-y-4 text-lg text-navy-light leading-relaxed">

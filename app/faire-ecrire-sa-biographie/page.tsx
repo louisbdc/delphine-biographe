@@ -115,7 +115,7 @@ export default function Comment() {
       </section>
 
       {/* Timeline Section */}
-      <section className="py-20 bg-white">
+      <section className="py-20">
         <div className="container mx-auto px-6 max-w-5xl">
           <Timeline items={timelineSteps} />
         </div>
@@ -126,7 +126,7 @@ export default function Comment() {
       {/* Call to Action */}
       <section className="py-20 bg-cream-dark text-navy-light">
         <div className="container mx-auto px-6 max-w-4xl text-left sm:text-center">
-          <h2 className="text-3xl md:text-4xl font-serif font-bold text-ink leading-tight mb-6">
+          <h2 className="text-3xl md:text-4xl font-serif font-medium text-ink leading-tight mb-6">
             Envie de commencer cette belle aventure&nbsp;?
           </h2>
           <p className="text-xl mb-8">

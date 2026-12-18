@@ -60,12 +60,7 @@ export default function BiographyExcerpts() {
       <section className="py-20 bg-cream-dark/40">
         <div className="container mx-auto px-6 max-w-6xl">
           <div className="text-center mb-14">
-            <div className="inline-block p-4 rounded-full bg-cream-dark text-navy-light mb-6">
-              <span className="material-symbols-outlined text-3xl">
-                menu_book
-              </span>
-            </div>
-            <h2 className="text-3xl md:text-4xl font-serif font-bold text-ink leading-tight mb-6">
+            <h2 className="text-3xl md:text-4xl font-serif font-medium text-ink leading-tight mb-6">
               Quelques extraits de biographies
             </h2>
             <p className="text-lg text-navy-light italic max-w-2xl mx-auto">
@@ -80,23 +75,15 @@ export default function BiographyExcerpts() {
                 type="button"
                 onClick={() => setActiveId(excerpt.id)}
                 aria-label={`Ouvrir l'extrait : ${excerpt.title}`}
-                className="bg-white p-8 rounded-2xl border border-line shadow-sm hover:shadow-xl hover:border-navy hover:-translate-y-1 transition-all duration-300 flex flex-col text-left group cursor-pointer"
+                className="bg-white p-8 rounded-2xl shadow-sm hover:shadow-xl hover:border-navy hover:-translate-y-1 transition-all duration-300 flex flex-col text-left group cursor-pointer"
               >
-                <div className="text-navy-light mb-4">
-                  <span className="material-symbols-outlined text-4xl">
-                    {excerpt.icon}
-                  </span>
-                </div>
-                <h3 className="text-2xl font-serif font-bold text-ink mb-3">
+                <h3 className="text-2xl font-serif font-medium text-ink mb-3">
                   {excerpt.title}
                 </h3>
                 <p lang="fr" className="text-navy-light italic leading-relaxed flex-1 mb-6">
                   {excerpt.teaser}
                 </p>
                 <span className="self-start text-navy-light font-semibold flex items-center gap-2 group-hover:gap-3 transition-all">
-                  <span className="material-symbols-outlined text-base">
-                    auto_stories
-                  </span>
                   Ouvrir l&apos;extrait
                 </span>
               </button>

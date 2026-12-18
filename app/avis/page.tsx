@@ -40,7 +40,7 @@ export default function Avis() {
         </div>
       </section>
 
-      <section className="py-20 bg-white">
+      <section className="py-20">
         <div className="container mx-auto px-6 max-w-4xl space-y-10">
           {testimonials.map((t) => (
             <figure key={t.id} className="bg-cream-dark rounded-2xl p-8 md:p-10">
@@ -55,7 +55,7 @@ export default function Avis() {
 
       <section className="py-20 bg-cream-dark text-navy-light text-left sm:text-center">
         <div className="container mx-auto px-6 max-w-3xl">
-          <h2 className="text-3xl md:text-4xl font-serif font-bold text-ink leading-tight mb-6">Et si c&apos;était votre histoire&nbsp;?</h2>
+          <h2 className="text-3xl md:text-4xl font-serif font-medium text-ink leading-tight mb-6">Et si c&apos;était votre histoire&nbsp;?</h2>
           <p className="text-lg mb-10">Le premier échange est gratuit et sans engagement.</p>
           <a
             href="/contact"

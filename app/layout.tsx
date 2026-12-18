@@ -1,28 +1,23 @@
 import type { Metadata } from "next";
-import { Playfair_Display, Lato, Dancing_Script } from "next/font/google";
-import { MapPin } from "lucide-react";
+import { Newsreader, Source_Sans_3 } from "next/font/google";
 import "./globals.css";
-import AccessibilityControls from "@/components/AccessibilityControls";
 import Footer from "@/components/Footer";
+import MobileCallBar from "@/components/MobileCallBar";
 import { Analytics } from "@vercel/analytics/react";
 import { siteGraph } from "@/lib/schema";
 
-const playfair = Playfair_Display({
+const serif = Newsreader({
   subsets: ["latin"],
-  variable: "--font-playfair",
+  weight: ["400", "500", "600"],
+  style: ["normal", "italic"],
+  variable: "--font-serif",
   display: "swap",
 });
 
-const lato = Lato({
-  weight: ["400", "700"],
+const sans = Source_Sans_3({
   subsets: ["latin"],
-  variable: "--font-lato",
-  display: "swap",
-});
-
-const dancingScript = Dancing_Script({
-  subsets: ["latin"],
-  variable: "--font-dancing",
+  weight: ["400", "600", "700"],
+  variable: "--font-sans",
   display: "swap",
 });
 
@@ -85,30 +80,15 @@ export default function RootLayout({
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(siteGraph) }}
         />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="" />
-        {/* Material Symbols : seules les icônes listées dans icon_names sont chargées. Toute nouvelle icône doit y être ajoutée (ordre alphabétique). */}
-        {/* eslint-disable-next-line @next/next/no-page-custom-font */}
-        <link
-          rel="stylesheet"
-          href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=arrow_back,arrow_forward,auto_stories,card_giftcard,check_circle,child_care,close,diversity_3,edit_note,edit_square,euro,face_4,format_quote,groups,handshake,healing,hiking,history,history_edu,location_on,menu_book,payments,print,public,question_mark,schedule,school,sentiment_dissatisfied,timer,train&display=block"
-        />
       </head>
       <body
-        className={`${playfair.variable} ${lato.variable} ${dancingScript.variable} font-sans antialiased text-navy-light overflow-x-hidden flex flex-col min-h-screen`}
+        className={`${serif.variable} ${sans.variable} font-sans antialiased text-navy-light overflow-x-hidden flex flex-col min-h-screen`}
       >
-        {/* Accessibility & Top Bar */}
-        <div className="bg-cream-dark text-navy-light border-b border-line py-1 px-4 flex justify-between items-center text-base">
-          <span className="hidden lg:inline-flex items-center gap-2">
-            <MapPin className="w-4 h-4" />
-            Basée en région parisienne, je me déplace dans toute la France
-          </span>
-          <a href="tel:+33619426686" className="font-semibold py-3 hover:text-navy-dark transition-colors">06 19 42 66 86</a>
-          <AccessibilityControls />
-        </div>
         <main className="flex-1">
           {children}
         </main>
         <Footer />
+        <MobileCallBar />
         <Analytics />
       </body>
     </html>

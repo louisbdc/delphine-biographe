@@ -76,31 +76,27 @@ export default function PourQui() {
       </section>
 
       {/* Section 1 : Un cadeau à offrir (Layout Image à Droite) */}
-      <section className="py-24 bg-white border-b border-line">
+      <section className="py-24 border-b border-line">
         <div className="container mx-auto px-6 max-w-6xl">
           <div className="grid md:grid-cols-12 gap-12 items-center">
 
             {/* Colonne Texte (7 cols) */}
             <div className="md:col-span-7 md:pr-12 order-2 md:order-1">
               <div className="mb-8">
-                <h2 className="text-3xl md:text-4xl font-serif font-bold text-ink leading-tight mb-4">
+                <h2 className="text-3xl md:text-4xl font-serif font-medium text-ink leading-tight mb-4">
                   Un cadeau à offrir
                 </h2>
               </div>
 
               <div className="text-lg text-navy-light space-y-6 leading-relaxed">
                 <p>
-                  <span className="text-5xl float-left mr-3 mt-[-8px] font-serif text-navy-light">V</span>
-                  ous avez une grand-mère qui aime raconter ses souvenirs, ou un grand-père plutôt silencieux
+                  Vous avez une grand-mère qui aime raconter ses souvenirs, ou un grand-père plutôt silencieux
                   mais vous savez que sa vie a été riche. Vous aimez écouter les souvenirs des plus anciens,
                   vous leur posez souvent des questions sur leur vie.
                 </p>
 
                 {/* Encart "Highlight" style citation */}
                 <div className="relative bg-cream p-8 rounded-xl mt-8">
-                  <span className="absolute -top-4 -right-4 w-12 h-12 bg-white rounded-full flex items-center justify-center shadow-md text-navy-light">
-                    <span className="material-symbols-outlined text-2xl">card_giftcard</span>
-                  </span>
                   <p className="text-ink font-serif text-xl italic">
                     Offrez-leur de raconter leurs souvenirs et d&apos;en faire un livre. C&apos;est un magnifique cadeau
                     pour eux et pour vous !
@@ -111,7 +107,6 @@ export default function PourQui() {
 
             {/* Colonne Image (5 cols) */}
             <div className="md:col-span-5 relative order-1 md:order-2">
-              <div className="absolute inset-0 bg-cream-dark transform translate-x-4 translate-y-4 rounded-2xl z-0"></div>
               <div className="relative z-10 h-[500px] w-full rounded-2xl overflow-hidden shadow-2xl">
                 <Image
                   src="/present_to_offer.jpg"
@@ -133,7 +128,6 @@ export default function PourQui() {
 
             {/* Colonne Image (5 cols) */}
             <div className="md:col-span-5 relative">
-              <div className="absolute inset-0 bg-cream-dark transform -translate-x-4 translate-y-4 rounded-2xl z-0"></div>
               <div className="relative z-10 h-[500px] w-full rounded-2xl overflow-hidden shadow-2xl">
                 <Image
                   src="/Gift_to_make_yourself.jpg"
@@ -148,7 +142,7 @@ export default function PourQui() {
             {/* Colonne Texte (7 cols) */}
             <div className="md:col-span-7 md:pl-12">
               <div className="mb-8">
-                <h2 className="text-3xl md:text-4xl font-serif font-bold text-ink leading-tight mb-4">
+                <h2 className="text-3xl md:text-4xl font-serif font-medium text-ink leading-tight mb-4">
                   Un cadeau à se faire
                 </h2>
               </div>
@@ -161,9 +155,6 @@ export default function PourQui() {
 
                 {/* Encart "Highlight" */}
                 <div className="bg-white p-8 rounded-xl shadow-sm mt-8 flex gap-4">
-                  <div className="flex-shrink-0 mt-1">
-                    <span className="material-symbols-outlined text-3xl text-navy-light">healing</span>
-                  </div>
                   <p className="text-ink font-medium">
                     Écrire votre histoire, c&apos;est aussi un chemin vers la guérison et la transmission de votre
                     expérience unique.
@@ -176,15 +167,15 @@ export default function PourQui() {
       </section>
 
       {/* Section 3 : Pour ne pas oublier (Layout Centré / Éditorial) */}
-      <section className="py-24 bg-white relative">
+      <section className="py-24 relative">
         <div className="container mx-auto px-6 max-w-4xl">
           <div className="mb-12">
-            <h2 className="text-3xl md:text-4xl font-serif font-bold text-ink leading-tight mb-4">
+            <h2 className="text-3xl md:text-4xl font-serif font-medium text-ink leading-tight mb-4">
               Pour ne pas oublier
             </h2>
           </div>
 
-          <div className="bg-cream-dark rounded-3xl p-8 md:p-12 shadow-xl border border-line relative">
+          <div className="bg-cream-dark rounded-3xl p-8 md:p-12 shadow-xl relative">
             {/* Image décorative fondue ou petite illustration */}
             <div className="grid md:grid-cols-2 gap-10 items-center">
               <div className="space-y-6 text-lg text-navy-light leading-relaxed">
@@ -218,7 +209,7 @@ export default function PourQui() {
       {/* CTA Final */}
       <section className="py-24 bg-cream-dark text-navy-light text-left sm:text-center">
         <div className="container mx-auto px-6 max-w-3xl">
-          <h2 className="text-3xl md:text-4xl font-serif font-bold text-ink leading-tight mb-8">
+          <h2 className="text-3xl md:text-4xl font-serif font-medium text-ink leading-tight mb-8">
             Envie de commencer votre histoire&nbsp;?
           </h2>
           <p className="text-xl mb-10">

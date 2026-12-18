@@ -1,5 +1,7 @@
 "use client";
 
+import { X } from "lucide-react";
+
 import { forwardRef, useEffect, useState } from "react";
 import dynamic from "next/dynamic";
 
@@ -78,11 +80,9 @@ const BookPage = forwardRef<HTMLDivElement, PageProps>(function BookPage(
           </div>
           {pageNumber !== undefined && (
             <div className="absolute bottom-5 md:bottom-7 left-6 md:left-12 right-6 md:right-12 flex items-center gap-3">
-              <span className="flex-1 h-px bg-navy-light/30"></span>
               <span className="text-xs font-serif text-navy-light/60 tabular-nums">
                 {pageNumber}
               </span>
-              <span className="flex-1 h-px bg-navy-light/30"></span>
             </div>
           )}
         </>
@@ -127,7 +127,7 @@ export default function BiographyBookModal({ excerpt, onClose }: Props) {
         className="fixed top-4 right-4 md:top-6 md:right-6 z-[210] h-12 w-12 rounded-full bg-white text-black shadow-lg hover:bg-cream flex items-center justify-center transition-colors"
         aria-label="Fermer l'extrait"
       >
-        <span className="material-symbols-outlined">close</span>
+        <X aria-hidden="true" className="h-6 w-6" />
       </button>
 
       <div
@@ -162,10 +162,7 @@ export default function BiographyBookModal({ excerpt, onClose }: Props) {
         >
           <BookPage variant="cover">
             <div className="text-center">
-              <span className="material-symbols-outlined text-navy-light text-5xl mb-4 block">
-                menu_book
-              </span>
-              <h2 className="text-2xl md:text-3xl font-serif font-bold text-black mb-6 leading-tight">
+              <h2 className="text-2xl md:text-3xl font-serif font-medium text-black mb-6 leading-tight">
                 {excerpt.title}
               </h2>
               <p className="text-sm italic text-black/70">
@@ -187,9 +184,6 @@ export default function BiographyBookModal({ excerpt, onClose }: Props) {
 
           <BookPage variant="back-cover">
             <div className="text-center">
-              <span className="material-symbols-outlined text-navy-light text-5xl mb-4 block">
-                edit_note
-              </span>
               <p className="text-lg font-serif italic text-black mb-6">
                 Fin de l&apos;extrait.
               </p>
