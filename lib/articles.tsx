@@ -554,7 +554,7 @@ export const articles: Article[] = [
     image: "/present_to_offer.jpg",
     imageAlt: "Une femme aux cheveux gris et deux enfants se tiennent la main sur un chemin",
     intro:
-      "Imprimer sa biographie coûte environ 17 € par livre de 90 pages et 22 € par livre de 460 pages, selon le nombre de pages, de photos et la qualité du papier. L’impression est réglée directement à l’imprimeur, après validation d’un bon à tirer.",
+      "Imprimer sa biographie coûte environ 17 € par livre de 90 pages et 22 € par livre de 460 pages, selon le nombre de pages, de photos et la qualité du papier. L’impression est réglée directement à l’imprimeur, après validation d’un bon à tirer.",
     content: (
       <>
         <h2>Les étapes avant l’impression</h2>

@@ -45,6 +45,9 @@ body {
   color: rgb(var(--color-navy-light));
 }
 
+/* Lignes de titre équilibrées : pas de mot seul à la fin. */
+h1, h2, h3 { text-wrap: balance; }
+
 /* Focus visible au clavier uniquement */
 a:focus-visible, button:focus-visible, summary:focus-visible {
   outline: 3px solid rgb(var(--color-navy));
@@ -63,6 +66,11 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
 
 /* Les ancres ne se cachent pas sous l'en-tête collant */
 [id] { scroll-margin-top: 96px; }
+
+/* Au clavier, le lien actif ne passe pas sous la barre d'appel mobile (MobileCallBar, masquée dès lg). */
+@media (max-width: 1023px) {
+  html { scroll-padding-bottom: 7rem; }
+}
 
 /* Texte courant : ~20 px avec le zoom par défaut de 110 % */
 p {

@@ -8,11 +8,11 @@ import RelatedLinks from "@/components/RelatedLinks";
 
 export const metadata: Metadata = {
   title: { absolute: "Tarif écrivain biographe : combien coûte une biographie ?" },
-  description: "Tarif d’un écrivain biographe : 55 € de l’heure, payé séance par séance. Récit ciblé environ 4 400 €, biographie complète de 6 600 € à 8 800 €.",
+  description: "Tarif d’un écrivain biographe : 55 € de l’heure, payé séance par séance. Récit ciblé environ 4 400 €, biographie complète de 6 600 € à 8 800 €.",
   alternates: { canonical: "/tarif-biographe" },
   openGraph: {
     title: "Tarif écrivain biographe : combien coûte une biographie ?",
-    description: "Tarification transparente à 55€/heure. Récit ciblé (~4 400 €) ou biographie complète (~6 600 € à 8 800 €). Paiement échelonné.",
+    description: "Tarification transparente à 55€/heure. Récit ciblé (~4 400 €) ou biographie complète (~6 600 € à 8 800 €). Paiement échelonné.",
     url: "/tarif-biographe",
     type: "website",
     images: [{ url: "/partage/tarif-biographe.jpg", width: 1200, height: 630, alt: "Des mains sur le clavier d’un ordinateur portable" }],
@@ -29,7 +29,7 @@ const FAQ_ITEMS: FaqItem[] = [
   {
     question: "Quel est le tarif d’un écrivain privé ?",
     answer:
-      "Écrivain privé, écrivain biographe ou biographe familial désignent le même métier : écrire le livre de votre vie à partir de vos souvenirs. Mon tarif est de 55 € de l’heure, soit 440 € par séance de 8 heures. Selon les professionnels, le prix est calculé à l’heure, à la page ou au forfait : pour comparer, regardez toujours ce que comprend le prix (entretiens, écriture, relectures, mise en page, impression).",
+      "Écrivain privé, écrivain biographe ou biographe familial désignent le même métier : écrire le livre de votre vie à partir de vos souvenirs. Mon tarif est de 55 € de l’heure, soit 440 € par séance de 8 heures. Selon les professionnels, le prix est calculé à l’heure, à la page ou au forfait : pour comparer, regardez toujours ce que comprend le prix (entretiens, écriture, relectures, mise en page, impression).",
   },
   {
     question: "Pourquoi un tarif à la séance plutôt qu’un forfait ?",
@@ -39,7 +39,7 @@ const FAQ_ITEMS: FaqItem[] = [
   {
     question: "Un biographe coûte-t-il plus cher qu’un écrivain public ?",
     answer:
-      "Ce n’est pas le même travail. L’écrivain public rédige surtout des courriers, des dossiers ou des discours, souvent facturés à la page ou à la prestation. Une biographie demande des entretiens répétés, puis plusieurs heures d’écriture pour chaque heure d’entretien : c’est pourquoi le biographe facture au temps passé, ici 55 € de l’heure.",
+      "Ce n’est pas le même travail. L’écrivain public rédige surtout des courriers, des dossiers ou des discours, souvent facturés à la page ou à la prestation. Une biographie demande des entretiens répétés, puis plusieurs heures d’écriture pour chaque heure d’entretien : c’est pourquoi le biographe facture au temps passé, ici 55 € de l’heure.",
   },
   {
     question: "Peut-on écrire sa biographie gratuitement ?",
@@ -56,9 +56,9 @@ const FAQ_ITEMS: FaqItem[] = [
 const HOURS_PER_SESSION = 8;
 
 const BUDGETS = [
-  { project: "Un épisode ou un souvenir précis", sessions: "5 séances", price: "2 200 €" },
-  { project: "Récit ciblé sur une période de vie", sessions: "une dizaine de séances", price: "≈ 4 400 €" },
-  { project: "Biographie complète, de la naissance à aujourd’hui", sessions: "15 à 20 séances", price: "6 600 € à 8 800 €" },
+  { project: "Un épisode ou un souvenir précis", sessions: "5 séances", price: "2 200 €" },
+  { project: "Récit ciblé sur une période de vie", sessions: "une dizaine de séances", price: "≈ 4 400 €" },
+  { project: "Biographie complète, de la naissance à aujourd’hui", sessions: "15 à 20 séances", price: "6 600 € à 8 800 €" },
 ];
 
 const PRICING_MODES = [
@@ -78,7 +78,7 @@ const serviceSchema = {
   areaServed: { "@type": "Country", name: "France" },
   url: "https://www.biographedelphinedelapeyriere.fr/tarif-biographe",
   description:
-    "Écriture de votre biographie familiale par séances. Premier contact gratuit, tarif horaire de 55 €, paiement à la séance. Récit ciblé ou biographie complète. TVA non applicable.",
+    "Écriture de votre biographie familiale par séances. Premier contact gratuit, tarif horaire de 55 €, paiement à la séance. Récit ciblé ou biographie complète. TVA non applicable.",
   offers: [
     {
       "@type": "Offer",
@@ -203,7 +203,7 @@ export default function Combien() {
           <div>
             <h3 className="h3 mb-2">L’impression des livres</h3>
             <p>
-              Vous la réglez directement à l’imprimeur, à la fin&nbsp;: environ 17 € par livre de 90 pages et 22 € par
+              Vous la réglez directement à l’imprimeur, à la fin&nbsp;: environ 17 € par livre de 90 pages et 22 € par
               livre de 460 pages, selon les photos et la qualité du papier. En savoir plus&nbsp;:{" "}
               <Link href="/conseils/imprimer-sa-biographie" className="link">imprimer sa biographie</Link>.
             </p>

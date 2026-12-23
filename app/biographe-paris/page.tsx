@@ -24,7 +24,7 @@ const FAQ_ITEMS: FaqItem[] = [
   {
     question: "Le tarif est-il différent à Paris ?",
     answer:
-      "Non. Il est de 55 € de l’heure, comme ailleurs. Les frais de transport ne s’ajoutent qu’en dehors de la région parisienne.",
+      "Non. Il est de 55 € de l’heure, comme ailleurs. Les frais de transport ne s’ajoutent qu’en dehors de la région parisienne.",
     link: { href: "/tarif-biographe", label: "Le tarif d’un écrivain biographe en détail" },
   },
   {

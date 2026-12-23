@@ -12,7 +12,7 @@ export default function Hero() {
           height={1085}
           sizes="(min-width: 768px) 45vw, 100vw"
           priority
-          className="aspect-[2/1] w-full rounded-card object-cover object-[70%_22%] md:order-2 md:aspect-[5/4] md:object-[70%_30%]"
+          className="aspect-[2/1] w-full max-md:max-h-[45vh] rounded-card object-cover object-[70%_22%] md:order-2 md:aspect-[5/4] md:object-[70%_30%]"
         />
         <div>
           <h1 className="h1 max-md:text-[2rem]">Delphine de Lapeyrière, biographe familiale</h1>

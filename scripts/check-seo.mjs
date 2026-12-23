@@ -46,6 +46,8 @@ for (const path of paths) {
   if (straight) errors.push(`${path} : apostrophe droite « ${straight[0].trim()} »`);
   const breakable = visible.match(/.{0,20}(?:\S [;:!?»]|« )(?=[\s"<]|\S).{0,15}/u);
   if (breakable) errors.push(`${path} : espace sécable « ${breakable[0].trim()} »`);
+  const amount = visible.match(/.{0,20}\d €/u);
+  if (amount) errors.push(`${path} : espace sécable avant € « ${amount[0].trim()} »`);
 
   const h1s = [...html.matchAll(/<h1[^>]*>([\s\S]*?)<\/h1>/g)].map(([, inner]) => text(inner));
   if (h1s.length !== 1) errors.push(`${path} : ${h1s.length} H1`);

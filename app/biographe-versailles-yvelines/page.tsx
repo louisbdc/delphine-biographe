@@ -9,7 +9,7 @@ import RelatedLinks from "@/components/RelatedLinks";
 export const metadata: Metadata = {
   title: { absolute: "Biographe à Versailles et dans les Yvelines, chez vous" },
   description:
-    "Biographe familiale basée dans les Yvelines, près de Versailles : entretiens chez vous, relecture de chaque chapitre, livre imprimé. 55 € de l’heure.",
+    "Biographe familiale basée dans les Yvelines, près de Versailles : entretiens chez vous, relecture de chaque chapitre, livre imprimé. 55 € de l’heure.",
   alternates: { canonical: "/biographe-versailles-yvelines" },
   openGraph: {
     title: "Biographe à Versailles et dans les Yvelines",
@@ -34,7 +34,7 @@ const FAQ_ITEMS: FaqItem[] = [
   {
     question: "Combien coûte une biographe à Versailles ?",
     answer:
-      "Mon tarif est de 55 € de l’heure, soit 440 € la séance (1 heure d’entretien et 7 heures d’écriture). Chaque séance est réglée en avance. Comptez environ 4 400 € pour un récit ciblé et de 6 600 € à 8 800 € pour une biographie complète, impression en plus.",
+      "Mon tarif est de 55 € de l’heure, soit 440 € la séance (1 heure d’entretien et 7 heures d’écriture). Chaque séance est réglée en avance. Comptez environ 4 400 € pour un récit ciblé et de 6 600 € à 8 800 € pour une biographie complète, impression en plus.",
   },
 ];
 
@@ -107,7 +107,7 @@ export default function BiographeVersaillesYvelines() {
             <h2 className="h2 mb-6">Le tarif</h2>
             <p>
               Il faut compter 55 euros × 8 heures par séance. Chaque séance est réglée en avance. Un récit ciblé revient
-              à environ 4 400 €, une biographie complète à 6 600 € – 8 800 €, impression en plus. Le détail&nbsp;:{" "}
+              à environ 4 400 €, une biographie complète à 6 600 € – 8 800 €, impression en plus. Le détail&nbsp;:{" "}
               <a href="/tarif-biographe" className="link">tarif d’un écrivain biographe</a>.
             </p>
           </div>
