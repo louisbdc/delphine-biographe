@@ -10,7 +10,7 @@ const MENU_ITEMS = [
   { href: '/offrir-une-biographie', label: 'Offrir', desktop: true },
   { href: '/tarif-biographe', label: 'Tarif', desktop: true },
   { href: '/avis', label: 'Avis', desktop: true },
-  { href: '/qui-suis-je', label: 'Qui suis-je ?', desktop: true },
+  { href: '/qui-suis-je', label: 'Qui suis-je ?', desktop: true },
   { href: '/conseils', label: 'Conseils', desktop: true },
   { href: '/pourquoi-ecrire-ses-memoires', label: 'Pourquoi écrire ses mémoires', desktop: false },
   { href: '/contact', label: 'Contact', desktop: false },

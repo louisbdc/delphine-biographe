@@ -9,33 +9,33 @@ import RelatedLinks from "@/components/RelatedLinks";
 export const metadata: Metadata = {
   title: { absolute: "Biographe à Paris et dans les Hauts-de-Seine, chez vous" },
   description:
-    "Biographe familiale à Paris et dans les Hauts-de-Seine : une première rencontre autour d'un café, des entretiens chez vous, un livre écrit avec votre voix.",
+    "Biographe familiale à Paris et dans les Hauts-de-Seine : une première rencontre autour d’un café, des entretiens chez vous, un livre écrit avec votre voix.",
   alternates: { canonical: "/biographe-paris" },
   openGraph: {
     title: "Biographe à Paris et dans les Hauts-de-Seine",
-    description: "Une première rencontre autour d'un café, des entretiens chez vous, un livre écrit avec votre voix.",
+    description: "Une première rencontre autour d’un café, des entretiens chez vous, un livre écrit avec votre voix.",
     url: "/biographe-paris",
     type: "website",
-    images: [{ url: "/first_contact2.jpg", width: 2000, height: 1333, alt: "Premier rendez-vous autour d'un café" }],
+    images: [{ url: "/first_contact2.jpg", width: 2000, height: 1333, alt: "Premier rendez-vous autour d’un café" }],
   },
 };
 
 const FAQ_ITEMS: FaqItem[] = [
   {
-    question: "Le tarif est-il différent à Paris ?",
+    question: "Le tarif est-il différent à Paris ?",
     answer:
-      "Non. Il est de 55 € de l'heure, comme ailleurs. Les frais de transport ne s'ajoutent qu'en dehors de la région parisienne.",
-    link: { href: "/tarif-biographe", label: "Le tarif d'un écrivain biographe en détail" },
+      "Non. Il est de 55 € de l’heure, comme ailleurs. Les frais de transport ne s’ajoutent qu’en dehors de la région parisienne.",
+    link: { href: "/tarif-biographe", label: "Le tarif d’un écrivain biographe en détail" },
   },
   {
-    question: "Peut-on se voir ailleurs que chez moi ?",
+    question: "Peut-on se voir ailleurs que chez moi ?",
     answer:
       "Oui, dans un café si vous préférez, ou en visio. Je privilégie les entretiens à domicile.",
   },
   {
-    question: "Mon parent vit à Paris et moi non : comment faire ?",
+    question: "Mon parent vit à Paris et moi non : comment faire ?",
     answer:
-      "Je le rencontre chez lui, à son rythme, une heure à chaque fois. Il relit le texte après chaque entretien. Vous pouvez m'appeler avant de vous décider, pour me parler de lui et de ce que vous aimeriez garder.",
+      "Je le rencontre chez lui, à son rythme, une heure à chaque fois. Il relit le texte après chaque entretien. Vous pouvez m’appeler avant de vous décider, pour me parler de lui et de ce que vous aimeriez garder.",
     link: { href: "/offrir-une-biographie", label: "Offrir une biographie à ses parents ou grands-parents" },
   },
 ];
@@ -58,7 +58,7 @@ export default function BiographeParis() {
             Biographe à Paris et dans les Hauts-de-Seine
           </h1>
           <p className="lead">
-            Vous habitez Paris ou sa proche banlieue&nbsp;? Rencontrons-nous d&apos;abord autour d&apos;un café. Si le
+            Vous habitez Paris ou sa proche banlieue&nbsp;? Rencontrons-nous d’abord autour d’un café. Si le
             courant passe, je viens ensuite chez vous, une heure à chaque fois, écouter vos souvenirs et en faire un livre.
           </p>
           <Link href="/contact" className="btn-primary mt-10">Prendre rendez-vous</Link>
@@ -70,7 +70,7 @@ export default function BiographeParis() {
           <div>
             <h2 className="h2 mb-6">Tout commence par une rencontre</h2>
             <p>
-              Confier sa vie à quelqu&apos;un demande de la confiance. Après un premier appel, nous faisons connaissance dans
+              Confier sa vie à quelqu’un demande de la confiance. Après un premier appel, nous faisons connaissance dans
               un café. Vous me posez vos questions, je vous explique ma façon de travailler, et vous décidez ensuite, sans
               engagement. Pour préparer cet échange, voici{" "}
               <Link href="/conseils/choisir-son-biographe" className="link">les questions à poser pour choisir son biographe</Link>.
@@ -80,11 +80,11 @@ export default function BiographeParis() {
           <div>
             <h2 className="h2 mb-6">Des entretiens chez vous, à Paris ou dans le 92</h2>
             <p>
-              Je me déplace dans Paris et dans les Hauts-de-Seine. J&apos;arrive avec un cahier, un stylo et un dictaphone.
-              Vous racontez, je note. Vous n&apos;avez rien à préparer, sinon quelques photos si vous en avez envie.
+              Je me déplace dans Paris et dans les Hauts-de-Seine. J’arrive avec un cahier, un stylo et un dictaphone.
+              Vous racontez, je note. Vous n’avez rien à préparer, sinon quelques photos si vous en avez envie.
             </p>
             <p className="mt-4">
-              Vous habitez plus à l&apos;ouest&nbsp;? Je suis installée près de Versailles et je travaille aussi comme{" "}
+              Vous habitez plus à l’ouest&nbsp;? Je suis installée près de Versailles et je travaille aussi comme{" "}
               <Link href="/biographe-versailles-yvelines" className="link">biographe à Versailles et dans les Yvelines</Link>.
             </p>
           </div>
@@ -92,9 +92,9 @@ export default function BiographeParis() {
           <div>
             <h2 className="h2 mb-6">Une biographe qui a beaucoup déménagé</h2>
             <p>
-              J&apos;ai été tour à tour toulonnaise, parisienne, crozonnaise et havraise, et j&apos;ai vécu à Tahiti, en
+              J’ai été tour à tour toulonnaise, parisienne, crozonnaise et havraise, et j’ai vécu à Tahiti, en
               Belgique, en Russie et en Afrique du Sud. Les départs, les nouvelles villes, les adieux et les
-              retrouvailles, je les connais. C&apos;est souvent de cela que parle une vie. Voici{" "}
+              retrouvailles, je les connais. C’est souvent de cela que parle une vie. Voici{" "}
               <Link href="/qui-suis-je" className="link">mon parcours de biographe familiale</Link>.
             </p>
           </div>
@@ -102,7 +102,7 @@ export default function BiographeParis() {
           <div>
             <h2 className="h2 mb-6">De vos mots à un livre</h2>
             <p>
-              Chaque heure d&apos;entretien est suivie de sept heures d&apos;écriture. Vous relisez le texte au fur et à
+              Chaque heure d’entretien est suivie de sept heures d’écriture. Vous relisez le texte au fur et à
               mesure, et vous corrigez ce que vous voulez. Pour voir le résultat, lisez ces{" "}
               <Link href="/exemple-biographie-familiale" className="link">exemples de biographies familiales</Link>. Toutes les étapes
               sont décrites dans <Link href="/faire-ecrire-sa-biographie" className="link">faire écrire sa biographie</Link>.

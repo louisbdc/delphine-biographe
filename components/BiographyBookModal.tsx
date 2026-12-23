@@ -125,7 +125,7 @@ export default function BiographyBookModal({ excerpt, onClose }: Props) {
         type="button"
         onClick={onClose}
         className="fixed top-4 right-4 md:top-6 md:right-6 z-[210] h-12 w-12 rounded-full bg-white text-black shadow-lg hover:bg-cream flex items-center justify-center transition-colors"
-        aria-label="Fermer l'extrait"
+        aria-label="Fermer l’extrait"
       >
         <X aria-hidden="true" className="h-6 w-6" />
       </button>
@@ -147,7 +147,7 @@ export default function BiographyBookModal({ excerpt, onClose }: Props) {
           mobileScrollSupport={true}
           maxShadowOpacity={0.5}
           drawShadow={true}
-          flippingTime={800}
+          flippingTime={window.matchMedia("(prefers-reduced-motion: reduce)").matches ? 1 : 800}
           usePortrait={true}
           startPage={0}
           startZIndex={0}
@@ -185,12 +185,12 @@ export default function BiographyBookModal({ excerpt, onClose }: Props) {
           <BookPage variant="back-cover">
             <div className="text-center">
               <p className="text-lg font-serif italic text-black mb-6">
-                Fin de l&apos;extrait.
+                Fin de l’extrait.
               </p>
               <p className="text-sm text-black/70 leading-relaxed">
                 Chaque biographie est unique,
                 <br />
-                comme la vie qu&apos;elle raconte.
+                comme la vie qu’elle raconte.
               </p>
             </div>
           </BookPage>

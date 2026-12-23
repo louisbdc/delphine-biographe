@@ -9,11 +9,11 @@ import RelatedLinks from "@/components/RelatedLinks";
 
 export const metadata: Metadata = {
   title: { absolute: "Offrir une biographie à ses parents ou grands-parents" },
-  description: "Offrir le livre de leur vie à ses parents ou grands-parents : des entretiens chez eux, un récit qu'ils relisent chapitre par chapitre, un livre pour toute la famille.",
+  description: "Offrir le livre de leur vie à ses parents ou grands-parents : des entretiens chez eux, un récit qu’ils relisent chapitre par chapitre, un livre pour toute la famille.",
   alternates: { canonical: "/offrir-une-biographie" },
   openGraph: {
     title: "Offrir une biographie à ses parents ou grands-parents",
-    description: "Cadeau pour vos aînés, démarche personnelle ou simple envie de ne pas oublier : à qui s'adresse une biographie familiale.",
+    description: "Cadeau pour vos aînés, démarche personnelle ou simple envie de ne pas oublier : à qui s’adresse une biographie familiale.",
     url: "/offrir-une-biographie",
     type: "article",
     images: [{ url: "/delphine_first_page.jpg", width: 1280, height: 879, alt: "Delphine de Lapeyrière, biographe familiale" }],
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Offrir une biographie à ses parents ou grands-parents",
-    description: "À qui s'adresse une biographie familiale ?",
+    description: "À qui s’adresse une biographie familiale ?",
     images: ["/delphine_first_page.jpg"],
   },
 };
@@ -30,41 +30,41 @@ const FAQ_ITEMS: FaqItem[] = [
   {
     question: "Comment offrir une biographie à ses parents ?",
     answer:
-      "Contactez-moi pour un premier échange, gratuit et sans engagement. Je rencontre ensuite votre parent autour d'un café, ou en visio s'il habite loin de Paris, puis nous fixons des entretiens d'une heure, chez lui, à son rythme.",
+      "Contactez-moi pour un premier échange, gratuit et sans engagement. Je rencontre ensuite votre parent autour d’un café, ou en visio s’il habite loin de Paris, puis nous fixons des entretiens d’une heure, chez lui, à son rythme.",
   },
   {
     question: "Combien coûte une biographie offerte ?",
     answer:
-      "Mon tarif est de 55 € de l'heure, réglé séance par séance : environ 4 400 € pour un récit ciblé, 6 600 € à 8 800 € pour une biographie complète, hors impression.",
+      "Mon tarif est de 55 € de l’heure, réglé séance par séance : environ 4 400 € pour un récit ciblé, 6 600 € à 8 800 € pour une biographie complète, hors impression.",
   },
   {
     question: "Mon parent pourra-t-il relire son livre ?",
     answer:
-      "Oui. Après chaque entretien, je lui soumets le texte : il valide, corrige, supprime ou ajoute ce qu'il souhaite. Je ne raconte que ce qu'il a bien voulu me confier.",
+      "Oui. Après chaque entretien, je lui soumets le texte : il valide, corrige, supprime ou ajoute ce qu’il souhaite. Je ne raconte que ce qu’il a bien voulu me confier.",
   },
   {
     question: "Peut-on offrir un exemplaire à chaque membre de la famille ?",
     answer:
-      "Oui. À la fin, vous commandez à l'imprimeur le nombre d'exemplaires que vous souhaitez, pour environ 17 € à 22 € par livre selon le nombre de pages.",
+      "Oui. À la fin, vous commandez à l’imprimeur le nombre d’exemplaires que vous souhaitez, pour environ 17 € à 22 € par livre selon le nombre de pages.",
   },
 ];
 
 const OCCASIONS = [
   {
     title: "Un cadeau à offrir",
-    text: "Vous avez une grand-mère qui aime raconter ses souvenirs, ou un grand-père plutôt silencieux mais vous savez que sa vie a été riche. Offrez-leur de raconter leurs souvenirs et d'en faire un livre.",
+    text: "Vous avez une grand-mère qui aime raconter ses souvenirs, ou un grand-père plutôt silencieux mais vous savez que sa vie a été riche. Offrez-leur de raconter leurs souvenirs et d’en faire un livre.",
     image: "/present_to_offer.jpg",
     alt: "Une femme aux cheveux gris et deux enfants se tiennent la main sur un chemin",
   },
   {
     title: "Un cadeau à se faire",
-    text: "Une période de votre vie vous a particulièrement marqué et vous aimeriez en laisser une trace écrite. Rien n'oblige à raconter toute sa vie : le récit peut s'en tenir à cette période.",
+    text: "Une période de votre vie vous a particulièrement marqué et vous aimeriez en laisser une trace écrite. Rien n’oblige à raconter toute sa vie : le récit peut s’en tenir à cette période.",
     image: "/Gift_to_make_yourself.jpg",
     alt: "Une vague se brise sur une jetée, par gros temps",
   },
   {
     title: "Pour ne pas oublier",
-    text: "Vous avez retrouvé des lettres émouvantes, photographie d'une époque révolue. Que diriez-vous d'en faire un livre en y ajoutant des renseignements, des photos, votre témoignage ?",
+    text: "Vous avez retrouvé des lettres émouvantes, photographie d’une époque révolue. Que diriez-vous d’en faire un livre en y ajoutant des renseignements, des photos, votre témoignage ?",
     image: "/to_not_forget.jpg",
     alt: "Lettres et actes anciens écrits à la plume",
   },
@@ -90,8 +90,8 @@ export default function PourQui() {
               Offrir une biographie à ses parents ou grands-parents
             </h1>
             <p className="lead">
-              Offrir une biographie, c&apos;est offrir à un parent des entretiens chez lui et le livre de sa vie,
-              qu&apos;il relit chapitre par chapitre.
+              Offrir une biographie, c’est offrir à un parent des entretiens chez lui et le livre de sa vie,
+              qu’il relit chapitre par chapitre.
             </p>
           </div>
         </div>
@@ -103,26 +103,26 @@ export default function PourQui() {
           <div>
             <h3 className="h3 mb-2">En parler avant, plutôt que faire la surprise</h3>
             <p>
-              C&apos;est votre parent qui va raconter&nbsp;: il faut qu&apos;il en ait envie. Dites-lui simplement ce que vous
-              aimeriez garder de lui, une époque, une histoire que vous lui avez toujours entendu raconter. S&apos;il hésite,
+              C’est votre parent qui va raconter&nbsp;: il faut qu’il en ait envie. Dites-lui simplement ce que vous
+              aimeriez garder de lui, une époque, une histoire que vous lui avez toujours entendu raconter. S’il hésite,
               proposez-lui une première rencontre, sans rien décider.
             </p>
           </div>
           <div>
             <h3 className="h3 mb-2">Choisir entre toute une vie et une période</h3>
             <p>
-              Une dizaine d&apos;entretiens suffisent pour raconter l&apos;enfance, une guerre ou une rencontre&nbsp;; une vie
+              Une dizaine d’entretiens suffisent pour raconter l’enfance, une guerre ou une rencontre&nbsp;; une vie
               entière en demande quinze à vingt. Lisez ensemble ces{" "}
               <Link href="/exemple-biographie-familiale" className="link">exemples de biographies familiales</Link> pour vous faire une idée.
             </p>
           </div>
           <div>
-            <h3 className="h3 mb-2">S&apos;y prendre plusieurs mois à l&apos;avance</h3>
+            <h3 className="h3 mb-2">S’y prendre plusieurs mois à l’avance</h3>
             <p>
               Pour un anniversaire ou une fête de famille, comptez large&nbsp;: voici{" "}
               <Link href="/conseils/combien-de-temps-ecrire-une-biographie" className="link">combien de temps il faut pour écrire une biographie</Link>.
               Un anniversaire de mariage approche&nbsp;? Voyez les{" "}
-              <Link href="/conseils/cadeau-noces-d-or-parents" className="link">idées de cadeau pour les noces d&apos;or de ses parents</Link>.
+              <Link href="/conseils/cadeau-noces-d-or-parents" className="link">idées de cadeau pour les noces d’or de ses parents</Link>.
             </p>
           </div>
         </div>
@@ -153,12 +153,12 @@ export default function PourQui() {
       <FaqSection title="Offrir une biographie : vos questions" items={FAQ_ITEMS} />
 
       <CallToAction title="Parlons de la personne à qui vous pensez">
-        Racontez-moi qui elle est et ce que vous aimeriez garder d&apos;elle. Je fais ensuite sa connaissance avant de commencer les entretiens.
+        Racontez-moi qui elle est et ce que vous aimeriez garder d’elle. Je fais ensuite sa connaissance avant de commencer les entretiens.
       </CallToAction>
 
       <RelatedLinks
         links={[
-          { href: "/tarif-biographe", label: "Le tarif d'un écrivain biographe" },
+          { href: "/tarif-biographe", label: "Le tarif d’un écrivain biographe" },
           { href: "/conseils/cadeau-grands-parents", label: "Idées de cadeaux pour ses grands-parents" },
           { href: "/pourquoi-ecrire-ses-memoires", label: "Pourquoi écrire ses mémoires" },
           { href: "/avis", label: "Avis des familles sur les livres" },

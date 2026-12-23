@@ -37,17 +37,17 @@ const FAQ_ITEMS: FaqItem[] = [
   {
     question: "Le premier contact est-il payant ?",
     answer:
-      "Non. Le premier échange est gratuit et sans engagement : vous m'expliquez votre projet et je réponds à vos questions.",
+      "Non. Le premier échange est gratuit et sans engagement : vous m’expliquez votre projet et je réponds à vos questions.",
   },
   {
     question: "Comment se passe la première rencontre ?",
     answer:
-      "Après un premier contact téléphonique, si vous habitez Paris ou sa proche banlieue, je vous propose une rencontre informelle autour d'un café. Si vous habitez plus loin, elle se fait en visio.",
+      "Après un premier contact téléphonique, si vous habitez Paris ou sa proche banlieue, je vous propose une rencontre informelle autour d’un café. Si vous habitez plus loin, elle se fait en visio.",
   },
   {
     question: "Puis-je vous contacter pour un parent ?",
     answer:
-      "Oui. Vous pouvez me contacter pour offrir une biographie à un parent ou à un grand-parent : nous en parlons d'abord ensemble, puis je le rencontre.",
+      "Oui. Vous pouvez me contacter pour offrir une biographie à un parent ou à un grand-parent : nous en parlons d’abord ensemble, puis je le rencontre.",
   },
 ];
 

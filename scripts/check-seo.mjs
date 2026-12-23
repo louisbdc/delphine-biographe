@@ -36,6 +36,17 @@ for (const path of paths) {
   const glued = html.replace(/<script[\s\S]*?<\/script>/g, "").match(/[^<>]*<\/(?:a|strong|em|cite|time)>[A-Za-zÀ-ÿ][^<]{0,15}/);
   if (glued) errors.push(`${path} : espace manquante « ${text(glued[0])} »`);
 
+  // Typographie française, dans le texte visible, le title et la description.
+  const visible = html
+    .replace(/<(script|style)\b[\s\S]*?<\/\1>/g, "")
+    .replace(/<!--[\s\S]*?-->/g, "")
+    .replace(/<(?!title|meta name="description")[^>]+>/g, "\n")
+    .replace(/&#x27;/g, "'");
+  const straight = visible.match(/.{0,20}\p{L}'.{0,15}/u);
+  if (straight) errors.push(`${path} : apostrophe droite « ${straight[0].trim()} »`);
+  const breakable = visible.match(/.{0,20}(?:\S [;:!?»]|« )(?=[\s"<]|\S).{0,15}/u);
+  if (breakable) errors.push(`${path} : espace sécable « ${breakable[0].trim()} »`);
+
   const h1s = [...html.matchAll(/<h1[^>]*>([\s\S]*?)<\/h1>/g)].map(([, inner]) => text(inner));
   if (h1s.length !== 1) errors.push(`${path} : ${h1s.length} H1`);
   const values = {

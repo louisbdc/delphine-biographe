@@ -7,7 +7,7 @@ export const metadata: Metadata = {
 };
 
 const LINKS = [
-  { href: "/tarif-biographe", label: "Le tarif d'un écrivain biographe" },
+  { href: "/tarif-biographe", label: "Le tarif d’un écrivain biographe" },
   { href: "/faire-ecrire-sa-biographie", label: "Comment faire écrire sa biographie" },
   { href: "/conseils", label: "Conseils et articles" },
 ];
@@ -18,7 +18,7 @@ export default function NotFound() {
       <Navigation />
       <section className="section">
         <div className="wrap-read">
-          <h1 className="h1 mb-6">Cette page n&apos;existe pas</h1>
+          <h1 className="h1 mb-6">Cette page n’existe pas</h1>
           <p className="text-xl text-navy-light leading-relaxed mb-8">
             Le lien que vous avez suivi est peut-être ancien. Voici les pages les plus consultées&nbsp;:
           </p>

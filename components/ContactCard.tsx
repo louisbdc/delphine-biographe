@@ -40,7 +40,7 @@ export default function ContactCard({ className = "", title = "Prendre rendez-vo
       user_email: fields.user_email,
       user_phone: phone,
       // Le téléphone est aussi écrit dans le message : il arrive même si le modèle EmailJS n'a pas de champ dédié.
-      message: phone ? `Téléphone : ${phone}\n\n${fields.message}` : fields.message,
+      message: phone ? `Téléphone : ${phone}\n\n${fields.message}` : fields.message,
     };
     setStatus("loading");
     emailjs.send(SERVICE_ID, TEMPLATE_ID, params, { publicKey: PUBLIC_KEY }).then(
@@ -66,7 +66,7 @@ export default function ContactCard({ className = "", title = "Prendre rendez-vo
           mais je peux me déplacer plus loin sur demande.
         </p>
         <p className="mb-6">
-          Nous nous parlons au téléphone, puis nous faisons connaissance autour d&apos;un café ou en visio. Vous décidez
+          Nous nous parlons au téléphone, puis nous faisons connaissance autour d’un café ou en visio. Vous décidez
           ensuite, sans engagement.
         </p>
         <div className="flex items-center gap-5">
@@ -127,7 +127,7 @@ export default function ContactCard({ className = "", title = "Prendre rendez-vo
             {status === "success" && <span className="text-ink">Merci, votre demande est bien envoyée. Je vous recontacte rapidement.</span>}
             {status === "error" && (
               <span className="text-[#9B2C2C]">
-                L&apos;envoi n&apos;a pas fonctionné. Appelez-moi au 06 19 42 66 86 ou écrivez à delphine.biographe@gmail.com.
+                L’envoi n’a pas fonctionné. Appelez-moi au 06 19 42 66 86 ou écrivez à delphine.biographe@gmail.com.
               </span>
             )}
           </p>

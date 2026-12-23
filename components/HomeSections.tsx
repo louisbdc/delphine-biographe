@@ -35,7 +35,7 @@ export function Pricing() {
             Il faut compter 55 euros × 8 heures par séance. Chaque séance est réglée en avance.
           </p>
           <a href="/tarif-biographe" className="link">
-            Le tarif d&apos;un écrivain biographe en détail
+            Le tarif d’un écrivain biographe en détail
           </a>
         </div>
         <dl className="rounded-card bg-white px-6 py-3 shadow-card md:px-9">
@@ -64,7 +64,7 @@ export function Reviews() {
     <section id="avis" className="section bg-ink text-[#D9E0E6]">
       <div className="wrap">
         <h2 className="h2 mb-8 !text-cream">
-          Ce qu&apos;en disent les familles
+          Ce qu’en disent les familles
         </h2>
         <div className="grid gap-8 md:grid-cols-3">
           {REVIEWS.map((review, index) => (

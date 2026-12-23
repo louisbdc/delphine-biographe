@@ -16,7 +16,7 @@ export default function Introduction() {
           <h2 className="h2">Écrire le livre de votre vie</h2>
           <p>
             Je propose de vous prêter mon oreille pour écouter vos souvenirs remonter doucement à la surface. Et avant
-            que le vent ne les emporte, je les mettrai en mots. Je m&apos;adapterai à votre style afin que les lecteurs
+            que le vent ne les emporte, je les mettrai en mots. Je m’adapterai à votre style afin que les lecteurs
             entendent votre voix sous ma plume caméléon.
           </p>
           <p>

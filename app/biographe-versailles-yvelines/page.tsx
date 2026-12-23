@@ -9,32 +9,32 @@ import RelatedLinks from "@/components/RelatedLinks";
 export const metadata: Metadata = {
   title: { absolute: "Biographe à Versailles et dans les Yvelines, chez vous" },
   description:
-    "Biographe familiale basée dans les Yvelines, près de Versailles : entretiens chez vous, relecture de chaque chapitre, livre imprimé. 55 € de l'heure.",
+    "Biographe familiale basée dans les Yvelines, près de Versailles : entretiens chez vous, relecture de chaque chapitre, livre imprimé. 55 € de l’heure.",
   alternates: { canonical: "/biographe-versailles-yvelines" },
   openGraph: {
     title: "Biographe à Versailles et dans les Yvelines",
-    description: "Des entretiens chez vous, un livre écrit avec votre voix. Premier rendez-vous autour d'un café.",
+    description: "Des entretiens chez vous, un livre écrit avec votre voix. Premier rendez-vous autour d’un café.",
     url: "/biographe-versailles-yvelines",
     type: "website",
-    images: [{ url: "/first_contact2.jpg", width: 2000, height: 1333, alt: "Premier rendez-vous autour d'un café" }],
+    images: [{ url: "/first_contact2.jpg", width: 2000, height: 1333, alt: "Premier rendez-vous autour d’un café" }],
   },
 };
 
 const FAQ_ITEMS: FaqItem[] = [
   {
-    question: "Vous déplacez-vous à domicile dans les Yvelines ?",
+    question: "Vous déplacez-vous à domicile dans les Yvelines ?",
     answer:
-      "Oui. Les entretiens ont lieu chez vous, à Versailles, dans les Yvelines, à Paris et dans les Hauts-de-Seine. C'est la formule que je privilégie.",
+      "Oui. Les entretiens ont lieu chez vous, à Versailles, dans les Yvelines, à Paris et dans les Hauts-de-Seine. C’est la formule que je privilégie.",
   },
   {
-    question: "Et si mon parent habite loin de Versailles ?",
+    question: "Et si mon parent habite loin de Versailles ?",
     answer:
-      "Je me déplace ailleurs en France sur demande. Nous pouvons aussi alterner rencontres et séances en visio ; la première rencontre se fait alors en visio.",
+      "Je me déplace ailleurs en France sur demande. Nous pouvons aussi alterner rencontres et séances en visio ; la première rencontre se fait alors en visio.",
   },
   {
-    question: "Combien coûte une biographe à Versailles ?",
+    question: "Combien coûte une biographe à Versailles ?",
     answer:
-      "Mon tarif est de 55 € de l'heure, soit 440 € la séance (1 heure d'entretien et 7 heures d'écriture). Chaque séance est réglée en avance. Comptez environ 4 400 € pour un récit ciblé et de 6 600 € à 8 800 € pour une biographie complète, impression en plus.",
+      "Mon tarif est de 55 € de l’heure, soit 440 € la séance (1 heure d’entretien et 7 heures d’écriture). Chaque séance est réglée en avance. Comptez environ 4 400 € pour un récit ciblé et de 6 600 € à 8 800 € pour une biographie complète, impression en plus.",
   },
 ];
 
@@ -57,7 +57,7 @@ export default function BiographeVersaillesYvelines() {
           </h1>
           <p className="lead">
             Je suis biographe familiale, installée dans les Yvelines, près de Versailles. Je viens chez vous, ou chez
-            votre parent, recueillir ses souvenirs au fil d&apos;entretiens d&apos;une heure, puis j&apos;en fais un livre
+            votre parent, recueillir ses souvenirs au fil d’entretiens d’une heure, puis j’en fais un livre
             écrit avec sa voix.
           </p>
           <div className="mt-10">
@@ -71,7 +71,7 @@ export default function BiographeVersaillesYvelines() {
           <div>
             <h2 className="h2 mb-6">Où se passent les entretiens&nbsp;?</h2>
             <p>
-              Chez vous, de préférence&nbsp;: à Versailles, au Chesnay-Rocquencourt, à Saint-Cyr-l&apos;École, à
+              Chez vous, de préférence&nbsp;: à Versailles, au Chesnay-Rocquencourt, à Saint-Cyr-l’École, à
               Saint-Germain-en-Laye et partout dans les Yvelines. Je suis aussi{" "}
               <a href="/biographe-paris" className="link">biographe à Paris et dans les Hauts-de-Seine</a>. Si vous préférez, nous pouvons nous retrouver dans un café, ou travailler en visio.
             </p>
@@ -82,10 +82,10 @@ export default function BiographeVersaillesYvelines() {
           </div>
 
           <div>
-            <h2 className="h2 mb-6">Un premier rendez-vous autour d&apos;un café</h2>
+            <h2 className="h2 mb-6">Un premier rendez-vous autour d’un café</h2>
             <p>
               Après un premier contact téléphonique, si vous habitez Paris ou sa proche banlieue, je vous propose une
-              rencontre informelle autour d&apos;un café. Nous faisons connaissance, je réponds à vos questions et, si
+              rencontre informelle autour d’un café. Nous faisons connaissance, je réponds à vos questions et, si
               vous souhaitez vous lancer, nous prenons rendez-vous pour le premier entretien.
             </p>
           </div>
@@ -93,7 +93,7 @@ export default function BiographeVersaillesYvelines() {
           <div>
             <h2 className="h2 mb-6">Comment se déroule la biographie</h2>
             <p>
-              Un entretien dure une heure. Après chaque entretien, j&apos;ai sept heures de travail d&apos;écriture, puis
+              Un entretien dure une heure. Après chaque entretien, j’ai sept heures de travail d’écriture, puis
               je vous soumets le texte&nbsp;: vous validez, corrigez, supprimez ou ajoutez ce que vous voulez. Une
               biographie complète demande de quinze à vingt entretiens, un récit ciblé une dizaine.
             </p>
@@ -108,7 +108,7 @@ export default function BiographeVersaillesYvelines() {
             <p>
               Il faut compter 55 euros × 8 heures par séance. Chaque séance est réglée en avance. Un récit ciblé revient
               à environ 4 400 €, une biographie complète à 6 600 € – 8 800 €, impression en plus. Le détail&nbsp;:{" "}
-              <a href="/tarif-biographe" className="link">tarif d&apos;un écrivain biographe</a>.
+              <a href="/tarif-biographe" className="link">tarif d’un écrivain biographe</a>.
             </p>
           </div>
         </div>
@@ -127,7 +127,7 @@ export default function BiographeVersaillesYvelines() {
           { href: "/avis", label: "Avis sur mon travail de biographe" },
           { href: "/exemple-biographie-familiale", label: "Exemples de biographies familiales" },
           { href: "/conseils/choisir-son-biographe", label: "Comment choisir son biographe" },
-          { href: "/conseils/cadeau-noces-d-or-parents", label: "Cadeau de noces d'or pour ses parents" },
+          { href: "/conseils/cadeau-noces-d-or-parents", label: "Cadeau de noces d’or pour ses parents" },
         ]}
       />
     </>

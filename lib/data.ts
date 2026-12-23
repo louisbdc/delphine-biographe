@@ -9,21 +9,21 @@ export type Testimonial = {
 export const testimonials: Testimonial[] = [
   {
     id: 1,
-    text: "Delphine a réussi la grande performance de me faire parler en réveillant mes souvenirs, moi qui ai la réputation d'être un taiseux. Mais au fil des nombreux rendez-vous suivis de longues heures de mise en forme d'un récit parfois décousu, elle a fait travailler ma mémoire, a souvent ouvert ma carapace et même a fait surgir mes émotions. Au final elle a ouvert mon cœur. Et pour tout cela, je lui en suis profondément reconnaissant.",
+    text: "Delphine a réussi la grande performance de me faire parler en réveillant mes souvenirs, moi qui ai la réputation d’être un taiseux. Mais au fil des nombreux rendez-vous suivis de longues heures de mise en forme d’un récit parfois décousu, elle a fait travailler ma mémoire, a souvent ouvert ma carapace et même a fait surgir mes émotions. Au final elle a ouvert mon cœur. Et pour tout cela, je lui en suis profondément reconnaissant.",
     author: "A.M.",
-    excerpt: "Delphine a réussi la grande performance de me faire parler […], moi qui ai la réputation d'être un taiseux.",
+    excerpt: "Delphine a réussi la grande performance de me faire parler […], moi qui ai la réputation d’être un taiseux.",
   },
   {
     id: 2,
-    text: "Je vous félicite pour votre si belle plume ! J'ai dévoré votre livre. Votre écriture est si fluide et vous rendez les situations extrêmement vivantes. Par ailleurs, j'ai appris beaucoup de choses sur l'enfance de mon frère et de la vie de mes parents…",
+    text: "Je vous félicite pour votre si belle plume ! J’ai dévoré votre livre. Votre écriture est si fluide et vous rendez les situations extrêmement vivantes. Par ailleurs, j’ai appris beaucoup de choses sur l’enfance de mon frère et de la vie de mes parents…",
     author: "V., sœur du biographé",
-    excerpt: "J'ai dévoré votre livre. Votre écriture est si fluide et vous rendez les situations extrêmement vivantes. […]",
+    excerpt: "J’ai dévoré votre livre. Votre écriture est si fluide et vous rendez les situations extrêmement vivantes. […]",
   },
   {
     id: 3,
-    text: "Je suis passionnée par le livre sur la vie de mon beau-frère. J'ai appris plein de choses sur sa petite enfance, son enfance et son adolescence et sa passion pour l'armée… Chaque soir, j'ai hâte de retrouver mon gros livre dans ma chambre. Vous avez vraiment un don exceptionnel pour faire ressurgir les souvenirs.",
+    text: "Je suis passionnée par le livre sur la vie de mon beau-frère. J’ai appris plein de choses sur sa petite enfance, son enfance et son adolescence et sa passion pour l’armée… Chaque soir, j’ai hâte de retrouver mon gros livre dans ma chambre. Vous avez vraiment un don exceptionnel pour faire ressurgir les souvenirs.",
     author: "M.D., belle-sœur du biographé",
-    excerpt: "[…] Chaque soir, j'ai hâte de retrouver mon gros livre dans ma chambre. Vous avez vraiment un don exceptionnel pour faire ressurgir les souvenirs.",
+    excerpt: "[…] Chaque soir, j’ai hâte de retrouver mon gros livre dans ma chambre. Vous avez vraiment un don exceptionnel pour faire ressurgir les souvenirs.",
   },
   {
     id: 4,
