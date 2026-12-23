@@ -1,5 +1,6 @@
 import Navigation from "@/components/Navigation";
 import { Metadata } from "next";
+import CallToAction from "@/components/CallToAction";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import { featuredTestimonial, otherTestimonials } from "@/lib/data";
 import RelatedLinks from "@/components/RelatedLinks";
@@ -59,19 +60,11 @@ export default function Avis() {
         </div>
       </section>
 
-      <section className="section bg-cream-dark text-navy-light">
-        <div className="wrap-read">
-          <h2 className="h2 mb-6">Et si c&apos;était votre histoire&nbsp;?</h2>
-          <p className="text-lg mb-10">Le premier échange est gratuit et sans engagement.</p>
-          <a
-            href="/contact"
-            className="btn-primary"
-          >
-            Me contacter
-          </a>
-        </div>
-      </section>
-          <RelatedLinks
+      <CallToAction title="Et si c'était votre histoire ?">
+        Appelez-moi pour me dire qui vous êtes et ce que vous aimeriez raconter. Le premier échange est gratuit.
+      </CallToAction>
+
+      <RelatedLinks
         links={[
           { href: "/exemple-biographie-familiale", label: "Exemples de biographies familiales" },
           { href: "/qui-suis-je", label: "Le parcours de Delphine de Lapeyrière" },

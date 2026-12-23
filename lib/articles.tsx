@@ -14,6 +14,7 @@ export interface Article {
   imageAlt: string;
   intro: string; // réponse directe, première phrase lue par Google et les IA
   content: ReactNode;
+  callToAction: string; // phrase au-dessus du bouton, différente d'un article à l'autre
   related: { href: string; label: string }[];
 }
 
@@ -135,6 +136,7 @@ export const articles: Article[] = [
         </p>
       </>
     ),
+    callToAction: "Vous préférez que quelqu'un d'autre pose les questions ?",
     related: [
       { href: "/conseils/ecrire-l-histoire-de-sa-famille", label: "Écrire l'histoire de sa famille" },
       { href: "/offrir-une-biographie", label: "Offrir une biographie à ses parents ou grands-parents" },
@@ -198,6 +200,7 @@ export const articles: Article[] = [
         </p>
       </>
     ),
+    callToAction: "Vous racontez, j'écris : en parler ne vous engage à rien.",
     related: [
       { href: "/faire-ecrire-sa-biographie", label: "Faire écrire sa biographie, étape par étape" },
       { href: "/tarif-biographe", label: "Le tarif d'un écrivain biographe" },
@@ -250,6 +253,7 @@ export const articles: Article[] = [
         </p>
       </>
     ),
+    callToAction: "Et si vous leur offriez le livre de leur vie ?",
     related: [
       { href: "/offrir-une-biographie", label: "Offrir une biographie à ses parents ou grands-parents" },
       { href: "/conseils/cadeau-noces-d-or-parents", label: "Cadeau de noces d'or pour ses parents" },
@@ -331,6 +335,7 @@ export const articles: Article[] = [
         </p>
       </>
     ),
+    callToAction: "Vous avez les souvenirs, mais pas l'envie d'écrire ?",
     related: [
       { href: "/pourquoi-ecrire-ses-memoires", label: "Pourquoi écrire ses mémoires" },
       { href: "/conseils/ecrire-l-histoire-de-sa-famille", label: "Écrire l'histoire de sa famille" },
@@ -384,6 +389,7 @@ export const articles: Article[] = [
         </p>
       </>
     ),
+    callToAction: "Vous hésitez encore ? Décrivez-moi votre projet.",
     related: [
       { href: "/conseils/choisir-son-biographe", label: "Comment choisir son biographe" },
       { href: "/tarif-biographe", label: "Le tarif d'un écrivain biographe" },
@@ -436,6 +442,7 @@ export const articles: Article[] = [
         </p>
       </>
     ),
+    callToAction: "Quel récit vous ressemble ? Cherchons-le ensemble.",
     related: [
       { href: "/exemple-biographie-familiale", label: "Exemples de biographies familiales" },
       { href: "/conseils/comment-ecrire-ses-memoires", label: "Comment écrire ses mémoires" },
@@ -484,6 +491,7 @@ export const articles: Article[] = [
         </p>
       </>
     ),
+    callToAction: "Une date en tête ? Voyons si le livre peut être prêt.",
     related: [
       { href: "/faire-ecrire-sa-biographie", label: "Faire écrire sa biographie, étape par étape" },
       { href: "/tarif-biographe", label: "Le tarif d'un écrivain biographe" },
@@ -531,6 +539,7 @@ export const articles: Article[] = [
         </p>
       </>
     ),
+    callToAction: "Avant l'impression, il y a un récit à écrire.",
     related: [
       { href: "/tarif-biographe", label: "Le tarif d'un écrivain biographe" },
       { href: "/conseils/combien-de-temps-ecrire-une-biographie", label: "Combien de temps pour écrire une biographie" },
@@ -587,6 +596,7 @@ export const articles: Article[] = [
         </ul>
       </>
     ),
+    callToAction: "Posez-moi vos questions, de vive voix.",
     related: [
       { href: "/exemple-biographie-familiale", label: "Exemples de biographies familiales" },
       { href: "/avis", label: "Avis sur mon travail de biographe" },
@@ -656,6 +666,7 @@ export const articles: Article[] = [
         </p>
       </>
     ),
+    callToAction: "Racontez-moi l'histoire de vos parents.",
     related: [
       { href: "/offrir-une-biographie", label: "Offrir une biographie à ses parents" },
       { href: "/conseils/cadeau-grands-parents", label: "10 idées de cadeaux pour ses grands-parents" },
@@ -731,6 +742,7 @@ export const articles: Article[] = [
         </p>
       </>
     ),
+    callToAction: "Par qui commencer dans votre famille ? Parlons-en.",
     related: [
       { href: "/pourquoi-ecrire-ses-memoires", label: "Pourquoi écrire ses mémoires" },
       { href: "/exemple-biographie-familiale", label: "Exemples de biographies familiales" },

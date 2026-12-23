@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Navigation from "@/components/Navigation";
 import { Metadata } from "next";
+import CallToAction from "@/components/CallToAction";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import FaqSection, { type FaqItem } from "@/components/FaqSection";
 import RelatedLinks from "@/components/RelatedLinks";
@@ -237,33 +238,11 @@ export default function Combien() {
 
       <FaqSection title="Questions sur les tarifs" items={FAQ_ITEMS} />
 
-      {/* CTA Final : Sobre et Direct */}
-      <section className="section bg-cream-dark">
+      <CallToAction title="Une question sur votre budget ?">
+        Dites-moi ce que vous aimeriez raconter, je vous dirai combien de séances prévoir. Vous prenez ensuite le temps d&apos;y réfléchir.
+      </CallToAction>
 
-        <div className="wrap-read">
-          <h2 className="h2 mb-6">
-            Une question sur votre budget&nbsp;?
-          </h2>
-          <p className="text-xl mb-10">
-            Dites-moi ce que vous aimeriez raconter, je vous dirai combien de séances prévoir. Le premier contact est gratuit et sans engagement.
-          </p>
-          <div className="flex flex-col sm:flex-row gap-4">
-            <Link
-              href="/contact"
-              className="btn-primary"
-            >
-              Me contacter
-            </Link>
-            <a
-              href="tel:+33619426686"
-              className="px-8 py-4 rounded-full text-ink font-medium hover:bg-white transition-all duration-300"
-            >
-              06 19 42 66 86
-            </a>
-          </div>
-        </div>
-      </section>
-          <RelatedLinks
+      <RelatedLinks
         links={[
           { href: "/faire-ecrire-sa-biographie", label: "Faire écrire sa biographie : les étapes" },
           { href: "/offrir-une-biographie", label: "Offrir une biographie à ses parents" },

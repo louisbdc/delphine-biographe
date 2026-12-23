@@ -18,8 +18,8 @@ const ROUTES: RouteConfig[] = [
     { path: "/exemple-biographie-familiale", priority: 0.9, changeFrequency: "monthly", lastModified: "2026-12-23" },
     { path: "/biographe-versailles-yvelines", priority: 0.8, changeFrequency: "monthly", lastModified: "2026-12-23" },
     { path: "/biographe-paris", priority: 0.8, changeFrequency: "monthly", lastModified: "2026-12-23" },
-    { path: "/avis", priority: 0.7, changeFrequency: "monthly", lastModified: "2026-12-17" },
-    { path: "/contact", priority: 0.7, changeFrequency: "yearly", lastModified: "2026-12-17" },
+    { path: "/avis", priority: 0.7, changeFrequency: "monthly", lastModified: "2026-12-23" },
+    { path: "/contact", priority: 0.7, changeFrequency: "yearly", lastModified: "2026-12-23" },
     { path: "/conseils", priority: 0.6, changeFrequency: "weekly", lastModified: "2026-12-23" },
 ];
 
