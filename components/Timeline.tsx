@@ -29,9 +29,9 @@ function toParagraphs(text: string): string[] {
 
 export default function Timeline({ items }: TimelineProps) {
   return (
-    <ol className="mx-auto mt-10 max-w-3xl space-y-16">
+    <ol className="space-y-16">
       {items.map((step, index) => (
-        <li key={step.title} className="border-l-2 border-line pl-6 md:pl-10">
+        <li key={step.title}>
           <p className="text-lg font-semibold text-navy-light">
             Étape {index + 1}&nbsp;: {step.title}
           </p>
@@ -52,7 +52,7 @@ export default function Timeline({ items }: TimelineProps) {
               width={step.width || 800}
               height={step.height || 600}
               sizes="(min-width: 768px) 720px, 100vw"
-              className="mt-6 h-64 md:h-80 w-full rounded-2xl object-cover shadow-md"
+              className="mt-6 h-64 md:h-80 w-full rounded-card object-cover shadow-card"
             />
           ) : null}
         </li>

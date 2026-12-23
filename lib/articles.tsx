@@ -212,7 +212,7 @@ export const articles: Article[] = [
       "Un cadeau original pour sa grand-mère ou son grand-père qui a déjà tout : 10 idées personnalisées autour de leurs souvenirs, de l'album photo à la biographie.",
     datePublished: "2026-12-16",
     image: "/present_to_offer.jpg",
-    imageAlt: "Cadeau emballé posé sur une table",
+    imageAlt: "Une femme aux cheveux gris et deux enfants se tiennent la main sur un chemin",
     intro:
       "Le plus beau cadeau pour des grands-parents qui ont déjà tout, c'est souvent du temps et de l'attention portée à leur histoire : un album photo commenté avec eux, le recueil de leurs recettes, l'enregistrement de leurs souvenirs, ou le livre de leur vie. Voici dix idées, des plus simples aux plus ambitieuses.",
     content: (
@@ -498,7 +498,7 @@ export const articles: Article[] = [
       "Comment imprimer sa biographie ou un livre de famille : bon à tirer, choix des photos, prix d'impression par livre et nombre d'exemplaires.",
     datePublished: "2026-12-17",
     image: "/present_to_offer.jpg",
-    imageAlt: "Livre de biographie offert en cadeau",
+    imageAlt: "Une femme aux cheveux gris et deux enfants se tiennent la main sur un chemin",
     intro:
       "Imprimer sa biographie coûte environ 17 € par livre de 90 pages et 22 € par livre de 460 pages, selon le nombre de pages, de photos et la qualité du papier. L'impression est réglée directement à l'imprimeur, après validation d'un bon à tirer.",
     content: (
@@ -603,7 +603,7 @@ export const articles: Article[] = [
       "Quel cadeau offrir à ses parents pour leurs noces d'or ou de diamant ? 8 idées autour de leur histoire, à préparer en famille, et les questions à leur poser.",
     datePublished: "2026-12-23",
     image: "/present_to_offer.jpg",
-    imageAlt: "Paquet cadeau posé sur une table",
+    imageAlt: "Une femme aux cheveux gris et deux enfants se tiennent la main sur un chemin",
     intro:
       "Pour des noces d'or, le cadeau qui touche le plus est souvent celui qui raconte le couple : un album commenté, des lettres de leurs enfants, un retour sur les lieux de leur rencontre ou le livre de leur histoire. Voici huit idées à préparer à plusieurs, pour 50 ans de mariage comme pour 60.",
     content: (

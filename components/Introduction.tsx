@@ -1,21 +1,20 @@
 import Image from "next/image";
 
-const linkClass = "text-navy-dark underline underline-offset-4 hover:text-ink";
 
 export default function Introduction() {
   return (
-    <section className="pb-[72px] md:pb-28">
-      <div className="mx-auto grid max-w-[1160px] items-center gap-10 px-5 md:grid-cols-[1.05fr_1fr] md:gap-[72px] md:px-8">
+    <section className="section">
+      <div className="wrap grid items-center gap-10 md:grid-cols-[1.05fr_1fr] md:gap-[72px]">
         <Image
           src="/delphine_first_page.jpg"
           alt="Portrait de Delphine de Lapeyrière, biographe familiale"
           width={800}
           height={600}
           sizes="(min-width: 768px) 45vw, 100vw"
-          className="aspect-[4/3] w-full rounded-[20px] object-cover"
+          className="aspect-[4/3] w-full rounded-card object-cover"
         />
         <div className="space-y-5">
-          <h2 className="mb-7 font-serif text-[34px] font-medium leading-[1.12] text-ink md:text-[44px]">
+          <h2 className="mb-7 h2">
             Écrire le livre de votre vie
           </h2>
           <p>
@@ -29,17 +28,17 @@ export default function Introduction() {
           <p>
             Vous êtes parents, peut-être même déjà grands-parents&nbsp;: ce sera un beau témoignage que vous offrirez à
             votre famille. Vous souhaitez plutôt offrir ce livre à un parent ou à un grand-parent&nbsp;?{" "}
-            <a href="/offrir-une-biographie" className={linkClass}>
+            <a href="/offrir-une-biographie" className="link">
               Offrir une biographie
             </a>
           </p>
           <p>
-            <a href="/qui-suis-je" className={linkClass}>
+            <a href="/qui-suis-je" className="link">
               Mon parcours de biographe
             </a>
           </p>
           <p>
-            <a href="/exemple-biographie-familiale" className={linkClass}>
+            <a href="/exemple-biographie-familiale" className="link">
               Lire des exemples de biographies familiales
             </a>
           </p>

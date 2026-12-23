@@ -12,16 +12,16 @@ export default function MentionsLegales() {
   return (
     <>
       <Navigation />
-      <main className="min-h-screen bg-cream py-12 px-4">
-        <div className="container mx-auto max-w-4xl">
-          <h1 className="text-4xl md:text-5xl font-serif font-medium text-ink mb-8">
+      <div className="section-intro">
+        <div className="wrap-read">
+          <h1 className="h1 mb-8">
             Mentions Légales
           </h1>
 
-          <div className="bg-white rounded-2xl shadow-lg p-8 md:p-12 space-y-8 text-base-lg">
+          <div className="bg-white rounded-card shadow-card p-8 md:p-12 space-y-8 text-base-lg">
             {/* Éditeur du site */}
             <section>
-              <h2 className="text-2xl font-serif font-medium text-ink mb-4">
+              <h2 className="h3 mb-4">
                 1. Éditeur du site
               </h2>
               <div className="space-y-2 text-navy-light">
@@ -57,7 +57,7 @@ export default function MentionsLegales() {
 
             {/* Hébergement */}
             <section>
-              <h2 className="text-2xl font-serif font-medium text-ink mb-4">
+              <h2 className="h3 mb-4">
                 2. Hébergement
               </h2>
               <p className="text-navy-light">
@@ -69,7 +69,7 @@ export default function MentionsLegales() {
 
             {/* Propriété intellectuelle */}
             <section>
-              <h2 className="text-2xl font-serif font-medium text-ink mb-4">
+              <h2 className="h3 mb-4">
                 3. Propriété intellectuelle
               </h2>
               <p className="text-navy-light mb-4">
@@ -88,7 +88,7 @@ export default function MentionsLegales() {
 
             {/* Protection des données personnelles */}
             <section>
-              <h2 className="text-2xl font-serif font-medium text-ink mb-4">
+              <h2 className="h3 mb-4">
                 4. Protection des données personnelles
               </h2>
               <p className="text-navy-light mb-4">
@@ -117,7 +117,7 @@ export default function MentionsLegales() {
 
             {/* Cookies */}
             <section>
-              <h2 className="text-2xl font-serif font-medium text-ink mb-4">
+              <h2 className="h3 mb-4">
                 5. Cookies
               </h2>
               <p className="text-navy-light">
@@ -129,7 +129,7 @@ export default function MentionsLegales() {
 
             {/* Responsabilité */}
             <section>
-              <h2 className="text-2xl font-serif font-medium text-ink mb-4">
+              <h2 className="h3 mb-4">
                 6. Responsabilité
               </h2>
               <p className="text-navy-light mb-4">
@@ -150,7 +150,7 @@ export default function MentionsLegales() {
 
             {/* Droit applicable */}
             <section>
-              <h2 className="text-2xl font-serif font-medium text-ink mb-4">
+              <h2 className="h3 mb-4">
                 7. Droit applicable
               </h2>
               <p className="text-navy-light">
@@ -162,7 +162,7 @@ export default function MentionsLegales() {
             </section>
 
             {/* Contact */}
-            <section className="pt-6 border-t border-line">
+            <section className="pt-6">
               <p className="text-navy-light">
                 Pour toute question concernant ces mentions légales, vous pouvez
                 nous contacter à l&apos;adresse :{" "}
@@ -176,7 +176,7 @@ export default function MentionsLegales() {
             </section>
           </div>
         </div>
-      </main>
+      </div>
     </>
   );
 }

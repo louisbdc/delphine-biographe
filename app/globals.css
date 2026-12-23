@@ -15,23 +15,31 @@
 /* Bouton principal unique du site (texte blanc ≥ 5:1 sur sarcelle) */
 @layer components {
   .btn-primary {
-    @apply inline-flex min-h-14 items-center justify-center px-10 py-4 text-xl font-bold rounded-full bg-navy text-white shadow-md hover:bg-navy-dark transition-colors;
+    @apply inline-flex min-h-14 items-center justify-center px-10 py-4 text-xl font-bold rounded-full bg-navy text-white shadow-card hover:bg-navy-dark transition-colors;
   }
+
+  /* Deux largeurs, même bord gauche : page (wrap) et lecture (wrap-read). */
+  .wrap, .wrap-read { @apply mx-auto w-full max-w-[1160px] px-5 md:px-8; }
+  .wrap-read > * { max-width: 720px; }
+
+  /* Espacements verticaux. Deux sections sur le fond de page ne cumulent pas leurs marges. */
+  .section { @apply py-14 md:py-20; }
+  .section-intro { @apply pb-10 pt-10 md:pb-14 md:pt-16; }
+  .section-intro + .section:not([class*="bg-"]),
+  .section:not([class*="bg-"]) + .section:not([class*="bg-"]) { padding-top: 0; }
+
+  /* Échelle de titres, en rem pour suivre le réglage de taille du texte. */
+  .h1 { @apply font-serif text-[2.3rem] font-medium leading-[1.08] tracking-[-0.01em] text-ink md:text-[3.4rem]; }
+  .lead { @apply text-xl leading-relaxed text-ink; }
+  .h2 { @apply font-serif text-[1.9rem] font-medium leading-[1.14] text-ink md:text-[2.4rem]; }
+  .h3 { @apply font-serif text-[1.4rem] font-medium leading-tight text-ink; }
+
+  .link { @apply text-navy-dark underline underline-offset-4 hover:text-ink; }
 }
 
 body {
   background-color: rgb(var(--color-cream));
   color: rgb(var(--color-navy-light));
-}
-
-/* Smooth fade-in animation */
-.fade-in {
-  animation: fadeIn 1.2s ease-in-out;
-}
-
-@keyframes fadeIn {
-  from { opacity: 0; transform: translateY(10px); }
-  to { opacity: 1; transform: translateY(0); }
 }
 
 /* Focus visible au clavier uniquement */

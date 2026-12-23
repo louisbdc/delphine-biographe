@@ -1,12 +1,10 @@
 import Image from "next/image";
 
-const h2Class = "font-serif text-[34px] font-medium leading-[1.12] text-ink md:text-[44px]";
-const linkClass = "text-navy-dark underline underline-offset-4 hover:text-ink";
 
 export function FeaturedQuote() {
   return (
-    <section className="py-[72px] md:py-[104px]">
-      <figure className="mx-auto max-w-[880px] px-5 md:px-8">
+    <section className="section">
+      <figure className="wrap">
         <blockquote className="font-serif text-[25px] leading-[1.4] text-ink md:text-[31px]">
           «&nbsp;Delphine a réussi la grande performance de me faire parler en réveillant mes souvenirs, moi qui ai
           la réputation d&apos;être un taiseux. […] Au final elle a ouvert mon cœur.&nbsp;»
@@ -46,10 +44,10 @@ const STEPS = [
 
 export function Steps() {
   return (
-    <section className="bg-cream-dark py-[72px] md:py-[104px]">
-      <div className="mx-auto max-w-[1160px] px-5 md:px-8">
-        <h2 className={h2Class}>Comment se passe une biographie</h2>
-        <p className="mb-14 mt-4 max-w-[680px]">Du premier café au livre imprimé, en quatre temps.</p>
+    <section className="bg-cream-dark section">
+      <div className="wrap">
+        <h2 className="h2">Comment se passe une biographie</h2>
+        <p className="mb-10 mt-4">Du premier café au livre imprimé, en quatre temps.</p>
         <ol className="grid gap-10 sm:grid-cols-2 lg:grid-cols-4 lg:gap-8">
           {STEPS.map((step) => (
             <li key={step.title}>
@@ -59,7 +57,7 @@ export function Steps() {
                 width={600}
                 height={450}
                 sizes="(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw"
-                className="aspect-[4/3] w-full rounded-[14px] object-cover"
+                className="aspect-[4/3] w-full rounded-card object-cover"
               />
               <h3 className="mb-2 mt-5 font-serif text-2xl font-semibold leading-tight text-ink">{step.title}</h3>
               <p className="text-lg">{step.text}</p>
@@ -67,7 +65,7 @@ export function Steps() {
           ))}
         </ol>
         <p className="mt-12">
-          <a href="/faire-ecrire-sa-biographie" className={linkClass}>
+          <a href="/faire-ecrire-sa-biographie" className="link">
             Voir les étapes en détail
           </a>
         </p>
@@ -85,10 +83,10 @@ const PRICES = [
 
 export function Pricing() {
   return (
-    <section className="py-[72px] md:py-28">
-      <div className="mx-auto grid max-w-[1160px] items-start gap-10 px-5 md:grid-cols-[1.05fr_1fr] md:gap-[72px] md:px-8">
+    <section className="section">
+      <div className="wrap grid items-start gap-10 md:grid-cols-[1.05fr_1fr] md:gap-[72px]">
         <div>
-          <h2 className={`${h2Class} mb-6`}>Tarif</h2>
+          <h2 className="h2 mb-6">Tarif</h2>
           <p className="mb-5 text-xl text-ink">
             Il faut compter 55 euros × 8 heures par séance. Chaque séance est réglée en avance.
           </p>
@@ -96,7 +94,7 @@ export function Pricing() {
             Une séance, c&apos;est une heure d&apos;entretien et sept heures d&apos;écriture. L&apos;impression est réglée
             directement à l&apos;imprimeur, à la fin.
           </p>
-          <a href="/tarif-biographe" className={linkClass}>
+          <a href="/tarif-biographe" className="link">
             Le tarif d&apos;un écrivain biographe en détail
           </a>
           <div className="mt-10">
@@ -105,7 +103,7 @@ export function Pricing() {
             </a>
           </div>
         </div>
-        <dl className="rounded-[20px] bg-white px-6 py-3 shadow-lg md:px-9">
+        <dl className="rounded-card bg-white px-6 py-3 shadow-card md:px-9">
           {PRICES.map((row, index) => (
             <div
               key={row.label}
@@ -141,9 +139,9 @@ const REVIEWS = [
 
 export function Reviews() {
   return (
-    <section id="avis" className="bg-ink py-[72px] text-[#D9E0E6] md:py-[104px]">
-      <div className="mx-auto max-w-[1160px] px-5 md:px-8">
-        <h2 className="mb-14 font-serif text-[34px] font-medium leading-[1.12] text-cream md:text-[44px]">
+    <section id="avis" className="section bg-ink text-[#D9E0E6]">
+      <div className="wrap">
+        <h2 className="h2 mb-10 !text-cream">
           Ce qu&apos;en disent les familles
         </h2>
         <div className="grid gap-10 md:grid-cols-3">
