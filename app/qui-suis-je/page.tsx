@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     description: "Femme de marin devenue biographe familiale après une formation chez Anne-Sylvie Pinel. Mon parcours, ma passion pour l’écoute et l’écriture.",
     url: "/qui-suis-je",
     type: "article",
-    images: [{ url: "/Delphine.jpg", width: 1280, height: 1085, alt: "Portrait de Delphine de Lapeyrière" }],
+    images: [{ url: "/partage/qui-suis-je.jpg", width: 1200, height: 630, alt: "Portrait de Delphine de Lapeyrière" }],
   },
   twitter: {
     card: "summary_large_image",
     title: "Qui suis-je ? Le parcours de Delphine, biographe",
     description: "Femme de marin devenue biographe familiale. Mon parcours, ma passion pour l’écoute et l’écriture.",
-    images: ["/Delphine.jpg"],
+    images: ["/partage/qui-suis-je.jpg"],
   },
 };
 

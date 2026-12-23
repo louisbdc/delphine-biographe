@@ -14,13 +14,13 @@ export const metadata: Metadata = {
     description: "Le sens profond d’écrire le récit de votre vie : transmettre son histoire, mettre des mots sur une épreuve, ne pas oublier.",
     url: "/pourquoi-ecrire-ses-memoires",
     type: "article",
-    images: [{ url: "/sea.jpg", width: 1280, height: 853, alt: "Le mot « souvenirs » tracé dans le sable, au bord de l’eau" }],
+    images: [{ url: "/partage/pourquoi-ecrire-ses-memoires.jpg", width: 1200, height: 630, alt: "Le mot « souvenirs » tracé dans le sable, au bord de l’eau" }],
   },
   twitter: {
     card: "summary_large_image",
     title: "Pourquoi écrire ses mémoires ?",
     description: "Le sens d’un récit de vie : transmettre son histoire de famille.",
-    images: ["/sea.jpg"],
+    images: ["/partage/pourquoi-ecrire-ses-memoires.jpg"],
   },
 };
 

@@ -64,6 +64,12 @@ for (const path of paths) {
     if (value && (length < min || length > max)) errors.push(`${path} : ${kind} de ${length} caractères, attendu ${min} à ${max}`);
   }
 
+  const shareImages = [...html.matchAll(/<meta (?:property="og:image"|name="twitter:image") content="([^"]+)"/g)].map(([, url]) => url);
+  if (shareImages.length < 2) errors.push(`${path} : image de partage manquante`);
+  for (const url of shareImages) {
+    if (!url.startsWith(`${BASE}/`) || !existsSync(`public${url.slice(BASE.length)}`)) errors.push(`${path} : image de partage introuvable ${url}`);
+  }
+
   // alt="" reste permis : c'est la bonne valeur pour une image décorative.
   for (const [tag] of html.matchAll(/<img\b[^>]*>/g)) {
     if (!/\salt="/.test(tag)) errors.push(`${path} : image sans alt ${tag.match(/src="([^"]*)"/)?.[1] ?? tag}`);

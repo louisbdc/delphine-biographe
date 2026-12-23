@@ -14,7 +14,7 @@ export const metadata: Metadata = {
     description: "Témoignages de personnes accompagnées et de leurs proches sur le livre de leur vie.",
     url: "/avis",
     type: "website",
-    images: [{ url: "/delphine_first_page.jpg", width: 1280, height: 879, alt: "Delphine de Lapeyrière, biographe familiale" }],
+    images: [{ url: "/partage/avis.jpg", width: 1200, height: 630, alt: "Deux tasses et des biscuits sur une table basse" }],
   },
 };
 

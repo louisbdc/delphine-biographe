@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     description: "Recueillir les souvenirs de ses proches, écrire sa biographie, transmettre son histoire.",
     url: "/conseils",
     type: "website",
-    images: [{ url: "/delphine_first_page.jpg", width: 1280, height: 879, alt: "Delphine de Lapeyrière, biographe familiale" }],
+    images: [{ url: "/partage/conseils.jpg", width: 1200, height: 630, alt: "Lettres et actes anciens écrits à la plume" }],
   },
 };
 

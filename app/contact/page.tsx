@@ -13,13 +13,13 @@ export const metadata: Metadata = {
     description: "Premier contact gratuit et sans engagement. Biographe à Versailles et en région parisienne.",
     url: "/contact",
     type: "website",
-    images: [{ url: "/delphine_first_page.jpg", width: 1280, height: 879, alt: "Delphine de Lapeyrière, biographe familiale" }],
+    images: [{ url: "/partage/contact.jpg", width: 1200, height: 630, alt: "Portrait de Delphine de Lapeyrière" }],
   },
   twitter: {
     card: "summary_large_image",
     title: "Contactez Delphine, biographe familiale",
     description: "Premier contact gratuit et sans engagement.",
-    images: ["/delphine_first_page.jpg"],
+    images: ["/partage/contact.jpg"],
   },
 };
 

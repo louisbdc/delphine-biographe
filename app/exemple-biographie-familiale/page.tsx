@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     description: "Une enfance, un chemin de Compostelle, une nouvelle vie : trois extraits de biographies.",
     url: "/exemple-biographie-familiale",
     type: "article",
-    images: [{ url: "/hero.jpg", alt: "Main qui écrit au stylo plume" }],
+    images: [{ url: "/partage/exemple-biographie-familiale.jpg", width: 1200, height: 630, alt: "Une main écrit au stylo plume" }],
   },
 };
 

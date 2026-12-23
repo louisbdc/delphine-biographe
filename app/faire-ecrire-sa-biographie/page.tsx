@@ -16,13 +16,13 @@ export const metadata: Metadata = {
     description: "Premier contact, entretiens, écriture, validation, impression : ma méthode pas à pas pour écrire votre biographie.",
     url: "/faire-ecrire-sa-biographie",
     type: "article",
-    images: [{ url: "/entretien.jpg", width: 1280, height: 684, alt: "Entretien de biographie" }],
+    images: [{ url: "/partage/faire-ecrire-sa-biographie.jpg", width: 1200, height: 630, alt: "Entretien de biographie près d’une cheminée" }],
   },
   twitter: {
     card: "summary_large_image",
     title: "Faire écrire sa biographie : comment ça se passe ?",
     description: "Premier contact, entretiens, écriture, validation, impression.",
-    images: ["/entretien.jpg"],
+    images: ["/partage/faire-ecrire-sa-biographie.jpg"],
   },
 };
 
