@@ -45,7 +45,7 @@ export default function Navigation() {
           </span>
         </Link>
 
-        <ul className="hidden items-center gap-[14px] whitespace-nowrap text-[16px] text-ink lg:flex xl:gap-[22px] xl:text-[17px]">
+        <ul className="hidden items-center gap-[14px] whitespace-nowrap text-[clamp(16px,0.92rem,18px)] text-ink lg:flex xl:gap-[22px] xl:text-[clamp(17px,0.97rem,19px)]">
           {MENU_ITEMS.filter((item) => item.desktop).map((item) => (
             <li key={item.href}>
               <a
@@ -59,7 +59,7 @@ export default function Navigation() {
           ))}
         </ul>
 
-        <div className="hidden shrink-0 items-center gap-[14px] whitespace-nowrap text-[16px] font-bold lg:flex xl:gap-5 xl:text-[17px]">
+        <div className="hidden shrink-0 items-center gap-[14px] whitespace-nowrap text-[clamp(16px,0.92rem,18px)] font-bold lg:flex xl:gap-5 xl:text-[clamp(17px,0.97rem,19px)]">
           <a href="tel:+33619426686" className="inline-flex min-h-[44px] items-center text-ink">
             06 19 42 66 86
           </a>

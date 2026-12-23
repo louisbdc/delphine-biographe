@@ -171,8 +171,8 @@ export default function Combien() {
         <div className="wrap-read space-y-8">
           <h2 className="h2">Que comprend le prix d’une biographie&nbsp;?</h2>
           <p>
-            Le prix d’une biographie comprend, à chaque séance, une heure d’entretien, sept heures d’écriture et les
-            relectures avec vous. L’impression des livres se règle à part, directement à l’imprimeur.
+            Le prix d’une biographie comprend, à chaque séance, une heure d’entretien et sept heures de travail
+            d’écriture. Les relectures avec vous et la mise en page sont incluses. L’impression des livres se règle à part, directement à l’imprimeur.
           </p>
           <div>
             <h3 className="h3 mb-2">Pourquoi sept heures d’écriture&nbsp;?</h3>
@@ -247,7 +247,7 @@ export default function Combien() {
       <FaqSection title="Questions sur les tarifs" items={FAQ_ITEMS} />
 
       <CallToAction title="Une question sur votre budget ?">
-        Dites-moi ce que vous aimeriez raconter, je vous dirai combien de séances prévoir. Vous prenez ensuite le temps d’y réfléchir.
+        Dites-moi ce que vous aimeriez raconter, nous verrons ensemble quel ordre de grandeur prévoir. Vous prenez ensuite le temps d’y réfléchir.
       </CallToAction>
 
       <RelatedLinks

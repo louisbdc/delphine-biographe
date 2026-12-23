@@ -11,15 +11,24 @@ const listeners = new Set<() => void>();
 
 function readZoom(): number {
   if (storedZoom === null) {
-    const saved = parseFloat(localStorage.getItem(STORAGE_KEY) ?? "");
-    storedZoom = Number.isFinite(saved) ? saved : DEFAULT_ZOOM;
+    storedZoom = DEFAULT_ZOOM;
+    try {
+      const saved = parseFloat(localStorage.getItem(STORAGE_KEY) ?? "");
+      if (Number.isFinite(saved)) storedZoom = saved;
+    } catch {
+      // Stockage bloqué par le navigateur : on garde la taille par défaut.
+    }
   }
   return storedZoom;
 }
 
 function saveZoom(zoom: number): void {
   storedZoom = zoom;
-  localStorage.setItem(STORAGE_KEY, zoom.toString());
+  try {
+    localStorage.setItem(STORAGE_KEY, zoom.toString());
+  } catch {
+    // Stockage bloqué : le choix vaut pour cette page seulement.
+  }
   listeners.forEach((notify) => notify());
 }
 
