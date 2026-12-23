@@ -2,59 +2,46 @@ import Image from "next/image";
 
 export type TimelineItem = {
   title: string;
-  headline?: string;
-  body?: string;
-  reverse?: boolean;
-  image?: string;
-  alt?: string;
-  width?: number;
-  height?: number;
+  summary: string;
+  paragraphs: string[];
+  image: string;
+  alt: string;
+  link?: { href: string; label: string };
 };
 
 type TimelineProps = {
   items: TimelineItem[];
 };
 
-const SENTENCES_PER_PARAGRAPH = 3;
-
-// Découpe un long texte en paragraphes de quelques phrases, plus faciles à lire.
-function toParagraphs(text: string): string[] {
-  const sentences = text.match(/[^.!?]+[.!?]+(?:\s|$)/g) ?? [text];
-  const paragraphs: string[] = [];
-  for (let i = 0; i < sentences.length; i += SENTENCES_PER_PARAGRAPH) {
-    paragraphs.push(sentences.slice(i, i + SENTENCES_PER_PARAGRAPH).join("").trim());
-  }
-  return paragraphs;
-}
-
 export default function Timeline({ items }: TimelineProps) {
   return (
-    <ol className="space-y-16">
+    <ol className="space-y-14">
       {items.map((step, index) => (
-        <li key={step.title}>
-          <p className="text-lg font-semibold text-navy-light">
-            Étape {index + 1}&nbsp;: {step.title}
-          </p>
-          {step.headline ? (
-            <h3 className="mt-2 text-2xl md:text-3xl font-serif font-medium text-ink leading-tight">{step.headline}</h3>
-          ) : null}
-          {step.body ? (
-            <div className="mt-4 space-y-4 text-lg text-navy-light leading-relaxed">
-              {toParagraphs(step.body).map((paragraph) => (
-                <p key={paragraph.slice(0, 40)}>{paragraph}</p>
+        <li key={step.title} className="grid items-start gap-5 md:grid-cols-[1.7fr_1fr] md:gap-[72px]">
+          <div>
+            <h2 className="h2">
+              {index + 1}. {step.title}
+            </h2>
+            <p className="lead mt-3">{step.summary}</p>
+            <div className="mt-4 space-y-4">
+              {step.paragraphs.map((paragraph) => (
+                <p key={paragraph}>{paragraph}</p>
               ))}
+              {step.link && (
+                <p>
+                  <a href={step.link.href} className="link">{step.link.label}</a>
+                </p>
+              )}
             </div>
-          ) : null}
-          {step.image ? (
-            <Image
-              src={step.image}
-              alt={step.alt || step.title}
-              width={step.width || 800}
-              height={step.height || 600}
-              sizes="(min-width: 768px) 720px, 100vw"
-              className="mt-6 h-64 md:h-80 w-full rounded-card object-cover shadow-card"
-            />
-          ) : null}
+          </div>
+          <Image
+            src={step.image}
+            alt={step.alt}
+            width={800}
+            height={600}
+            sizes="(min-width: 768px) 380px, 100vw"
+            className="aspect-[2/1] w-full rounded-card object-cover md:aspect-[4/3]"
+          />
         </li>
       ))}
     </ol>

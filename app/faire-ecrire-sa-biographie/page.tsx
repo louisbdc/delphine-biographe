@@ -1,5 +1,6 @@
 import Navigation from "@/components/Navigation";
-import Timeline from "@/components/Timeline";
+import ProcessDiagram from "@/components/ProcessDiagram";
+import Timeline, { type TimelineItem } from "@/components/Timeline";
 import { Metadata } from "next";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import FaqSection, { type FaqItem } from "@/components/FaqSection";
@@ -24,34 +25,46 @@ export const metadata: Metadata = {
   },
 };
 
-const timelineSteps = [
+const timelineSteps: TimelineItem[] = [
   {
-    title: "Premier contact",
-    headline: "Nous nous rencontrons pour faire connaissance",
-    body: "Après un premier contact téléphonique, si vous habitez Paris ou sa proche banlieue, je vous propose une rencontre informelle autour d'un café. Nous faisons connaissance, je réponds à vos éventuelles questions et si vous souhaitez vous lancer, nous prenons rendez-vous pour le premier entretien. Si vous habitez en dehors de Paris et de sa proche banlieue, la première rencontre pour faire connaissance se passera en visio. Nous aviserons ensemble pour la suite.",
+    title: "On fait connaissance",
+    summary: "Un premier appel, puis une rencontre autour d'un café, ou en visio.",
+    paragraphs: [
+      "Après un premier contact téléphonique, si vous habitez Paris ou sa proche banlieue, je vous propose une rencontre informelle autour d'un café. Je réponds à vos éventuelles questions et, si vous souhaitez vous lancer, nous prenons rendez-vous pour le premier entretien.",
+      "Si vous habitez plus loin, cette première rencontre se passera en visio. Nous aviserons ensemble pour la suite.",
+    ],
     image: "/first_contact2.jpg",
-    alt: "Rencontre autour d'un café pour discuter du projet de biographie",
-    width: 2000,
-    height: 1333,
+    alt: "Deux tasses de café et des biscuits sur une table",
   },
   {
     title: "Les entretiens",
-    headline: "Je vous écoute avec attention pendant une heure",
-    body: "Un entretien dure une heure. Il se passe généralement chez vous, dans un café si vous préférez ou même en visio. Je privilégie la première option. J'arrive avec mes oreilles ouvertes et attentives, un cahier, un stylo et un dictaphone. Je prends tout en note, l'enregistrement me sert de support éventuel pour vérifier un nom, une date. Au cours de ces entretiens vous allez me parler de vous, de vos souvenirs d'enfance, de votre vie de famille, professionnelle, de vos réflexions sur la vie. Je ne vous poserai pas ou peu de questions, c'est vous qui mènerez les entretiens sauf si je sens qu'il faut creuser un peu plus. Vous pourrez agrémenter vos propos de photos que vous aurez choisies en avance et qui vous aideront peut-être à retrouver des souvenirs bien enfouis. Une biographie complète demande de quinze à vingt entretiens.",
-    reverse: true,
+    summary: "Je vous écoute pendant une heure, chez vous de préférence.",
+    paragraphs: [
+      "J'arrive avec mes oreilles ouvertes et attentives, un cahier, un stylo et un dictaphone. Je prends tout en note, l'enregistrement me sert de support éventuel pour vérifier un nom, une date.",
+      "Vous allez me parler de vous, de vos souvenirs d'enfance, de votre vie de famille, professionnelle, de vos réflexions sur la vie. C'est vous qui mènerez les entretiens, sauf si je sens qu'il faut creuser un peu plus. Quelques photos choisies en avance vous aideront peut-être à retrouver des souvenirs bien enfouis.",
+    ],
     image: "/entretien.jpg",
-    alt: "Prise de notes lors d'un entretien biographique",
-    width: 1280,
-    height: 684,
+    alt: "Delphine, carnet sur les genoux, écoute un homme près d'une cheminée",
   },
   {
-    title: "Mon travail d'écriture",
-    headline: "Je transforme vos mots en récit littéraire",
-    body: "Après chaque entretien, j'ai sept heures de travail d'écriture. Je retranscris de façon plus littéraire, je construis un récit vivant tout en gardant votre style, votre ton. C'est votre histoire, elle doit être à votre image, je ne raconterai que ce que vous avez bien voulu me confier. Je vous soumets mes écrits après chaque entretien afin que vous validiez, que vous corrigiez, que vous supprimiez ou rajoutiez des éléments. Nous sommes alors prêts pour l'entretien suivant.",
+    title: "L'écriture",
+    summary: "Sept heures d'écriture après chaque entretien, puis vous relisez.",
+    paragraphs: [
+      "Je retranscris de façon plus littéraire, je construis un récit vivant tout en gardant votre style, votre ton. C'est votre histoire, elle doit être à votre image, je ne raconterai que ce que vous avez bien voulu me confier.",
+      "Je vous soumets mes écrits après chaque entretien afin que vous validiez, que vous corrigiez, que vous supprimiez ou rajoutiez des éléments. Nous sommes alors prêts pour l'entretien suivant.",
+    ],
     image: "/writing_job.jpg",
-    alt: "Travail d'écriture et de rédaction de récit de vie",
-    width: 1280,
-    height: 853,
+    alt: "Mains sur le clavier d'un ordinateur portable, un texte à l'écran",
+  },
+  {
+    title: "Le livre",
+    summary: "Vous choisissez les photos et le titre, l'imprimeur fait le reste.",
+    paragraphs: [
+      "Une fois votre récit validé, les photos choisies et le titre trouvé, j'envoie le fichier à un imprimeur qui imprime d'abord un bon à tirer. Après relecture et corrections éventuelles, vous commandez le nombre d'exemplaires que vous souhaitez.",
+    ],
+    image: "/hero.jpg",
+    alt: "Main qui écrit au stylo plume",
+    link: { href: "/conseils/imprimer-sa-biographie", label: "Imprimer sa biographie : prix, format et exemplaires" },
   },
 ];
 
@@ -83,12 +96,6 @@ const FAQ_ITEMS: FaqItem[] = [
     answer:
       "Je ne raconte que ce que vous avez bien voulu me confier. Après chaque entretien, vous relisez le texte et vous corrigez, supprimez ou ajoutez ce que vous voulez. L'enregistrement me sert seulement à vérifier un nom ou une date.",
   },
-  {
-    question: "Comment se passe l'impression du livre ?",
-    answer:
-      "Une fois votre récit validé, les photos choisies et le titre trouvé, j'envoie le fichier à un imprimeur qui imprime d'abord un bon à tirer. Après relecture et corrections éventuelles, vous commandez le nombre d'exemplaires que vous souhaitez.",
-    link: { href: "/conseils/imprimer-sa-biographie", label: "Imprimer sa biographie : prix, format et exemplaires" },
-  },
 ];
 
 export default function Comment() {
@@ -111,15 +118,21 @@ export default function Comment() {
               Comment faire écrire sa biographie&nbsp;?
             </h1>
             <p className="lead">
-              Faire écrire sa biographie avec moi se fait en quelques étapes simples : un premier échange gratuit, des entretiens d&apos;une heure chez vous ou en visio, sept heures d&apos;écriture après chaque entretien, votre relecture au fil du récit, puis l&apos;impression de votre livre.
+              Vous me racontez votre vie, une heure à la fois. Je l&apos;écris, vous relisez, et nous recommençons jusqu&apos;au livre imprimé.
             </p>
           </div>
         </div>
       </section>
 
-      {/* Timeline Section */}
+      <section className="section bg-cream-dark">
+        <div className="wrap">
+          <h2 className="sr-only">Les étapes en un coup d&apos;œil</h2>
+          <ProcessDiagram />
+        </div>
+      </section>
+
       <section className="section">
-        <div className="wrap-read">
+        <div className="wrap">
           <Timeline items={timelineSteps} />
         </div>
       </section>

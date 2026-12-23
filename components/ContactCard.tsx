@@ -49,7 +49,7 @@ export default function ContactCard({ className = "", title = "Prendre rendez-vo
           Je navigue{" "}
           <a href="/biographe-versailles-yvelines" className="link">à Versailles et dans les Yvelines</a>,{" "}
           <a href="/biographe-paris" className="link">à Paris et dans les Hauts-de-Seine</a>,
-          mais je peux me déplacer plus loin sur demande. N&apos;hésitez pas à me contacter pour une première discussion sans engagement.
+          mais je peux me déplacer plus loin sur demande. Le premier échange est sans engagement.
         </p>
         <p className="mb-1 text-[17px] text-navy-light">Par téléphone</p>
         <a href="tel:+33619426686" className="font-serif text-[34px] font-medium text-ink">
@@ -64,7 +64,7 @@ export default function ContactCard({ className = "", title = "Prendre rendez-vo
         </a>
       </div>
 
-      <form ref={form} onSubmit={handleSubmit} className="flex flex-col gap-6 rounded-card bg-white p-6 shadow-card md:p-10">
+      <form ref={form} onSubmit={handleSubmit} className="flex flex-col gap-5 rounded-card bg-white p-6 shadow-card md:p-10">
         <div>
           <label htmlFor="user_name" className={labelClass}>Votre nom</label>
           <input type="text" name="user_name" id="user_name" autoComplete="name" required className={inputClass} />
@@ -77,10 +77,10 @@ export default function ContactCard({ className = "", title = "Prendre rendez-vo
           <label htmlFor="message" className={labelClass}>
             Votre projet <span className="font-normal text-navy-light">(facultatif)</span>
           </label>
-          <textarea name="message" id="message" rows={3} className={`${inputClass} resize-y`} />
+          <textarea name="message" id="message" rows={2} className={`${inputClass} resize-y`} />
         </div>
         <div>
-          <button type="submit" disabled={status === "loading"} className="btn-primary w-full sm:w-auto disabled:cursor-wait disabled:opacity-80">
+          <button type="submit" disabled={status === "loading"} className="btn-primary w-full px-6 sm:w-auto sm:px-10 disabled:cursor-wait disabled:opacity-80">
             {status === "loading" ? "Envoi en cours…" : "Envoyer ma demande"}
           </button>
           <p role="status" className="mt-4 text-lg">

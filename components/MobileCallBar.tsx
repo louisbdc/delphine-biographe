@@ -3,19 +3,32 @@
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 
-// Apparaît une fois le haut de page dépassé, pour ne pas doubler le bouton du hero.
+// Passé le haut de page, la barre apparaît seulement si aucun bouton principal ni formulaire n'est à l'écran.
 const SHOW_AFTER_PX = 480;
 
 export default function MobileCallBar() {
-  const [visible, setVisible] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
+  const [actionOnScreen, setActionOnScreen] = useState(false);
   const pathname = usePathname();
+  const visible = scrolled && !actionOnScreen;
 
   useEffect(() => {
-    const onScroll = () => setVisible(window.scrollY > SHOW_AFTER_PX);
+    const onScroll = () => setScrolled(window.scrollY > SHOW_AFTER_PX);
     onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
-    return () => window.removeEventListener("scroll", onScroll);
-  }, []);
+
+    const onScreen = new Set<Element>();
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => (entry.isIntersecting ? onScreen.add(entry.target) : onScreen.delete(entry.target)));
+      setActionOnScreen(onScreen.size > 0);
+    });
+    document.querySelectorAll("main .btn-primary, main form").forEach((element) => observer.observe(element));
+
+    return () => {
+      window.removeEventListener("scroll", onScroll);
+      observer.disconnect();
+    };
+  }, [pathname]);
 
   // Sur la page contact, le formulaire et le numéro sont déjà à l'écran.
   if (pathname === "/contact") return null;
