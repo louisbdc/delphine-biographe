@@ -186,7 +186,8 @@ export default function QuiSuisJe() {
                   <div>
                     <h3 className="h3 mb-2">Une formation reconnue</h3>
                     <p className="text-base">
-                      Avant de me lancer et de proposer mes services à un cercle plus élargi que la famille, j&apos;ai suivi la formation <a href="https://plume-academie.com/" target="_blank" rel="noopener noreferrer" className="underline hover:text-navy">Plume Académie</a> d&apos;Anne-Sylvie Pinel. Biographe renommée depuis de nombreuses années, sa formation est de grande qualité. J&apos;y ai appris une méthodologie, les différentes manières de conduire un entretien, toutes les facettes de ce métier si passionnant !
+                      Avant de me lancer et de proposer mes services à un cercle plus élargi que la famille, j&apos;ai suivi la formation <a href="https://plume-academie.com/" target="_blank" rel="noopener noreferrer" className="underline hover:text-navy">Plume Académie</a>{" "}
+                      d&apos;Anne-Sylvie Pinel. Biographe renommée depuis de nombreuses années, sa formation est de grande qualité. J&apos;y ai appris une méthodologie, les différentes manières de conduire un entretien, toutes les facettes de ce métier si passionnant !
                     </p>
                   </div>
                 </div>

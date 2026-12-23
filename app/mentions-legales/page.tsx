@@ -35,7 +35,8 @@ export default function MentionsLegales() {
                   <strong>SIREN :</strong> 831 925 516
                 </p>
                 <p>
-                  <strong>Siège social :</strong> Saint-Cyr-l&apos;École (78210)
+                  <strong>Siège social :</strong>{" "}
+                  Saint-Cyr-l&apos;École (78210)
                 </p>
                 <p>
                   <strong>TVA :</strong> TVA non applicable, art. 293 B du CGI
