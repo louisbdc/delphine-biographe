@@ -1,10 +1,12 @@
 // Contrôle SEO du site construit : `npm run build && npm run check:seo`.
-// Vérifie canoniques, titres et H1 uniques, liens internes valides et maillage minimal dans le contenu.
+// Vérifie canoniques, titres et H1 uniques, longueurs, alt des images, JSON-LD, liens internes et maillage minimal.
 import { readFileSync, existsSync } from "node:fs";
 
 const BASE = "https://www.biographedelphinedelapeyriere.fr";
 const OUT = ".next/server/app";
 const MIN_INBOUND = 3;
+// Au-delà, Google coupe le texte dans ses résultats.
+const LENGTHS = { title: [20, 65], description: [70, 170] };
 
 const sitemap = readFileSync(`${OUT}/sitemap.xml.body`, "utf8");
 const paths = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(([, url]) => url.replace(BASE, "") || "/");
@@ -13,6 +15,7 @@ const inbound = new Map(paths.map((path) => [path, new Set()]));
 const seen = { title: new Map(), description: new Map(), h1: new Map() };
 
 const text = (html) => html.replace(/<[^>]+>/g, "").replace(/\s+/g, " ").trim();
+const decode = (value) => value.replace(/&(?:#x27|quot|amp|lt|gt);/g, "x"); // une entité = un caractère affiché
 
 for (const path of paths) {
   const file = `${OUT}${path === "/" ? "/index" : path}.html`;
@@ -44,6 +47,26 @@ for (const path of paths) {
     if (!value) errors.push(`${path} : ${kind} manquant`);
     else if (seen[kind].has(value)) errors.push(`${path} : même ${kind} que ${seen[kind].get(value)}`);
     else seen[kind].set(value, path);
+
+    const [min, max] = LENGTHS[kind] ?? [0, Infinity];
+    const { length } = decode(value ?? "");
+    if (value && (length < min || length > max)) errors.push(`${path} : ${kind} de ${length} caractères, attendu ${min} à ${max}`);
+  }
+
+  // alt="" reste permis : c'est la bonne valeur pour une image décorative.
+  for (const [tag] of html.matchAll(/<img\b[^>]*>/g)) {
+    if (!/\salt="/.test(tag)) errors.push(`${path} : image sans alt ${tag.match(/src="([^"]*)"/)?.[1] ?? tag}`);
+  }
+
+  for (const [, json] of html.matchAll(/<script type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)) {
+    try {
+      const data = JSON.parse(json);
+      if (data["@context"] !== "https://schema.org" || !(data["@type"] || data["@graph"])) {
+        errors.push(`${path} : JSON-LD sans @context ou @type`);
+      }
+    } catch (error) {
+      errors.push(`${path} : JSON-LD illisible (${error.message})`);
+    }
   }
 
   // Contenu seul : le menu et le pied de page sont identiques partout.

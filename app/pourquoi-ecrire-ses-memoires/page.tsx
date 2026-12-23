@@ -7,7 +7,7 @@ import RelatedLinks from "@/components/RelatedLinks";
 
 export const metadata: Metadata = {
   title: { absolute: "Pourquoi écrire ses mémoires et transmettre son histoire" },
-  description: "Écrire ses mémoires pour transmettre son histoire de famille, mettre des mots sur une épreuve ou ne pas oublier : le sens d'un récit de vie, et comment s'y prendre avec une biographe.",
+  description: "Écrire ses mémoires pour transmettre son histoire de famille, mettre des mots sur une épreuve ou ne pas oublier : quatre bonnes raisons, vues par une biographe.",
   alternates: { canonical: "/pourquoi-ecrire-ses-memoires" },
   openGraph: {
     title: "Pourquoi écrire ses mémoires et transmettre son histoire",
