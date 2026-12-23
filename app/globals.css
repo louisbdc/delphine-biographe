@@ -37,6 +37,9 @@
   .link { @apply text-navy-dark underline underline-offset-4 hover:text-ink; }
 }
 
+/* Taille par défaut : la même que DEFAULT_ZOOM dans AccessibilityControls, sinon la page saute au chargement. */
+html { font-size: 110%; }
+
 body {
   background-color: rgb(var(--color-cream));
   color: rgb(var(--color-navy-light));

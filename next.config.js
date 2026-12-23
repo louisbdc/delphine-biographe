@@ -18,6 +18,13 @@ const nextConfig = {
   // Anciennes adresses → adresses porteuses du mot-clé (redirection permanente 308).
   async redirects() {
     return [
+      // Adresse de production Vercel → domaine principal. Les aperçus de branche ont un autre nom d'hôte.
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: "delphine-biographe\\.vercel\\.app" }],
+        destination: "https://www.biographedelphinedelapeyriere.fr/:path*",
+        permanent: true,
+      },
       { source: "/combien", destination: "/tarif-biographe", permanent: true },
       { source: "/comment", destination: "/faire-ecrire-sa-biographie", permanent: true },
       { source: "/pour-qui", destination: "/offrir-une-biographie", permanent: true },

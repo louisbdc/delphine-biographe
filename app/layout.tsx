@@ -63,14 +63,18 @@ export const metadata: Metadata = {
   },
 };
 
+// Applique avant le premier affichage la taille de texte choisie lors d'une visite précédente.
+const APPLY_SAVED_ZOOM = `try{var z=parseFloat(localStorage.getItem("user-font-zoom"));if(z)document.documentElement.style.fontSize=100*z+"%"}catch(e){}`;
+
 export default function RootLayout({
   children,
 }: Readonly<{
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="fr" className="scroll-smooth">
+    <html lang="fr" className="scroll-smooth" suppressHydrationWarning>
       <head>
+        <script dangerouslySetInnerHTML={{ __html: APPLY_SAVED_ZOOM }} />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(siteGraph) }}
