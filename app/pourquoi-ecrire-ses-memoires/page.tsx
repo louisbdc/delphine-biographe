@@ -66,42 +66,8 @@ export default function PourQuoi() {
       </section>
 
       <section className="section">
-        <div className="wrap">
-          <div className="grid md:grid-cols-12 gap-16 items-center">
-
-            <Image
-              src="/sea.jpg"
-              alt="Le mot « souvenirs » tracé dans le sable, au bord de l'eau"
-              width={1280}
-              height={853}
-              sizes="(min-width: 768px) 40vw, 100vw"
-              className="aspect-[4/3] w-full rounded-card object-cover md:col-span-5"
-            />
-
-            {/* Texte Principal : Très lisible */}
-            <div className="md:col-span-7 md:pl-8 space-y-8">
-              <div>
-                <h2 className="h2 mb-6">Un éclairage pour l&apos;avenir</h2>
-              </div>
-
-              <div className="text-lg md:text-xl text-navy-light leading-relaxed space-y-6 md:text-left">
-                <p>
-                  Chaque vie mérite d&apos;être racontée et j&apos;ai la conviction que pour bien avancer dans la vie, il faut savoir d&apos;où l&apos;on vient.
-                </p>
-                <p>
-                  Qui mieux que vous peut raconter votre vie, vos joies, vos souffrances, vos doutes, vos réussites ?
-                </p>
-              </div>
-
-
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section className="section">
-        <div className="wrap-read space-y-12 text-lg md:text-xl text-navy-light leading-relaxed">
-          <h2 className="h2 mb-6">
+        <div className="wrap-read space-y-8">
+          <h2 className="h2">
             Quatre bonnes raisons d&apos;écrire ses mémoires
           </h2>
           <div>
@@ -141,53 +107,32 @@ export default function PourQuoi() {
         </div>
       </section>
 
-      <section className="section">
-        <div className="wrap-read">
-          <h2 className="h2 mb-6">Faire renaître des souvenirs</h2>
-
-
-          <p className="text-xl md:text-2xl text-navy-light leading-relaxed">
-            J&apos;aime l&apos;idée de faire renaître des souvenirs, de mettre en mots une vie, votre vie.
-            De voir s&apos;animer votre regard à l&apos;évocation de certaines anecdotes, de sentir votre
-            émotion palpable et d&apos;en écrire avec vous la partition.
-          </p>
-        </div>
-      </section>
-
-      {/* Section Finale : Le Cadeau */}
-      <section className="section">
-        <div className="wrap">
-          <div className="bg-cream-dark rounded-card p-10 md:p-16 relative overflow-hidden">
-            {/* Arrière-plan subtil */}
-            {/* <div className="absolute top-0 right-0 w-full h-full opacity-5 bg-[url('/background.png')] bg-cover"></div> */}
-
-            <div className="relative z-10 grid md:grid-cols-2 gap-12 items-center">
-              <div>
-                <h3 className="h2 mb-6">
-                  Un cadeau pour les générations futures
-                </h3>
-                <p className="text-lg leading-relaxed">
-                  À l’heure où l’écrit tend à disparaître, où recevoir une lettre devient une rareté, où l’on se contente de taper un SMS rapide ou même d’enregistrer un vocal pour dire des choses aussi bien banales qu’essentielles...
-                </p>
-              </div>
-
-              <div className="bg-white p-8 rounded-card">
-                <p className="text-xl font-serif text-ink leading-relaxed mb-8">
-                  Coucher sur le papier quelques bribes de sa vie, un événement important ou sa vie entière est un magnifique cadeau à faire aux générations futures.
-                </p>
-                <div>
-                  <Link
-                    href="/offrir-une-biographie"
-                    className="btn-primary"
-                  >
-                    Offrir une biographie
-                  </Link>
-                </div>
-              </div>
-            </div>
+      <section className="section bg-cream-dark">
+        <div className="wrap grid items-center gap-8 md:grid-cols-[1fr_1.4fr] md:gap-[72px]">
+          <Image
+            src="/sea.jpg"
+            alt="Le mot « souvenirs » tracé dans le sable, au bord de l'eau"
+            width={1280}
+            height={853}
+            sizes="(min-width: 768px) 40vw, 100vw"
+            className="aspect-[3/2] w-full rounded-card object-cover"
+          />
+          <div className="space-y-5">
+            <h2 className="h2">Faire renaître des souvenirs</h2>
+            <p>
+              J&apos;ai la conviction que pour bien avancer dans la vie, il faut savoir d&apos;où l&apos;on vient. J&apos;aime
+              mettre en mots une vie, voir s&apos;animer votre regard à l&apos;évocation de certaines anecdotes, sentir votre
+              émotion et en écrire avec vous la partition.
+            </p>
+            <p>
+              À l&apos;heure où recevoir une lettre devient une rareté, coucher sur le papier quelques bribes de sa vie, ou
+              sa vie entière, est un magnifique cadeau à faire aux générations futures.
+            </p>
+            <Link href="/contact" className="btn-primary">Prendre rendez-vous</Link>
           </div>
         </div>
       </section>
+
           <RelatedLinks
         links={[
           { href: "/offrir-une-biographie", label: "Offrir une biographie à ses parents" },

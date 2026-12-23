@@ -1,6 +1,7 @@
 "use client";
 
-import { FormEvent, useRef, useState } from "react";
+import Image from "next/image";
+import { FormEvent, useState } from "react";
 import emailjs from "@emailjs/browser";
 
 interface ContactCardProps {
@@ -21,18 +22,31 @@ const inputClass =
 const labelClass = "mb-2 block font-semibold text-ink";
 
 export default function ContactCard({ className = "", title = "Prendre rendez-vous", headingLevel = "h2" }: ContactCardProps) {
-  const form = useRef<HTMLFormElement>(null);
   const [status, setStatus] = useState<FormStatus>("idle");
   const Heading = headingLevel;
 
   const handleSubmit = (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
-    if (!form.current) return;
+    const form = e.currentTarget;
+    const fields = Object.fromEntries(new FormData(form)) as Record<string, string>;
+    // Champ piège rempli : probablement un robot. L'erreur affichée donne le téléphone, au cas où ce serait une personne.
+    if (fields.website) {
+      setStatus("error");
+      return;
+    }
+    const phone = fields.user_phone.trim();
+    const params = {
+      user_name: fields.user_name,
+      user_email: fields.user_email,
+      user_phone: phone,
+      // Le téléphone est aussi écrit dans le message : il arrive même si le modèle EmailJS n'a pas de champ dédié.
+      message: phone ? `Téléphone : ${phone}\n\n${fields.message}` : fields.message,
+    };
     setStatus("loading");
-    emailjs.sendForm(SERVICE_ID, TEMPLATE_ID, form.current, { publicKey: PUBLIC_KEY }).then(
+    emailjs.send(SERVICE_ID, TEMPLATE_ID, params, { publicKey: PUBLIC_KEY }).then(
       () => {
         setStatus("success");
-        form.current?.reset();
+        form.reset();
       },
       (error) => {
         console.error("Envoi du formulaire impossible", error?.text);
@@ -45,16 +59,32 @@ export default function ContactCard({ className = "", title = "Prendre rendez-vo
     <div className={`grid items-start gap-10 md:grid-cols-[1.05fr_1fr] md:gap-[72px] ${className}`}>
       <div>
         <Heading className="mb-6 h2">{title}</Heading>
-        <p className="mb-8">
+        <p className="mb-4">
           Je navigue{" "}
           <a href="/biographe-versailles-yvelines" className="link">à Versailles et dans les Yvelines</a>,{" "}
           <a href="/biographe-paris" className="link">à Paris et dans les Hauts-de-Seine</a>,
-          mais je peux me déplacer plus loin sur demande. Le premier échange est sans engagement.
+          mais je peux me déplacer plus loin sur demande.
         </p>
-        <p className="mb-1 text-[17px] text-navy-light">Par téléphone</p>
-        <a href="tel:+33619426686" className="font-serif text-[34px] font-medium text-ink">
-          06 19 42 66 86
-        </a>
+        <p className="mb-6">
+          Nous nous parlons au téléphone, puis nous faisons connaissance autour d&apos;un café ou en visio. Vous décidez
+          ensuite, sans engagement.
+        </p>
+        <div className="flex items-center gap-5">
+          <Image
+            src="/delphine_first_page.jpg"
+            alt="Delphine de Lapeyrière"
+            width={176}
+            height={176}
+            sizes="88px"
+            className="h-[88px] w-[88px] rounded-full object-cover"
+          />
+          <div>
+            <p className="text-[17px] text-navy-light">Par téléphone</p>
+            <a href="tel:+33619426686" className="whitespace-nowrap font-serif text-[1.8rem] font-medium text-ink">
+              06 19 42 66 86
+            </a>
+          </div>
+        </div>
         <p className="mb-1 mt-6 text-[17px] text-navy-light">Par e-mail</p>
         <a
           href="mailto:delphine.biographe@gmail.com"
@@ -64,7 +94,7 @@ export default function ContactCard({ className = "", title = "Prendre rendez-vo
         </a>
       </div>
 
-      <form ref={form} onSubmit={handleSubmit} className="flex flex-col gap-5 rounded-card bg-white p-6 shadow-card md:p-10">
+      <form onSubmit={handleSubmit} className="flex flex-col gap-5 rounded-card bg-white p-6 shadow-card md:p-10">
         <div>
           <label htmlFor="user_name" className={labelClass}>Votre nom</label>
           <input type="text" name="user_name" id="user_name" autoComplete="name" required className={inputClass} />
@@ -72,6 +102,16 @@ export default function ContactCard({ className = "", title = "Prendre rendez-vo
         <div>
           <label htmlFor="user_email" className={labelClass}>Votre e-mail</label>
           <input type="email" name="user_email" id="user_email" autoComplete="email" required className={inputClass} />
+        </div>
+        <div>
+          <label htmlFor="user_phone" className={labelClass}>
+            Votre téléphone <span className="font-normal text-navy-light">(facultatif, pour être rappelé)</span>
+          </label>
+          <input type="tel" name="user_phone" id="user_phone" autoComplete="tel" className={inputClass} />
+        </div>
+        <div className="hidden" aria-hidden="true">
+          <label htmlFor="website">Ne pas remplir</label>
+          <input type="text" name="website" id="website" tabIndex={-1} autoComplete="off" />
         </div>
         <div>
           <label htmlFor="message" className={labelClass}>
@@ -83,7 +123,7 @@ export default function ContactCard({ className = "", title = "Prendre rendez-vo
           <button type="submit" disabled={status === "loading"} className="btn-primary w-full px-6 sm:w-auto sm:px-10 disabled:cursor-wait disabled:opacity-80">
             {status === "loading" ? "Envoi en cours…" : "Envoyer ma demande"}
           </button>
-          <p role="status" className="mt-4 text-lg">
+          <p role={status === "error" ? "alert" : "status"} className="mt-4 text-lg empty:hidden">
             {status === "success" && <span className="text-ink">Merci, votre demande est bien envoyée. Je vous recontacte rapidement.</span>}
             {status === "error" && (
               <span className="text-[#9B2C2C]">

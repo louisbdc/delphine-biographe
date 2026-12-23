@@ -1,7 +1,7 @@
 import Navigation from "@/components/Navigation";
 import { Metadata } from "next";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
-import { testimonials } from "@/lib/data";
+import { featuredTestimonial, otherTestimonials } from "@/lib/data";
 import RelatedLinks from "@/components/RelatedLinks";
 
 export const metadata: Metadata = {
@@ -41,15 +41,21 @@ export default function Avis() {
       </section>
 
       <section className="section">
-        <div className="wrap-read space-y-10">
-          {testimonials.map((t) => (
-            <figure key={t.id} className="bg-cream-dark rounded-card p-8 md:p-10">
-              <blockquote className="text-lg md:text-xl font-serif text-ink leading-relaxed">
-                « {t.text} »
-              </blockquote>
-              <figcaption className="mt-6 text-navy-light">{t.author}</figcaption>
-            </figure>
-          ))}
+        <div className="wrap">
+          <figure className="max-w-[900px]">
+            <blockquote className="font-serif text-[1.5rem] leading-snug text-ink md:text-[1.9rem]">
+              «&nbsp;{featuredTestimonial.text}&nbsp;»
+            </blockquote>
+            <figcaption className="mt-4 text-lg text-navy-light">{featuredTestimonial.author}</figcaption>
+          </figure>
+          <div className="mt-14 grid gap-10 md:grid-cols-2 md:gap-x-[72px]">
+            {otherTestimonials.map((testimonial) => (
+              <figure key={testimonial.id}>
+                <blockquote className="text-lg leading-relaxed text-ink">«&nbsp;{testimonial.text}&nbsp;»</blockquote>
+                <figcaption className="mt-3 text-navy-light">{testimonial.author}</figcaption>
+              </figure>
+            ))}
+          </div>
         </div>
       </section>
 

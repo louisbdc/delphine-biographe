@@ -23,11 +23,6 @@ const FAQ_ITEMS: FaqItem[] = [
     answer:
       "Je suis basée dans les Yvelines, près de Versailles. Les entretiens ont lieu chez vous à Versailles, dans les Yvelines, à Paris et dans les Hauts-de-Seine, ou en visio. Ailleurs en France, je me déplace sur demande.",
   },
-  {
-    question: "Récit ciblé ou biographie complète : quelle différence ?",
-    answer:
-      "Le récit ciblé raconte une période précise (l'enfance, la guerre, une rencontre, un événement marquant) en une dizaine de séances. La biographie complète retrace toute une vie, de la naissance à aujourd'hui, en 15 à 20 séances.",
-  },
 ];
 
 export default function Home() {
@@ -45,7 +40,6 @@ export default function Home() {
         links={[
           { href: "/pourquoi-ecrire-ses-memoires", label: "Pourquoi écrire ses mémoires" },
           { href: "/conseils/ecrire-sa-biographie", label: "Écrire sa biographie seul ou avec un biographe" },
-          { href: "/conseils/ecrire-l-histoire-de-sa-famille", label: "Écrire l'histoire de sa famille" },
           { href: "/conseils", label: "Tous les conseils pour écrire son histoire" },
         ]}
       />
