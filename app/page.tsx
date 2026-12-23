@@ -1,9 +1,16 @@
+import type { Metadata } from "next";
 import Navigation from "@/components/Navigation";
 import Hero from "@/components/Hero";
 import Introduction from "@/components/Introduction";
 import { FeaturedQuote, Steps, Pricing, Reviews } from "@/components/HomeSections";
 import Contact from "@/components/Contact";
-import FaqSection, { type FaqItem } from "@/components/FaqSection";
+import RelatedLinks from "@/components/RelatedLinks";
+import FaqSection,{ type FaqItem } from "@/components/FaqSection";
+
+// Canonique posée page par page : une page qui l'oublierait ne doit pas désigner l'accueil.
+export const metadata: Metadata = {
+  alternates: { canonical: "/" },
+};
 
 const FAQ_ITEMS: FaqItem[] = [
   {
@@ -40,6 +47,16 @@ export default function Home() {
       <Reviews />
       <FaqSection title="Biographe familiale : vos questions" items={FAQ_ITEMS} />
       <Contact />
+      <RelatedLinks
+        links={[
+          { href: "/biographe-versailles-yvelines", label: "Biographe à Versailles et dans les Yvelines" },
+          { href: "/biographe-paris", label: "Biographe à Paris et dans les Hauts-de-Seine" },
+          { href: "/pourquoi-ecrire-ses-memoires", label: "Pourquoi écrire ses mémoires" },
+          { href: "/conseils/ecrire-sa-biographie", label: "Écrire sa biographie seul ou avec un biographe" },
+          { href: "/conseils/ecrire-l-histoire-de-sa-famille", label: "Écrire l'histoire de sa famille" },
+          { href: "/conseils", label: "Tous les conseils pour écrire son histoire" },
+        ]}
+      />
     </>
   );
 }

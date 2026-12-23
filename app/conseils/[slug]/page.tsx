@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import Image from "next/image";
 import { notFound } from "next/navigation";
 import Navigation from "@/components/Navigation";
@@ -84,10 +85,11 @@ export default async function ArticlePage({ params }: Props) {
           <div className="container mx-auto px-6 max-w-3xl text-left">
             <h1 className="text-4xl md:text-6xl font-serif text-ink leading-tight mb-6">{article.title}</h1>
             <p className="text-navy-light">
-              Par <a href="/qui-suis-je" className="underline decoration-navy/40 underline-offset-4">Delphine de Lapeyrière</a>, biographe familiale ·{" "}
+              Par <Link href="/qui-suis-je" className="underline decoration-navy/40 underline-offset-4">Delphine de Lapeyrière</Link>, biographe familiale ·{" "}
               <time dateTime={article.datePublished}>
                 {new Date(article.datePublished).toLocaleDateString("fr-FR", { dateStyle: "long" })}
-              </time>
+              </time>{" "}
+              · <Link href="/conseils" className="underline decoration-navy/40 underline-offset-4">Tous les conseils</Link>
             </p>
           </div>
         </header>
@@ -108,12 +110,12 @@ export default async function ArticlePage({ params }: Props) {
 
             <div className="mt-16 p-8 bg-cream-dark rounded-2xl text-center">
               <p className="text-2xl font-serif text-ink mb-6">Envie de transmettre votre histoire ?</p>
-              <a
+              <Link
                 href="/contact"
                 className="btn-primary"
               >
                 Prendre rendez-vous
-              </a>
+              </Link>
             </div>
           </div>
         </div>

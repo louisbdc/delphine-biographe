@@ -8,7 +8,7 @@ import RelatedLinks from "@/components/RelatedLinks";
 export const metadata: Metadata = {
   title: { absolute: "Biographe à Versailles et dans les Yvelines | Delphine de Lapeyrière" },
   description:
-    "Biographe familiale basée dans les Yvelines, près de Versailles : entretiens chez vous à Versailles, dans les Yvelines, à Paris et dans les Hauts-de-Seine. 55 € de l'heure.",
+    "Biographe familiale basée dans les Yvelines, près de Versailles : entretiens chez vous, relecture de chaque chapitre, livre imprimé. 55 € de l'heure.",
   alternates: { canonical: "/biographe-versailles-yvelines" },
   openGraph: {
     title: "Biographe à Versailles et dans les Yvelines",
@@ -73,8 +73,8 @@ export default function BiographeVersaillesYvelines() {
             <h2 className={H2}>Où se passent les entretiens&nbsp;?</h2>
             <p>
               Chez vous, de préférence&nbsp;: à Versailles, au Chesnay-Rocquencourt, à Saint-Cyr-l&apos;École, à
-              Saint-Germain-en-Laye et partout dans les Yvelines, mais aussi à Paris et dans les Hauts-de-Seine. Si vous
-              préférez, nous pouvons nous retrouver dans un café, ou travailler en visio.
+              Saint-Germain-en-Laye et partout dans les Yvelines. Je suis aussi{" "}
+              <a href="/biographe-paris" className={LINK}>biographe à Paris et dans les Hauts-de-Seine</a>. Si vous préférez, nous pouvons nous retrouver dans un café, ou travailler en visio.
             </p>
             <p className="mt-4">
               Ailleurs en France, je me déplace sur demande. Pour un parent qui habite loin, nous pouvons alterner les
@@ -134,8 +134,11 @@ export default function BiographeVersaillesYvelines() {
       <RelatedLinks
         links={[
           { href: "/offrir-une-biographie", label: "Offrir une biographie" },
-          { href: "/qui-suis-je", label: "Qui suis-je ?" },
-          { href: "/avis", label: "Avis clients" },
+          { href: "/qui-suis-je", label: "Le parcours de Delphine de Lapeyrière" },
+          { href: "/avis", label: "Avis sur mon travail de biographe" },
+          { href: "/exemple-biographie-familiale", label: "Exemples de biographies familiales" },
+          { href: "/conseils/choisir-son-biographe", label: "Comment choisir son biographe" },
+          { href: "/conseils/cadeau-noces-d-or-parents", label: "Cadeau de noces d'or pour ses parents" },
         ]}
       />
     </>

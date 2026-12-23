@@ -38,6 +38,11 @@ export default function Introduction() {
               Mon parcours de biographe
             </a>
           </p>
+          <p>
+            <a href="/exemple-biographie-familiale" className={linkClass}>
+              Lire des exemples de biographies familiales
+            </a>
+          </p>
         </div>
       </div>
     </section>

@@ -6,7 +6,7 @@ import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import RelatedLinks from "@/components/RelatedLinks";
 
 export const metadata: Metadata = {
-  title: { absolute: "Delphine de Lapeyrière, biographe familiale dans les Yvelines" },
+  title: { absolute: "Delphine de Lapeyrière : parcours d'une biographe familiale" },
   description: "Découvrez mon parcours de femme de marin à biographe familiale. Une passion pour l'écoute et l'écriture au service de votre histoire.",
   alternates: { canonical: "/qui-suis-je" },
   openGraph: {
@@ -60,7 +60,8 @@ export default function QuiSuisJe() {
                 <span className="block mt-3 text-3xl md:text-4xl leading-tight">Delphine de Lapeyrière, biographe familiale</span>
               </h1>
               <p className="text-xl text-navy-light leading-relaxed max-w-2xl">
-                Écrivain biographe dans les Yvelines, près de Versailles, formée à la Plume Académie. Passionnée des mots
+                Écrivain{" "}
+                <a href="/biographe-versailles-yvelines" className="text-navy-dark underline decoration-navy/40 underline-offset-4 hover:text-ink">biographe dans les Yvelines, près de Versailles</a>, formée à la Plume Académie. Passionnée des mots
                 et des histoires de vie, je suis prête à écouter la vôtre avec bienveillance et sensibilité.
               </p>
             </div>
@@ -218,6 +219,9 @@ export default function QuiSuisJe() {
         links={[
           { href: "/faire-ecrire-sa-biographie", label: "Comment faire écrire sa biographie" },
           { href: "/avis", label: "Les avis sur mon travail de biographe" },
+          { href: "/exemple-biographie-familiale", label: "Exemples de biographies familiales" },
+          { href: "/biographe-paris", label: "Biographe à Paris et dans les Hauts-de-Seine" },
+          { href: "/pourquoi-ecrire-ses-memoires", label: "Pourquoi écrire ses mémoires" },
           { href: "/tarif-biographe", label: "Le tarif d'un écrivain biographe" },
         ]}
       />

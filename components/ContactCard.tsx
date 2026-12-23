@@ -46,8 +46,10 @@ export default function ContactCard({ className = "", title = "Prendre rendez-vo
       <div>
         <Heading className="mb-6 font-serif text-[34px] font-medium leading-[1.12] text-ink md:text-[44px]">{title}</Heading>
         <p className="mb-8">
-          Je navigue à Versailles et en région parisienne mais je peux me déplacer plus loin sur demande.
-          N&apos;hésitez pas à me contacter pour une première discussion sans engagement.
+          Je navigue{" "}
+          <a href="/biographe-versailles-yvelines" className="text-navy-dark underline underline-offset-4 hover:text-ink">à Versailles et dans les Yvelines</a>,{" "}
+          <a href="/biographe-paris" className="text-navy-dark underline underline-offset-4 hover:text-ink">à Paris et dans les Hauts-de-Seine</a>,
+          mais je peux me déplacer plus loin sur demande. N&apos;hésitez pas à me contacter pour une première discussion sans engagement.
         </p>
         <p className="mb-1 text-[17px] text-navy-light">Par téléphone</p>
         <a href="tel:+33619426686" className="font-serif text-[34px] font-medium text-ink">

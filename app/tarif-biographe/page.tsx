@@ -1,3 +1,4 @@
+import Link from "next/link";
 import Navigation from "@/components/Navigation";
 import { Metadata } from "next";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
@@ -76,6 +77,7 @@ const FAQ_ITEMS: FaqItem[] = [
   },
 ];
 
+const LINK = "text-navy-dark underline decoration-navy/40 underline-offset-4 hover:text-ink";
 const HOURLY_RATE = 55;
 const HOURS_PER_SESSION = 8;
 const SESSION_PRICE = HOURLY_RATE * HOURS_PER_SESSION;
@@ -232,7 +234,7 @@ export default function Combien() {
 
           <div className="grid md:grid-cols-2 gap-8 items-stretch">
             {/* Scénario 1 */}
-            <a
+            <Link
               href="/contact"
               className="group relative bg-white p-8 rounded-2xl shadow-sm hover:shadow-2xl hover:-translate-y-2 hover:scale-[1.02] transition-all duration-300 flex flex-col h-full focus:outline-none focus-visible:ring-2 focus-visible:ring-navy focus-visible:ring-offset-2"
             >
@@ -250,10 +252,10 @@ export default function Combien() {
                   Me contacter
                 </span>
               </div>
-            </a>
+            </Link>
 
             {/* Scénario 2 */}
-            <a
+            <Link
               href="/contact"
               className="group relative bg-white p-8 rounded-2xl shadow-sm hover:shadow-2xl hover:-translate-y-2 hover:scale-[1.02] transition-all duration-300 flex flex-col h-full focus:outline-none focus-visible:ring-2 focus-visible:ring-navy focus-visible:ring-offset-2"
             >
@@ -271,7 +273,7 @@ export default function Combien() {
                   Me contacter
                 </span>
               </div>
-            </a>
+            </Link>
           </div>
         </div>
       </section>
@@ -310,6 +312,23 @@ export default function Combien() {
         </div>
       </section>
 
+      <section className="pb-20">
+        <div className="container mx-auto px-6 max-w-3xl space-y-5 text-lg text-navy-light leading-relaxed">
+          <h2 className="text-3xl md:text-4xl font-serif font-medium text-ink leading-tight">
+            Ce que vous payez&nbsp;: une heure d&apos;écoute, sept heures d&apos;écriture
+          </h2>
+          <p>
+            Un entretien ne donne pas un chapitre. Les souvenirs arrivent dans le désordre, se répètent, se complètent
+            d&apos;une séance à l&apos;autre. Après chaque rencontre, je reprends mes notes, je vérifie un nom ou une date sur
+            l&apos;enregistrement, je construis le récit et je l&apos;écris en gardant votre ton. Vous le relisez, je corrige.
+          </p>
+          <p>
+            Si votre budget est limité, vous pouvez choisir de raconter une seule période. Vous pouvez juger du résultat avec ces{" "}
+            <Link href="/exemple-biographie-familiale" className={LINK}>exemples de biographies familiales</Link>.
+          </p>
+        </div>
+      </section>
+
       {/* Comparer les tarifs des biographes */}
       <section className="py-20 bg-cream">
         <div className="container mx-auto px-6 max-w-4xl">
@@ -331,6 +350,11 @@ export default function Combien() {
           <p className="text-lg text-navy-light leading-relaxed mt-10">
             Quel que soit le mode de calcul, comparez ce que comprend le prix d&apos;une biographie&nbsp;: le nombre d&apos;entretiens, l&apos;écriture, les relectures avec vous, la mise en page et l&apos;impression. Chez moi, tout est compris dans le tarif horaire, sauf l&apos;impression, réglée directement à l&apos;imprimeur.
           </p>
+          <p className="text-lg text-navy-light leading-relaxed mt-4">
+            Le prix ne fait pas tout&nbsp;: voici{" "}
+            <Link href="/conseils/choisir-son-biographe" className={LINK}>comment choisir son biographe</Link>, et ce qui distingue un{" "}
+            <Link href="/conseils/biographe-prete-plume-ecrivain-public" className={LINK}>biographe d&apos;un écrivain public ou d&apos;un prête-plume</Link>.
+          </p>
         </div>
       </section>
 
@@ -347,7 +371,8 @@ export default function Combien() {
               <div>
                 <h3 className="text-xl font-serif text-ink mb-3 font-medium">L&apos;impression des livres</h3>
                 <p className="text-navy-light leading-relaxed mb-4">
-                  Ce coût est réglé directement à l&apos;imprimeur à la fin du projet. Le prix dépend du nombre de pages, de photos et de la qualité du papier.
+                  Ce coût est réglé directement à l&apos;imprimeur à la fin du projet. Le prix dépend du nombre de pages, de photos et de la qualité du papier. En savoir plus&nbsp;:{" "}
+                  <Link href="/conseils/imprimer-sa-biographie" className={LINK}>imprimer sa biographie</Link>.
                 </p>
                 <div className="bg-cream p-4 rounded-lg">
                   <p className="text-base font-bold text-ink mb-2">Exemples de tarifs unitaires :</p>
@@ -370,7 +395,9 @@ export default function Combien() {
               <div>
                 <h3 className="text-xl font-serif text-ink mb-3 font-medium">Déplacements</h3>
                 <p className="text-navy-light leading-relaxed mb-4">
-                  Basée dans le 78, je me déplace dans toute la France.
+                  Je suis <Link href="/biographe-versailles-yvelines" className={LINK}>biographe à Versailles et dans les Yvelines</Link>,
+                  mais aussi <Link href="/biographe-paris" className={LINK}>à Paris et dans les Hauts-de-Seine</Link>, et je me
+                  déplace dans toute la France.
                 </p>
                 <p className="text-navy-light leading-relaxed">
                   Si vous résidez en dehors de la région parisienne, les frais de transport (train/voiture) et éventuellement d&apos;hébergement seront à votre charge. Nous pouvons aussi alterner avec des séances en visio pour réduire ces coûts.
@@ -394,12 +421,12 @@ export default function Combien() {
             Discutons simplement de votre projet. Le premier contact est gratuit et sans engagement.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <a
+            <Link
               href="/contact"
               className="btn-primary"
             >
               Me contacter
-            </a>
+            </Link>
             <a
               href="tel:+33619426686"
               className="px-8 py-4 rounded-full text-ink font-medium hover:bg-white transition-all duration-300"
@@ -413,6 +440,9 @@ export default function Combien() {
         links={[
           { href: "/faire-ecrire-sa-biographie", label: "Faire écrire sa biographie : les étapes" },
           { href: "/offrir-une-biographie", label: "Offrir une biographie à ses parents" },
+          { href: "/conseils/combien-de-temps-ecrire-une-biographie", label: "Combien de temps pour écrire une biographie" },
+          { href: "/conseils/ecrire-sa-biographie", label: "Écrire sa biographie seul ou avec un biographe" },
+          { href: "/avis", label: "Avis sur mon travail de biographe" },
         ]}
       />
     </>

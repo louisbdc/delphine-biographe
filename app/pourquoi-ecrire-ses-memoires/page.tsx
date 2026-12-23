@@ -1,3 +1,4 @@
+import Link from "next/link";
 import Navigation from "@/components/Navigation";
 import Image from "next/image";
 import { Metadata } from "next";
@@ -23,6 +24,8 @@ export const metadata: Metadata = {
   },
 };
 
+const LINK = "text-navy-dark underline decoration-navy/40 underline-offset-4 hover:text-ink";
+
 export default function PourQuoi() {
   return (
     <>
@@ -45,8 +48,9 @@ export default function PourQuoi() {
             <p className="text-lg md:text-xl text-navy-light leading-relaxed max-w-3xl mb-12">
               Écrire ses mémoires, c&apos;est mettre en mots une vie pour qu&apos;elle ne se perde pas&nbsp;: raconter son
               histoire de famille à ses enfants et petits-enfants, laisser une trace d&apos;une époque, parfois aussi
-              apaiser un souvenir. Que vous écriviez seul ou avec une biographe, ce récit de vie devient un livre que
-              l&apos;on se transmet.
+              apaiser un souvenir. Que vous écriviez{" "}
+              <Link href="/conseils/ecrire-sa-biographie" className={LINK}>seul ou avec une biographe</Link>, ce récit de vie
+              devient un livre que l&apos;on se transmet.
             </p>
 
             {/* Citation encadrée proprement */}
@@ -142,6 +146,48 @@ export default function PourQuoi() {
         </div>
       </section>
 
+      <section className="py-24">
+        <div className="container mx-auto px-6 max-w-3xl space-y-12 text-lg md:text-xl text-navy-light leading-relaxed">
+          <h2 className="text-3xl md:text-4xl font-serif font-medium text-ink leading-tight">
+            Quatre bonnes raisons d&apos;écrire ses mémoires
+          </h2>
+          <div>
+            <h3 className="mb-3 font-serif text-2xl font-medium text-ink">Répondre aux questions qu&apos;on ne vous a pas posées</h3>
+            <p>
+              À la mort de mes grands-parents, j&apos;ai voulu leur dédier un recueil. Mon seul regret est de ne pas les avoir
+              questionnés davantage&nbsp;: ils n&apos;étaient plus là pour me répondre. Écrire ses mémoires, c&apos;est
+              épargner ce regret à ses enfants. Pour lancer la conversation, voici{" "}
+              <Link href="/conseils/questions-a-poser-a-ses-grands-parents" className={LINK}>40 questions à poser à ses grands-parents</Link>.
+            </p>
+          </div>
+          <div>
+            <h3 className="mb-3 font-serif text-2xl font-medium text-ink">Dire d&apos;où l&apos;on vient</h3>
+            <p>
+              Un métier disparu, une maison vendue, un pays quitté&nbsp;: ce qui vous semble banal ne l&apos;est plus deux
+              générations plus tard. Votre récit peut aussi être le premier chapitre d&apos;un livre plus large, si vous
+              souhaitez <Link href="/conseils/ecrire-l-histoire-de-sa-famille" className={LINK}>écrire l&apos;histoire de votre famille</Link>.
+            </p>
+          </div>
+          <div>
+            <h3 className="mb-3 font-serif text-2xl font-medium text-ink">Mettre des mots sur une épreuve</h3>
+            <p>
+              Une période vous a marqué et vous aimeriez en laisser une trace&nbsp;? Rien n&apos;oblige à raconter toute sa
+              vie. Un <Link href="/exemple-biographie-familiale#nouvelle-vie" className={LINK}>récit peut s&apos;ouvrir sur le jour où tout a basculé</Link>,
+              et s&apos;arrêter là où vous le décidez.
+            </p>
+          </div>
+          <div>
+            <h3 className="mb-3 font-serif text-2xl font-medium text-ink">Laisser sa voix, pas seulement des dates</h3>
+            <p>
+              Un arbre généalogique donne des noms et des années. Des mémoires donnent une façon de parler, un humour, des
+              colères, des admirations. C&apos;est ce qui distingue des mémoires d&apos;une simple chronologie, comme
+              l&apos;explique cet article&nbsp;:{" "}
+              <Link href="/conseils/biographie-autobiographie-memoires" className={LINK}>biographie, autobiographie, mémoires</Link>.
+            </p>
+          </div>
+        </div>
+      </section>
+
       {/* Section "Passion & Émotion" */}
       <section className="py-24 relative">
         <div className="container mx-auto px-6 max-w-3xl">
@@ -178,12 +224,12 @@ export default function PourQuoi() {
                   «&nbsp;Coucher sur le papier quelques bribes de sa vie, un événement important ou sa vie entière est un magnifique cadeau à faire aux générations futures.&nbsp;»
                 </p>
                 <div className="text-center md:text-left">
-                  <a
+                  <Link
                     href="/offrir-une-biographie"
                     className="btn-primary"
                   >
-                    Offrir ce cadeau
-                  </a>
+                    Offrir une biographie
+                  </Link>
                 </div>
               </div>
             </div>

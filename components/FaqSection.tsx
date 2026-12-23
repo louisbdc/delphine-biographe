@@ -1,6 +1,7 @@
 export type FaqItem = {
   question: string;
   answer: string;
+  link?: { href: string; label: string };
 };
 
 type Props = {
@@ -39,7 +40,14 @@ export default function FaqSection({ title, items }: Props) {
                   +
                 </span>
               </summary>
-              <p className="pb-6 pr-10 text-lg text-navy-light leading-relaxed">{item.answer}</p>
+              <p className="pb-6 pr-10 text-lg text-navy-light leading-relaxed">
+                {item.answer}
+                {item.link && (
+                  <a href={item.link.href} className="mt-3 block text-navy-dark underline underline-offset-4 hover:text-ink">
+                    {item.link.label}
+                  </a>
+                )}
+              </p>
             </details>
           ))}
         </div>

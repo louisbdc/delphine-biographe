@@ -1,3 +1,4 @@
+import Link from "next/link";
 import Navigation from "@/components/Navigation";
 import Image from "next/image";
 import { Metadata } from "next";
@@ -11,7 +12,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/offrir-une-biographie" },
   openGraph: {
     title: "Offrir une biographie à ses parents ou grands-parents",
-    description: "Cadeau pour vos aînés, démarche personnelle ou simple envie de ne pas oublier : pour qui s'adresse une biographie familiale.",
+    description: "Cadeau pour vos aînés, démarche personnelle ou simple envie de ne pas oublier : à qui s'adresse une biographie familiale.",
     url: "/offrir-une-biographie",
     type: "article",
     images: [{ url: "/delphine_first_page.jpg", width: 1280, height: 879, alt: "Delphine de Lapeyrière, biographe familiale" }],
@@ -19,7 +20,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Offrir une biographie à ses parents ou grands-parents",
-    description: "Pour qui s'adresse une biographie familiale ?",
+    description: "À qui s'adresse une biographie familiale ?",
     images: ["/delphine_first_page.jpg"],
   },
 };
@@ -46,6 +47,8 @@ const FAQ_ITEMS: FaqItem[] = [
       "Oui. À la fin, vous commandez à l'imprimeur le nombre d'exemplaires que vous souhaitez, pour environ 17 € à 22 € par livre selon le nombre de pages.",
   },
 ];
+
+const LINK = "text-navy-dark underline decoration-navy/40 underline-offset-4 hover:text-ink";
 
 export default function PourQui() {
   return (
@@ -110,7 +113,7 @@ export default function PourQui() {
               <div className="relative z-10 h-[500px] w-full rounded-2xl overflow-hidden shadow-2xl">
                 <Image
                   src="/present_to_offer.jpg"
-                  alt="Un cadeau à offrir"
+                  alt="Paquet cadeau posé sur une table"
                   fill
                   sizes="(min-width: 768px) 40vw, 100vw"
                   className="object-cover"
@@ -204,6 +207,37 @@ export default function PourQui() {
         </div>
       </section>
 
+      <section className="bg-cream py-24">
+        <div className="container mx-auto px-6 max-w-3xl space-y-12 text-lg text-navy-light leading-relaxed">
+          <h2 className="text-3xl md:text-4xl font-serif font-medium text-ink leading-tight">Comment préparer ce cadeau</h2>
+          <div>
+            <h3 className="mb-3 font-serif text-2xl font-medium text-ink">En parler avant, plutôt que faire la surprise</h3>
+            <p>
+              C&apos;est votre parent qui va raconter&nbsp;: il faut qu&apos;il en ait envie. Dites-lui simplement ce que vous
+              aimeriez garder de lui, une époque, une histoire que vous lui avez toujours entendu raconter. S&apos;il hésite,
+              proposez-lui une première rencontre, sans rien décider.
+            </p>
+          </div>
+          <div>
+            <h3 className="mb-3 font-serif text-2xl font-medium text-ink">Choisir entre toute une vie et une période</h3>
+            <p>
+              Une dizaine d&apos;entretiens suffisent pour raconter l&apos;enfance, une guerre ou une rencontre&nbsp;; une vie
+              entière en demande quinze à vingt. Lisez ensemble ces{" "}
+              <Link href="/exemple-biographie-familiale" className={LINK}>exemples de biographies familiales</Link> pour vous faire une idée.
+            </p>
+          </div>
+          <div>
+            <h3 className="mb-3 font-serif text-2xl font-medium text-ink">S&apos;y prendre plusieurs mois à l&apos;avance</h3>
+            <p>
+              Pour un anniversaire ou une fête de famille, comptez large&nbsp;: voici{" "}
+              <Link href="/conseils/combien-de-temps-ecrire-une-biographie" className={LINK}>combien de temps il faut pour écrire une biographie</Link>.
+              Un anniversaire de mariage approche&nbsp;? Voyez les{" "}
+              <Link href="/conseils/cadeau-noces-d-or-parents" className={LINK}>idées de cadeau pour les noces d&apos;or de ses parents</Link>.
+            </p>
+          </div>
+        </div>
+      </section>
+
       <FaqSection title="Offrir une biographie : vos questions" items={FAQ_ITEMS} />
 
       {/* CTA Final */}
@@ -216,18 +250,20 @@ export default function PourQui() {
             Que vous souhaitiez offrir ce cadeau précieux ou l&apos;offrir à vous-même,
             je suis là pour vous accompagner dans cette belle aventure.
           </p>
-          <a
+          <Link
             href="/contact"
             className="btn-primary"
           >
             Me contacter
-          </a>
+          </Link>
         </div>
       </section>
           <RelatedLinks
         links={[
           { href: "/tarif-biographe", label: "Le tarif d'un écrivain biographe" },
+          { href: "/conseils/cadeau-grands-parents", label: "Idées de cadeaux pour ses grands-parents" },
           { href: "/pourquoi-ecrire-ses-memoires", label: "Pourquoi écrire ses mémoires" },
+          { href: "/avis", label: "Avis des familles sur les livres" },
           { href: "/conseils/questions-a-poser-a-ses-grands-parents", label: "Questions à poser à ses grands-parents" },
         ]}
       />

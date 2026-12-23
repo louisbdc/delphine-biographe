@@ -59,7 +59,8 @@ const FAQ_ITEMS: FaqItem[] = [
   {
     question: "Biographe, prête-plume ou écrivain public : quelle différence ?",
     answer:
-      "Le biographe écrit le récit d'une vie à partir d'entretiens, et le livre reste le vôtre. Le prête-plume (ou écrivain fantôme) écrit un livre signé par quelqu'un d'autre, souvent destiné à être publié. L'écrivain public rédige surtout des courriers et des documents administratifs. Pour transmettre vos souvenirs à votre famille, c'est le biographe familial qu'il vous faut.",
+      "Le biographe écrit le récit de votre vie à partir d'entretiens, pour votre famille. Le prête-plume et l'écrivain public répondent à d'autres besoins.",
+    link: { href: "/conseils/biographe-prete-plume-ecrivain-public", label: "Biographe, prête-plume ou écrivain public : qui fait quoi ?" },
   },
   {
     question: "Combien d'entretiens faut-il pour écrire une biographie ?",
@@ -70,6 +71,7 @@ const FAQ_ITEMS: FaqItem[] = [
     question: "À quel rythme se déroulent les entretiens ?",
     answer:
       "Je suggère un entretien tous les quinze jours maximum pour éviter de perdre le fil de vos souvenirs.",
+    link: { href: "/conseils/combien-de-temps-ecrire-une-biographie", label: "Combien de temps faut-il pour écrire une biographie ?" },
   },
   {
     question: "Les entretiens peuvent-ils se faire en visio ?",
@@ -85,6 +87,7 @@ const FAQ_ITEMS: FaqItem[] = [
     question: "Comment se passe l'impression du livre ?",
     answer:
       "Une fois votre récit validé, les photos choisies et le titre trouvé, j'envoie le fichier à un imprimeur qui imprime d'abord un bon à tirer. Après relecture et corrections éventuelles, vous commandez le nombre d'exemplaires que vous souhaitez.",
+    link: { href: "/conseils/imprimer-sa-biographie", label: "Imprimer sa biographie : prix, format et exemplaires" },
   },
 ];
 
@@ -146,6 +149,9 @@ export default function Comment() {
           { href: "/tarif-biographe", label: "Le tarif d'un écrivain biographe" },
           { href: "/avis", label: "Les avis de celles et ceux que j'ai accompagnés" },
           { href: "/conseils/ecrire-sa-biographie", label: "Écrire sa biographie : seul ou accompagné" },
+          { href: "/exemple-biographie-familiale", label: "Exemples de biographies familiales" },
+          { href: "/biographe-versailles-yvelines", label: "Biographe à Versailles et dans les Yvelines" },
+          { href: "/biographe-paris", label: "Biographe à Paris et dans les Hauts-de-Seine" },
         ]}
       />
     </>

@@ -67,7 +67,9 @@ export default function Avis() {
       </section>
           <RelatedLinks
         links={[
-          { href: "/qui-suis-je", label: "Qui est Delphine de Lapeyrière ?" },
+          { href: "/exemple-biographie-familiale", label: "Exemples de biographies familiales" },
+          { href: "/qui-suis-je", label: "Le parcours de Delphine de Lapeyrière" },
+          { href: "/conseils/choisir-son-biographe", label: "Comment choisir son biographe" },
           { href: "/tarif-biographe", label: "Le tarif d'un écrivain biographe" },
         ]}
       />

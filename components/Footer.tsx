@@ -6,6 +6,7 @@ const LINKS = [
   { href: "/offrir-une-biographie", label: "Offrir une biographie" },
   { href: "/faire-ecrire-sa-biographie", label: "Faire écrire sa biographie" },
   { href: "/tarif-biographe", label: "Tarif écrivain biographe" },
+  { href: "/exemple-biographie-familiale", label: "Exemples de biographies" },
   { href: "/avis", label: "Avis clients" },
   { href: "/conseils", label: "Conseils et articles" },
   { href: "/contact", label: "Contact" },
@@ -24,7 +25,11 @@ export default function Footer() {
           <p className="mt-2 text-[17px]">
             Biographe familiale à{" "}
             <a href="/biographe-versailles-yvelines" className={linkClass}>
-              Versailles, dans les Yvelines et en région parisienne
+              Versailles et dans les Yvelines
+            </a>
+            ,{" "}
+            <a href="/biographe-paris" className={linkClass}>
+              à Paris et dans les Hauts-de-Seine
             </a>
           </p>
           <p className="mt-6 text-[17px]">
