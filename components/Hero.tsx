@@ -50,7 +50,7 @@ export default function Hero() {
         <ul className="wrap grid gap-6 sm:grid-cols-2 lg:grid-cols-4 lg:gap-8">
           {FACTS.map((fact) => (
             <li key={fact.title} className="text-[17px] leading-snug">
-              <strong className="block text-[19px] text-ink">{fact.title}</strong>
+              <strong className="block text-[19px] text-ink">{fact.title}</strong>{" "}
               {fact.detail}
             </li>
           ))}

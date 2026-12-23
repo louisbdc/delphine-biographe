@@ -723,7 +723,8 @@ export const articles: Article[] = [
         <h2>Partir de la voix d’une seule personne</h2>
         <p>
           Si un parent ou un grand-parent peut encore raconter, son récit est la meilleure porte d’entrée. Il peut{" "}
-          <Link href="/conseils/comment-ecrire-ses-memoires" className={link}>écrire ses mémoires</Link> lui-même, ou me les
+          <Link href="/conseils/comment-ecrire-ses-memoires" className={link}>écrire ses mémoires</Link>{" "}
+          lui-même, ou me les
           confier&nbsp;: je l’écoute chez lui, j’écris, il relit. C’est ce que l’on appelle{" "}
           <Link href="/faire-ecrire-sa-biographie" className={link}>faire écrire sa biographie</Link>. Une fois le texte
           terminé, il reste à <Link href="/conseils/imprimer-sa-biographie" className={link}>l’imprimer pour toute la famille</Link>.

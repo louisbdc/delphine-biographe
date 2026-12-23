@@ -29,6 +29,10 @@ for (const path of paths) {
   }
   if (/<meta name="robots" content="[^"]*noindex/.test(html)) errors.push(`${path} : noindex dans le sitemap`);
 
+  // Le compilateur JSX supprime parfois l'espace après une balise : « Plume Académied'Anne ».
+  const glued = html.replace(/<script[\s\S]*?<\/script>/g, "").match(/[^<>]*<\/(?:a|strong|em|cite|time)>[A-Za-zÀ-ÿ][^<]{0,15}/);
+  if (glued) errors.push(`${path} : espace manquante « ${text(glued[0])} »`);
+
   const h1s = [...html.matchAll(/<h1[^>]*>([\s\S]*?)<\/h1>/g)].map(([, inner]) => text(inner));
   if (h1s.length !== 1) errors.push(`${path} : ${h1s.length} H1`);
   const values = {

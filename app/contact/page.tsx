@@ -66,7 +66,7 @@ export default function ContactPage() {
       />
       <Navigation />
 
-      <div className="wrap">
+      <div className="wrap section-intro">
         <h1 className="h1 mb-10">Contacter Delphine de Lapeyrière, biographe familiale</h1>
         <ContactCard />
       </div>
