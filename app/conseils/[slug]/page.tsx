@@ -6,6 +6,7 @@ import Navigation from "@/components/Navigation";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import RelatedLinks from "@/components/RelatedLinks";
 import { articles, getArticle } from "@/lib/articles";
+import { withHeadingIds } from "@/lib/headings";
 import { SITE_URL } from "@/lib/schema";
 
 interface Props {
@@ -46,12 +47,19 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 // Styles du corps d'article : le contenu vient de lib/articles.tsx en JSX brut.
 const PROSE =
-  "space-y-6 text-lg text-navy-light leading-relaxed [&_h2]:text-3xl [&_h2]:font-serif [&_h2]:font-medium [&_h2]:text-ink [&_h2]:pt-6 [&_ul]:list-disc [&_ol]:list-decimal [&_ul]:pl-6 [&_ol]:pl-6 [&_li]:mb-2 [&_strong]:text-navy";
+  "space-y-6 text-lg leading-[1.65] [&_h2]:pt-6 [&_h2]:font-serif [&_h2]:text-[1.7rem] [&_h2]:font-medium [&_h2]:leading-tight [&_h2]:text-ink [&_ul]:list-disc [&_ol]:list-decimal [&_ul]:pl-6 [&_ol]:pl-6 [&_li]:mb-2 [&_strong]:text-ink";
+
+// Au-delà de ce nombre de H2, l'article affiche un sommaire.
+const MAX_HEADINGS_WITHOUT_SUMMARY = 5;
+
+const formatDate = (date: string) => new Date(date).toLocaleDateString("fr-FR", { dateStyle: "long", timeZone: "UTC" });
 
 export default async function ArticlePage({ params }: Props) {
   const article = getArticle((await params).slug);
   if (!article) notFound();
 
+  const { content, headings } = withHeadingIds(article.content);
+  const updated = article.dateModified && article.dateModified !== article.datePublished ? article.dateModified : null;
   const url = `${SITE_URL}/conseils/${article.slug}`;
   const schema = {
     "@context": "https://schema.org",
@@ -80,39 +88,45 @@ export default async function ArticlePage({ params }: Props) {
       />
       <Navigation />
 
-      <article>
-        <header className="section">
-          <div className="wrap-read">
-            <h1 className="h1 mb-6">{article.title}</h1>
-            <p className="text-navy-light">
-              Par <Link href="/qui-suis-je" className="underline decoration-navy/40 underline-offset-4">Delphine de Lapeyrière</Link>, biographe familiale ·{" "}
-              <time dateTime={article.datePublished}>
-                {new Date(article.datePublished).toLocaleDateString("fr-FR", { dateStyle: "long" })}
-              </time>{" "}
-              · <Link href="/conseils" className="underline decoration-navy/40 underline-offset-4">Tous les conseils</Link>
+      <article className="section-intro">
+        <div className="wrap-read">
+          <h1 className="h1 mb-5">{article.title}</h1>
+          <div className="max-w-[620px]">
+            <p className="mb-6 text-ink">{article.intro}</p>
+            <p className="mb-8 text-base">
+              Par <Link href="/qui-suis-je" className="link">Delphine de Lapeyrière</Link>, biographe familiale ·{" "}
+              {updated ? "mis à jour le" : "publié le"}{" "}
+              <time dateTime={updated ?? article.datePublished}>{formatDate(updated ?? article.datePublished)}</time>{" "}
+              · <Link href="/conseils" className="link">Tous les conseils</Link>
             </p>
-          </div>
-        </header>
-
-        <div className="section bg-white">
-          <div className="wrap-read">
             <Image
               src={article.image}
               alt={article.imageAlt}
               width={1280}
-              height={684}
-              sizes="(min-width: 768px) 768px, 100vw"
-              className="rounded-card shadow-card w-full h-auto mb-12"
+              height={720}
+              sizes="(min-width: 768px) 620px, 100vw"
+              className="mb-10 aspect-[16/9] w-full rounded-card object-cover"
               priority
             />
-            <p className="text-xl text-navy-light leading-relaxed mb-8">{article.intro}</p>
-            <div className={PROSE}>{article.content}</div>
+            {headings.length > MAX_HEADINGS_WITHOUT_SUMMARY && (
+              <nav aria-labelledby="sommaire" className="mb-10">
+                <h2 id="sommaire" className="h3 mb-3">Dans cet article</h2>
+                <ul>
+                  {headings.map((heading) => (
+                    <li key={heading.id}>
+                      <a href={`#${heading.id}`} className="link inline-flex min-h-[44px] items-center text-lg">{heading.label}</a>
+                    </li>
+                  ))}
+                </ul>
+              </nav>
+            )}
+            <div className={PROSE}>{content}</div>
 
-            <div className="mt-16 p-8 bg-cream-dark rounded-card">
+            <div className="mt-14 p-6 md:p-8 bg-cream-dark rounded-card">
               <p className="h3 mb-6">{article.callToAction}</p>
               <Link
                 href="/contact"
-                className="btn-primary"
+                className="btn-primary px-6 sm:px-10"
               >
                 Prendre rendez-vous
               </Link>
