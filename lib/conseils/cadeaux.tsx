@@ -356,7 +356,7 @@ export const cadeaux: Article[] = [
         <p>Toutes les histoires ne sont pas simples. Un geste sobre vaut mieux qu’une déclaration forcée&nbsp;: une carte, une promenade, une question bienveillante. Un cadeau n’a pas à réparer, il peut seulement ouvrir une porte.</p>
 
         <h2>Et pour une mère qui dit avoir tout</h2>
-        <p>C’est un cas à part entière, et il a son article&nbsp;: <Link href="/conseils/cadeau-parents-qui-ont-tout" className={link}>que offrir à des parents qui ont tout</Link>. Pour les pères, voyez les <Link href="/conseils/cadeau-fete-des-peres" className={link}>idées de fête des pères</Link>.</p>
+        <p>C’est un cas à part entière, et il a son article&nbsp;: <Link href="/conseils/cadeau-parents-qui-ont-tout" className={link}>quel cadeau offrir à des parents qui ont tout</Link>. Pour les pères, voyez les <Link href="/conseils/cadeau-fete-des-peres" className={link}>idées de fête des pères</Link>.</p>
       </>
     ),
     callToAction: "Que savez-vous de la vie de votre mère avant votre naissance ?",

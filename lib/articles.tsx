@@ -784,7 +784,7 @@ const firstArticles: Article[] = [
       { href: "/conseils/imprimer-sa-biographie", label: "Imprimer sa biographie" },
       { href: "/conseils/cadeau-noces-de-diamant", label: "Cadeau de noces de diamant" },
       { href: "/conseils/discours-anniversaire-80-ans", label: "Discours d’anniversaire de 80 ans" },
-      { href: "/conseils/cadeau-parents-qui-ont-tout", label: "Que offrir à des parents qui ont tout" },
+      { href: "/conseils/cadeau-parents-qui-ont-tout", label: "Quel cadeau offrir à des parents qui ont tout" },
     ],
   },
   {
