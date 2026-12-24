@@ -1,11 +1,16 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
+import ComparisonTable from "@/components/ComparisonTable";
 
 // Articles de la rubrique « Conseils ». Chaque article cible un mot-clé réservé dans
 // docs/seo-mots-cles.md : en ajouter un ici = le retirer de la liste « réservés ».
 // Règle : aucun chiffre ni anecdote qui ne figure pas déjà sur le site ou n'ait été validé par Delphine.
+export type ArticleGroup = "ecrire" | "biographe" | "offrir";
+
 export interface Article {
   slug: string;
+  group: ArticleGroup; // rubrique de la page /conseils
+  featured?: true; // un seul par groupe : mis en avant sur /conseils
   title: string;
   description: string;
   datePublished: string; // ISO 8601 (AAAA-MM-JJ)
@@ -23,6 +28,8 @@ const link = "text-navy-dark underline decoration-navy/40 underline-offset-4 hov
 export const articles: Article[] = [
   {
     slug: "questions-a-poser-a-ses-grands-parents",
+    group: "offrir",
+    featured: true,
     title: "Questions à poser à ses grands-parents : 40 idées",
     description:
       "Les bonnes questions à poser à ses grands-parents pour recueillir leurs souvenirs : enfance, jeunesse, travail, famille, valeurs. Conseils d'une biographe familiale.",
@@ -146,6 +153,7 @@ export const articles: Article[] = [
   },
   {
     slug: "ecrire-sa-biographie",
+    group: "ecrire",
     title: "Écrire sa biographie : seul ou avec un biographe ?",
     description:
       "Écrire sa biographie soi-même ou la confier à un biographe : le temps, le budget, la relecture. Quatre questions simples pour choisir ce qui vous convient.",
@@ -210,6 +218,7 @@ export const articles: Article[] = [
   },
   {
     slug: "cadeau-grands-parents",
+    group: "offrir",
     title: "Cadeau pour ses grands-parents : 10 idées qui ont du sens",
     description:
       "Un cadeau original pour sa grand-mère ou son grand-père qui a déjà tout : 10 idées personnalisées autour de leurs souvenirs, de l'album photo à la biographie.",
@@ -263,6 +272,8 @@ export const articles: Article[] = [
   },
   {
     slug: "comment-ecrire-ses-memoires",
+    group: "ecrire",
+    featured: true,
     title: "Comment écrire ses mémoires ou un livre sur sa vie ?",
     description:
       "Écrire un livre sur sa vie : par où commencer, quel plan suivre, comment trouver le ton et aller au bout. La méthode pas à pas d'une biographe familiale.",
@@ -345,16 +356,27 @@ export const articles: Article[] = [
   },
   {
     slug: "biographe-prete-plume-ecrivain-public",
+    group: "biographe",
     title: "Biographe, prête-plume, écrivain public : qui fait quoi ?",
     description:
       "Biographe familial, prête-plume (écrivain fantôme) ou écrivain public : trois métiers de l'écriture pour les autres, et lequel choisir pour raconter sa vie.",
     datePublished: "2026-12-16",
+    dateModified: "2026-12-23",
     image: "/first_contact2.jpg",
     imageAlt: "Premier rendez-vous autour d'un café",
     intro:
       "Le biographe familial écrit le récit de votre vie à partir d'entretiens, pour votre famille. Le prête-plume, aussi appelé écrivain fantôme, écrit un livre qui paraîtra sous le nom de quelqu'un d'autre, souvent pour être publié. L'écrivain public rédige surtout des courriers et des documents. Pour transmettre vos souvenirs, c'est le biographe qu'il vous faut.",
     content: (
       <>
+        <ComparisonTable
+          caption="Les trois métiers en un coup d’œil"
+          head={["Métier", "Il écrit", "Pour"]}
+          rows={[
+            ["Biographe familial", "Le récit de votre vie, à partir d’entretiens", "Vos proches"],
+            ["Prête-plume", "Un livre signé par quelqu’un d’autre", "Souvent, une publication en librairie"],
+            ["Écrivain public", "Lettres, démarches, CV, discours", "Les écrits du quotidien"],
+          ]}
+        />
         <h2>Le biographe familial</h2>
         <p>
           Il recueille vos souvenirs au cours d’entretiens, puis les met en forme en un récit fidèle à votre voix. Le livre
@@ -399,16 +421,28 @@ export const articles: Article[] = [
   },
   {
     slug: "biographie-autobiographie-memoires",
+    group: "ecrire",
     title: "Biographie, autobiographie, mémoires : quelle différence ?",
     description:
       "Définition simple de la biographie, de l'autobiographie, des mémoires et du récit de vie, avec des exemples, et ce que l'on appelle une biographie familiale.",
     datePublished: "2026-12-16",
+    dateModified: "2026-12-23",
     image: "/hero.jpg",
     imageAlt: "Main qui écrit au stylo plume",
     intro:
       "Une biographie est le récit de la vie d'une personne écrit par quelqu'un d'autre. Une autobiographie est le récit de sa propre vie, écrit par soi-même. Les mémoires racontent une vie à travers les événements et l'époque traversés. Le récit de vie, lui, désigne tout récit d'une existence, souvent recueilli à l'oral.",
     content: (
       <>
+        <ComparisonTable
+          caption="Quatre récits, quatre points de vue"
+          head={["Récit", "Qui écrit", "Ce qu’on y lit"]}
+          rows={[
+            ["Biographie", "Une autre personne", "La vie de quelqu’un"],
+            ["Autobiographie", "Soi-même", "Sa propre vie, sa personnalité"],
+            ["Mémoires", "Soi-même", "Les événements et l’époque traversés"],
+            ["Récit de vie", "Soi-même ou un autre", "Une existence, souvent racontée à l’oral"],
+          ]}
+        />
         <h2>La biographie</h2>
         <p>
           Du grec bios, la vie, et graphein, écrire&nbsp;: la biographie raconte la vie de quelqu’un, écrite par une autre
@@ -452,10 +486,12 @@ export const articles: Article[] = [
   },
   {
     slug: "combien-de-temps-ecrire-une-biographie",
+    group: "biographe",
     title: "Combien de temps faut-il pour écrire une biographie ?",
     description:
       "Combien de temps pour écrire une biographie avec une biographe : nombre d'entretiens, rythme, écriture, relecture et impression, étape par étape.",
     datePublished: "2026-12-17",
+    dateModified: "2026-12-23",
     image: "/writing_job.jpg",
     imageAlt: "Travail d'écriture d'une biographie",
     intro:
@@ -475,6 +511,15 @@ export const articles: Article[] = [
           d’un entretien par semaine, quinze séances prennent un peu moins de quatre mois&nbsp;; au rythme d’un
           entretien par quinzaine, vingt séances prennent un peu plus de neuf mois.
         </p>
+        <ComparisonTable
+          caption="Durée des entretiens selon le rythme"
+          head={["Projet", "Un par semaine", "Un par quinzaine"]}
+          rows={[
+            ["Récit ciblé, 10 séances", "Environ 2 mois et demi", "Environ 5 mois"],
+            ["Vie complète, 15 séances", "Environ 3 mois et demi", "Environ 7 mois"],
+            ["Vie complète, 20 séances", "Environ 4 mois et demi", "Environ 9 mois"],
+          ]}
+        />
         <h2>La relecture et l’impression</h2>
         <p>
           Comme vous relisez chaque chapitre au fil des entretiens, il n’y a pas de longue relecture à la fin. Une fois le
@@ -501,6 +546,7 @@ export const articles: Article[] = [
   },
   {
     slug: "imprimer-sa-biographie",
+    group: "biographe",
     title: "Imprimer sa biographie : prix, format et nombre d'exemplaires",
     description:
       "Comment imprimer sa biographie ou un livre de famille : bon à tirer, choix des photos, prix d'impression par livre et nombre d'exemplaires.",
@@ -549,6 +595,8 @@ export const articles: Article[] = [
   },
   {
     slug: "choisir-son-biographe",
+    group: "biographe",
+    featured: true,
     title: "Comment choisir son biographe : les questions à poser",
     description:
       "Choisir un écrivain biographe : la rencontre, l'écoute, la relecture, ce que comprend le prix et les questions à poser avant de se lancer.",
@@ -608,6 +656,7 @@ export const articles: Article[] = [
   },
   {
     slug: "cadeau-noces-d-or-parents",
+    group: "offrir",
     title: "Cadeau de noces d'or pour ses parents : 8 idées",
     description:
       "Quel cadeau offrir à ses parents pour leurs noces d'or ou de diamant ? 8 idées autour de leur histoire, à préparer en famille, et les questions à leur poser.",
@@ -676,6 +725,7 @@ export const articles: Article[] = [
   },
   {
     slug: "ecrire-l-histoire-de-sa-famille",
+    group: "ecrire",
     title: "Écrire l'histoire de sa famille : la méthode",
     description:
       "Écrire son histoire familiale pas à pas : choisir une branche, interroger les anciens, retrouver les documents, bâtir un plan et faire un livre que l'on lira.",
