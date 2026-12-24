@@ -5,13 +5,17 @@ import { notFound } from "next/navigation";
 import Navigation from "@/components/Navigation";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import RelatedLinks from "@/components/RelatedLinks";
-import { articles, getArticle } from "@/lib/articles";
+import ArticleList from "@/components/ArticleList";
+import { ARTICLE_GROUPS, articles, getArticle, type Article } from "@/lib/articles";
 import { withHeadingIds } from "@/lib/headings";
 import { SITE_URL } from "@/lib/schema";
 
 interface Props {
   params: Promise<{ slug: string }>;
 }
+
+const shareImageOf = (article: Article): string =>
+  article.image ?? ARTICLE_GROUPS.find(({ id }) => id === article.group)?.shareImage ?? "/partage/conseils.jpg";
 
 export const dynamicParams = false;
 
@@ -34,13 +38,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       type: "article",
       publishedTime: article.datePublished,
       authors: ["Delphine de Lapeyrière"],
-      images: [{ url: article.image, alt: article.imageAlt }],
+      images: [{ url: shareImageOf(article), alt: article.imageAlt ?? article.title }],
     },
     twitter: {
       card: "summary_large_image",
       title: article.title,
       description: article.description,
-      images: [article.image],
+      images: [shareImageOf(article)],
     },
   };
 }
@@ -67,7 +71,7 @@ export default async function ArticlePage({ params }: Props) {
     "@id": `${url}#article`,
     headline: article.title,
     description: article.description,
-    image: `${SITE_URL}${article.image}`,
+    image: `${SITE_URL}${shareImageOf(article)}`,
     datePublished: article.datePublished,
     dateModified: article.dateModified ?? article.datePublished,
     inLanguage: "fr-FR",
@@ -99,15 +103,17 @@ export default async function ArticlePage({ params }: Props) {
               <time dateTime={updated ?? article.datePublished}>{formatDate(updated ?? article.datePublished)}</time>{" "}
               · <Link href="/conseils" className="link whitespace-nowrap">Tous les conseils</Link>
             </p>
-            <Image
-              src={article.image}
-              alt={article.imageAlt}
-              width={1280}
-              height={720}
-              sizes="(min-width: 768px) 620px, 100vw"
-              className="mb-10 aspect-[16/9] w-full rounded-card object-cover"
-              priority
-            />
+            {article.image && (
+              <Image
+                src={article.image}
+                alt={article.imageAlt ?? ""}
+                width={1280}
+                height={720}
+                sizes="(min-width: 768px) 620px, 100vw"
+                className="mb-10 aspect-[16/9] w-full rounded-card object-cover"
+                priority
+              />
+            )}
             {headings.length > MAX_HEADINGS_WITHOUT_SUMMARY && (
               <nav aria-labelledby="sommaire" className="mb-10">
                 <h2 id="sommaire" className="h3 mb-3">Dans cet article</h2>
@@ -136,6 +142,10 @@ export default async function ArticlePage({ params }: Props) {
       </article>
 
       <RelatedLinks links={article.related} />
+      <ArticleList
+        group={article.group}
+        exclude={[article.slug, ...article.related.map(({ href }) => href.replace("/conseils/", ""))]}
+      />
     </>
   );
 }

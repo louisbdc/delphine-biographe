@@ -3,7 +3,7 @@ import Link from "next/link";
 import Navigation from "@/components/Navigation";
 import CallToAction from "@/components/CallToAction";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
-import { articles, type ArticleGroup } from "@/lib/articles";
+import { ARTICLE_GROUPS, articles } from "@/lib/articles";
 
 export const metadata: Metadata = {
   title: { absolute: "Conseils pour écrire et transmettre son histoire" },
@@ -18,12 +18,6 @@ export const metadata: Metadata = {
     images: [{ url: "/partage/conseils.jpg", width: 1200, height: 630, alt: "Lettres et actes anciens écrits à la plume" }],
   },
 };
-
-const GROUPS: { id: ArticleGroup; title: string }[] = [
-  { id: "ecrire", title: "Écrire soi-même" },
-  { id: "biographe", title: "Choisir un biographe et préparer le livre" },
-  { id: "offrir", title: "Offrir et transmettre" },
-];
 
 export default function Conseils() {
   return (
@@ -46,31 +40,29 @@ export default function Conseils() {
         </div>
       </section>
 
-      {GROUPS.map((group) => {
+      {ARTICLE_GROUPS.map((group) => {
         const inGroup = articles.filter((article) => article.group === group.id);
-        const featured = inGroup.filter((article) => article.featured);
+        const featured = inGroup.find((article) => article.featured);
         const others = inGroup.filter((article) => !article.featured);
         return (
           <section key={group.id} className="section">
             <div className="wrap">
               <h2 className="h2 mb-6">{group.title}</h2>
-              <div className="grid gap-8 md:grid-cols-2 md:gap-[72px]">
-                {featured.map((article) => (
-                  <div key={article.slug} className="self-start rounded-card bg-white p-7 shadow-card md:p-9">
-                    <h3 className="h3 mb-3">
-                      <Link href={`/conseils/${article.slug}`} className="link">{article.title}</Link>
-                    </h3>
-                    <p>{article.description}</p>
-                  </div>
+              {featured && (
+                <div className="mb-8 max-w-[760px] rounded-card bg-white p-7 shadow-card md:p-9">
+                  <h3 className="h3 mb-3">
+                    <Link href={`/conseils/${featured.slug}`} className="link">{featured.title}</Link>
+                  </h3>
+                  <p>{featured.description}</p>
+                </div>
+              )}
+              <ul className="grid gap-x-[72px] md:grid-cols-2">
+                {others.map((article) => (
+                  <li key={article.slug} className="border-b border-line">
+                    <Link href={`/conseils/${article.slug}`} className="link block py-4 text-xl leading-snug">{article.title}</Link>
+                  </li>
                 ))}
-                <ul className="divide-y divide-line self-start">
-                  {others.map((article) => (
-                    <li key={article.slug}>
-                      <Link href={`/conseils/${article.slug}`} className="link block py-4 text-xl leading-snug">{article.title}</Link>
-                    </li>
-                  ))}
-                </ul>
-              </div>
+              </ul>
             </div>
           </section>
         );

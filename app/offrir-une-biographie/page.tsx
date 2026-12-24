@@ -5,6 +5,7 @@ import { Metadata } from "next";
 import CallToAction from "@/components/CallToAction";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import FaqSection, { type FaqItem } from "@/components/FaqSection";
+import ArticleList from "@/components/ArticleList";
 import RelatedLinks from "@/components/RelatedLinks";
 
 export const metadata: Metadata = {
@@ -125,6 +126,11 @@ export default function PourQui() {
               <Link href="/conseils/cadeau-noces-d-or-parents" className="link">idées de cadeau pour les noces d’or de ses parents</Link>.
             </p>
           </div>
+          <div>
+            <h3 className="h3 mb-2">Trouver l’occasion qui convient</h3>
+            <p className="mb-4">Certains choisissent un <Link href="/conseils/cadeau-depart-retraite" className="link">départ à la retraite</Link>, les <Link href="/conseils/cadeau-80-ans" className="link">80 ans d’un parent</Link>, des <Link href="/conseils/cadeau-noces-de-diamant" className="link">noces de diamant</Link> ou <Link href="/conseils/cadeau-noel-grands-parents" className="link">Noël avec les grands-parents</Link>. D’autres préfèrent la <Link href="/conseils/cadeau-fete-des-meres" className="link">fête des mères</Link>, la <Link href="/conseils/cadeau-fete-des-peres" className="link">fête des pères</Link> ou la <Link href="/conseils/cadeau-fete-des-grands-meres" className="link">fête des grands-mères</Link>.</p>
+            <p>Vous hésitez encore&nbsp;? Ces articles comparent d’autres idées de cadeaux&nbsp;: pour ses <Link href="/conseils/cadeau-grands-parents" className="link">grands-parents</Link>, pour une <Link href="/conseils/cadeau-grand-mere" className="link">grand-mère</Link>, pour un <Link href="/conseils/cadeau-grand-pere" className="link">grand-père</Link>, pour une <Link href="/conseils/cadeau-personne-agee" className="link">personne âgée</Link> et pour des <Link href="/conseils/cadeau-parents-qui-ont-tout" className="link">parents qui ont tout</Link>.</p>
+          </div>
         </div>
       </section>
 
@@ -165,6 +171,7 @@ export default function PourQui() {
           { href: "/conseils/questions-a-poser-a-ses-grands-parents", label: "Questions à poser à ses grands-parents" },
         ]}
       />
+      <ArticleList group="offrir" />
     </>
   );
 }

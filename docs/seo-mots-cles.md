@@ -8,8 +8,8 @@ Sources : Search Console (90 j, déc. 2026), Google Keyword Planner (France, vol
 | `/` | biographe familiale (140), biographe (880) | écrivain biographe (70), Île-de-France. **Pas** de ville dans le title : elles ont leur page |
 | `/qui-suis-je` | Delphine de Lapeyrière | parcours, Plume Académie. **Pas** de lieu dans le title |
 | `/pourquoi-ecrire-ses-memoires` | écrire ses mémoires (210) | raconter sa vie (70), transmettre son histoire |
-| `/offrir-une-biographie` | offrir une biographie (10) | cadeau grands-parents (2 900), cadeau original grand-mère (140) |
-| `/faire-ecrire-sa-biographie` | faire écrire sa biographie (40) | récit de vie (320), biographe à domicile |
+| `/offrir-une-biographie` | offrir une biographie (10) | bon cadeau biographie. Cadeau grands-parents : voir l'article |
+| `/faire-ecrire-sa-biographie` | faire écrire sa biographie (40) | biographe à domicile |
 | `/tarif-biographe` | tarif écrivain biographe (GSC : 1re requête) | tarif biographe (30), prix d'une biographie, combien coûte une biographie, tarif écrivain privé, écrivain public tarif (50) |
 | `/biographe-versailles-yvelines` | biographe Versailles, biographe Yvelines (volume non mesurable, demande locale) | villes des Yvelines |
 | `/biographe-paris` | biographe Paris (210) | Hauts-de-Seine, 92 |
@@ -19,12 +19,52 @@ Sources : Search Console (90 j, déc. 2026), Google Keyword Planner (France, vol
 | `/conseils` | (hub des articles) | conseils écrire, transmettre son histoire |
 | `/conseils/questions-a-poser-a-ses-grands-parents` | questions à poser à ses grands-parents (10) | questions à poser à ses parents (20) |
 | `/conseils/ecrire-sa-biographie` | écrire sa biographie (90) | seul ou avec un biographe. Répond à « lequel choisir », jamais à « comment écrire » |
-| `/conseils/cadeau-grands-parents` | cadeau grands-parents (2 900) | cadeau personnalisé grands-parents (210), cadeau original grand-mère / grand-père |
+| `/conseils/cadeau-grands-parents` | cadeau grands-parents (2 900) | cadeau personnalisé grands-parents (210) |
 | `/conseils/comment-ecrire-ses-memoires` | comment écrire ses mémoires (40) | comment écrire un livre sur sa vie (110), écrire un livre sur sa vie (90), raconter sa vie dans un livre (70), écrire son autobiographie (50). Même intention : **ne pas** créer de page séparée |
 | `/conseils/biographe-prete-plume-ecrivain-public` | écrivain public (3 600) | prête-plume (210), écrivain fantôme (170), nègre littéraire (90) |
 | `/conseils/biographie-autobiographie-memoires` | biographie définition (880) | autobiographie (4 400, surtout scolaire), récit de vie, mémoires |
-| `/conseils/cadeau-noces-d-or-parents` | cadeau noces d'or (260), cadeau noces d'or parents (110) | noces de diamant (70) |
+| `/conseils/cadeau-noces-d-or-parents` | cadeau noces d'or (260), cadeau noces d'or parents (110) | — |
 | `/conseils/ecrire-l-histoire-de-sa-famille` | écrire son histoire familiale (30), écrire l'histoire de sa famille (10) | livre histoire de famille (110) |
+| `/conseils/recit-de-vie` | récit de vie (320) | récit de vie définition (30-40), récit de vie exemples (50) |
+| `/conseils/commencer-une-autobiographie` | comment commencer une autobiographie (30) | première phrase d'un livre (70), comment commencer un livre sur sa vie |
+| `/conseils/titre-autobiographie` | titre autobiographie (50) | titre pour un livre sur sa vie |
+| `/conseils/plan-livre-de-vie` | plan d'un livre (40), plan autobiographie (10) | sommaire d'autobiographie |
+| `/conseils/ecrire-souvenirs-d-enfance` | écrire ses souvenirs d'enfance (10) | raconter un souvenir d'enfance (10) |
+| `/conseils/ecrire-un-temoignage` | écrire un témoignage (70) | livre témoignage (590) |
+| `/conseils/ecriture-therapeutique` | écriture thérapeutique (210) | écrire pour se libérer (20) |
+| `/conseils/tenir-un-journal-intime` | journal intime adulte (590) | tenir un journal (70) |
+| `/conseils/ecrire-un-recit-de-voyage` | récit de voyage (590) | écrire un récit de voyage (10) |
+| `/conseils/parler-de-ses-proches-dans-un-livre` | parler de quelqu'un dans un livre (non mesuré) | secret de famille, vie privée |
+| `/conseils/livre-raconte-moi-ton-histoire` | raconte-moi ton histoire (1 900) | mamie raconte-moi (90), papi raconte-moi (20), livre à remplir grand-mère (10) |
+| `/conseils/enregistrer-retranscrire-entretien` | transcription audio (3 600) | retranscription entretien (260), interviewer ses grands-parents (10) |
+| `/conseils/boite-a-souvenirs` | boîte à souvenirs (1 900) | — |
+| `/conseils/capsule-temporelle-famille` | capsule temporelle (2 900) | — |
+| `/conseils/album-photo-souvenir` | album photo souvenir (320) | livre photo famille (50), numériser photos anciennes (30), légende album photo |
+| `/conseils/archives-familiales` | archives familiales (50) | lire une écriture ancienne |
+| `/conseils/frise-chronologique-de-vie` | ligne de vie (4 400, sens multiples) | frise chronologique vie (20), frise chronologique de sa vie |
+| `/conseils/livre-genealogique` | livre arbre généalogique (140) | livre de généalogie (50), livre généalogique à imprimer (30) |
+| `/conseils/transmission-familiale` | transmission intergénérationnelle (170) | transmission familiale (90), mémoire familiale (70) |
+| `/conseils/recettes-de-famille-livre` | recette de famille livre (20) | livre de recettes de famille |
+| `/conseils/retrouver-parcours-militaire` | retrouver parcours militaire (non mesuré, suggestion Google) | parcours militaire de mon grand-père |
+| `/conseils/lettre-a-ses-enfants` | lettre à mon fils (210) | lettre à ma mère (170), à mon père (90), à ma fille |
+| `/conseils/atelier-reminiscence` | atelier mémoire EHPAD (210) | atelier réminiscence (110) |
+| `/conseils/cadeau-grand-mere` | cadeau mamie (6 600), cadeau grand-mère (5 400) | cadeau original grand-mère (140) |
+| `/conseils/cadeau-grand-pere` | cadeau grand-père (2 400) | cadeau papi (880) |
+| `/conseils/cadeau-fete-des-grands-meres` | cadeau fête des grands-mères (1 600) | — |
+| `/conseils/cadeau-depart-retraite` | cadeau départ retraite (1 300) | cadeau retraite homme (1 600), femme (1 600) |
+| `/conseils/cadeau-80-ans` | cadeau 80 ans (non mesuré, suggestion Google) | cadeau 70 ans, 90 ans |
+| `/conseils/cadeau-personne-agee` | cadeau personne âgée (590) | cadeau maison de retraite (10) |
+| `/conseils/cadeau-noces-de-diamant` | cadeau noces de diamant (70) | noces d'émeraude (70), noces de platine |
+| `/conseils/cadeau-fete-des-meres` | cadeau fête des mères original (2 900) | — |
+| `/conseils/cadeau-fete-des-peres` | cadeau fête des pères original (2 400) | — |
+| `/conseils/cadeau-parents-qui-ont-tout` | cadeau pour ses parents (260) | cadeau commun parents (170), parents qui ont tout (10) |
+| `/conseils/cadeau-noel-grands-parents` | cadeau Noël grands-parents (480) | idée cadeau Noël grands-parents (320) |
+| `/conseils/eloge-funebre` | éloge funèbre (720) | texte hommage grand-mère (50), grand-père (10) |
+| `/conseils/discours-depart-retraite` | discours départ retraite (590) | — |
+| `/conseils/discours-anniversaire-80-ans` | discours 80 ans (non mesuré, suggestion Google) | discours noces d'or (30) |
+| `/conseils/mise-en-page-livre` | mise en page livre (320) | — |
+| `/conseils/autoedition-ou-tirage-prive` | autoédition (590) | faire éditer son livre (50), publier ses mémoires (10) |
+| `/conseils/relier-un-livre` | reliure livre (1 300) | faire relier un livre (140) |
 
 ## Mots-clés réservés (aucune page ne les cible aujourd'hui)
 
@@ -32,6 +72,9 @@ Sources : Search Console (90 j, déc. 2026), Google Keyword Planner (France, vol
 - autobiographie exemple (320) : écarté, recherche scolaire
 - biographie d'un proche disparu, parent qui perd la mémoire : seulement si Delphine accepte ces projets
 - biographie hospitalière (880) : seulement si Delphine propose ce service
+- hagiographie (9 900), autofiction (4 400), saga familiale (320) : recherches scolaires ou titres de romans
+- devenir biographe (70), formation biographe (110) : attire des consœurs, non des clients
+- passeur de mémoire (210) : noms d'associations
 - autres villes : pas de page par ville (pages satellites, contraires aux règles antispam de Google)
 
 ## Saisonnalité (Google Trends)
@@ -44,6 +87,10 @@ le calendrier scolaire (rentrée, révisions) : trafic peu qualifié, à capter 
 Chaque page se termine par un bloc « À lire aussi » (`components/RelatedLinks.tsx`) dont les liens
 portent le mot-clé principal de la page cible. Garder ce principe pour les futurs articles :
 un article qui parle de prix renvoie vers `/tarif-biographe` avec « tarif d'un écrivain biographe », etc.
+
+Les articles sont répartis en rubriques (`ARTICLE_GROUPS`). `components/ArticleList.tsx` relie chaque article
+à tous ceux de sa rubrique, et quatre pages principales listent la rubrique qui leur correspond.
+La carte des pages mères et filles est dans `docs/cocons.json`.
 
 Contrôle automatique : `npm run build && npm run check:seo` (canoniques, titres uniques, liens cassés,
 au moins 3 pages entrantes par page).

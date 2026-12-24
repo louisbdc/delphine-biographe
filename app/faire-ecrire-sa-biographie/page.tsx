@@ -1,3 +1,4 @@
+import Link from "next/link";
 import Navigation from "@/components/Navigation";
 import ProcessDiagram from "@/components/ProcessDiagram";
 import Timeline, { type TimelineItem } from "@/components/Timeline";
@@ -5,6 +6,7 @@ import { Metadata } from "next";
 import CallToAction from "@/components/CallToAction";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import FaqSection, { type FaqItem } from "@/components/FaqSection";
+import ArticleList from "@/components/ArticleList";
 import RelatedLinks from "@/components/RelatedLinks";
 
 export const metadata: Metadata = {
@@ -139,6 +141,13 @@ export default function Comment() {
         </div>
       </section>
 
+      <section className="section">
+        <div className="wrap-read">
+          <h2 className="h2 mb-6">Bien préparer son projet</h2>
+          <p>Avant de vous engager, prenez le temps de <Link href="/conseils/choisir-son-biographe" className="link">choisir votre biographe</Link>&nbsp;: l’écoute et la confiance comptent autant que la plume. Une fois le récit terminé, viendront la <Link href="/conseils/mise-en-page-livre" className="link">mise en page du livre</Link>, le choix de la <Link href="/conseils/relier-un-livre" className="link">reliure</Link>, puis la question de ses lecteurs, entre <Link href="/conseils/autoedition-ou-tirage-prive" className="link">tirage privé et autoédition</Link>.</p>
+        </div>
+      </section>
+
       <FaqSection title="Questions fréquentes" items={FAQ_ITEMS} />
 
       <CallToAction title="Commençons par un appel">
@@ -155,6 +164,7 @@ export default function Comment() {
           { href: "/biographe-paris", label: "Biographe à Paris et dans les Hauts-de-Seine" },
         ]}
       />
+      <ArticleList group="biographe" />
     </>
   );
 }

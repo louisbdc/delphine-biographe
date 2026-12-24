@@ -1,11 +1,25 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
 import ComparisonTable from "@/components/ComparisonTable";
+import { cadeaux } from "@/lib/conseils/cadeaux";
+import { discours } from "@/lib/conseils/discours";
+import { ecriture } from "@/lib/conseils/ecriture";
+import { livre } from "@/lib/conseils/livre";
+import { recueillir } from "@/lib/conseils/recueillir";
 
 // Articles de la rubrique « Conseils ». Chaque article cible un mot-clé réservé dans
 // docs/seo-mots-cles.md : en ajouter un ici = le retirer de la liste « réservés ».
 // Règle : aucun chiffre ni anecdote qui ne figure pas déjà sur le site ou n'ait été validé par Delphine.
-export type ArticleGroup = "ecrire" | "biographe" | "offrir";
+export type ArticleGroup = "ecrire" | "recueillir" | "offrir" | "discours" | "biographe";
+
+// Rubriques, dans l'ordre de la page /conseils. shareImage sert aux articles sans photo.
+export const ARTICLE_GROUPS: { id: ArticleGroup; title: string; shareImage: string }[] = [
+  { id: "ecrire", title: "Écrire sa vie", shareImage: "/partage/pourquoi-ecrire-ses-memoires.jpg" },
+  { id: "recueillir", title: "Recueillir et transmettre les souvenirs", shareImage: "/partage/conseils.jpg" },
+  { id: "offrir", title: "Offrir un cadeau qui a du sens", shareImage: "/partage/offrir-une-biographie.jpg" },
+  { id: "discours", title: "Discours et hommages", shareImage: "/partage/conseils.jpg" },
+  { id: "biographe", title: "Choisir un biographe et préparer le livre", shareImage: "/partage/faire-ecrire-sa-biographie.jpg" },
+];
 
 export interface Article {
   slug: string;
@@ -15,8 +29,8 @@ export interface Article {
   description: string;
   datePublished: string; // ISO 8601 (AAAA-MM-JJ)
   dateModified?: string; // à renseigner quand le texte change vraiment
-  image: string;
-  imageAlt: string;
+  image?: string;
+  imageAlt?: string;
   intro: string; // réponse directe, première phrase lue par Google et les IA
   content: ReactNode;
   callToAction: string; // phrase au-dessus du bouton, différente d'un article à l'autre
@@ -25,10 +39,10 @@ export interface Article {
 
 const link = "text-navy-dark underline decoration-navy/40 underline-offset-4 hover:text-ink";
 
-export const articles: Article[] = [
+const firstArticles: Article[] = [
   {
     slug: "questions-a-poser-a-ses-grands-parents",
-    group: "offrir",
+    group: "recueillir",
     featured: true,
     title: "Questions à poser à ses grands-parents : 40 idées",
     description:
@@ -142,6 +156,11 @@ export const articles: Article[] = [
           grands-parents</a>, ou <a href="/faire-ecrire-sa-biographie" className={link}>comment se déroule l’écriture
           d’une biographie</a>.
         </p>
+
+        <h2>Prolonger la conversation</h2>
+        <p>Pour ne rien perdre de leurs mots, apprenez à <Link href="/conseils/enregistrer-retranscrire-entretien" className={link}>enregistrer et retranscrire un entretien</Link>. S’ils préfèrent écrire, un <Link href="/conseils/livre-raconte-moi-ton-histoire" className={link}>livre «&nbsp;Raconte-moi ton histoire&nbsp;»</Link> leur conviendra, à condition de le remplir ensemble. En établissement, ces questions nourrissent un <Link href="/conseils/atelier-reminiscence" className={link}>atelier réminiscence</Link>.</p>
+        <p>Les objets font parler autant que les questions&nbsp;: composez une <Link href="/conseils/boite-a-souvenirs" className={link}>boîte à souvenirs</Link>, légendez un <Link href="/conseils/album-photo-souvenir" className={link}>album photo</Link>, notez les <Link href="/conseils/recettes-de-famille-livre" className={link}>recettes de famille</Link> ou préparez une <Link href="/conseils/capsule-temporelle-famille" className={link}>capsule temporelle</Link>. Une <Link href="/conseils/frise-chronologique-de-vie" className={link}>frise chronologique</Link> remet ensuite les récits dans l’ordre.</p>
+        <p>Les papiers complètent la mémoire. Vous pouvez classer vos <Link href="/conseils/archives-familiales" className={link}>archives familiales</Link>, retrouver un <Link href="/conseils/retrouver-parcours-militaire" className={link}>parcours militaire</Link> et réunir le tout dans un <Link href="/conseils/livre-genealogique" className={link}>livre généalogique</Link>. Enfin, une <Link href="/conseils/lettre-a-ses-enfants" className={link}>lettre à ses enfants</Link> est une belle façon de poursuivre la <Link href="/conseils/transmission-familiale" className={link}>transmission familiale</Link>.</p>
       </>
     ),
     callToAction: "Vous préférez confier ces entretiens à une biographe ?",
@@ -150,6 +169,10 @@ export const articles: Article[] = [
       { href: "/offrir-une-biographie", label: "Offrir une biographie à ses parents ou grands-parents" },
       { href: "/conseils/cadeau-grands-parents", label: "10 idées de cadeaux pour ses grands-parents" },
       { href: "/conseils/comment-ecrire-ses-memoires", label: "Comment écrire ses mémoires" },
+      { href: "/conseils/enregistrer-retranscrire-entretien", label: "Retranscrire un entretien audio" },
+      { href: "/conseils/livre-raconte-moi-ton-histoire", label: "Le livre « Raconte-moi ton histoire »" },
+      { href: "/conseils/boite-a-souvenirs", label: "Composer une boîte à souvenirs" },
+      { href: "/conseils/atelier-reminiscence", label: "Animer un atelier réminiscence" },
     ],
   },
   {
@@ -207,6 +230,7 @@ export const articles: Article[] = [
           <Link href="/exemple-biographie-familiale" className={link}>des exemples de biographies familiales</Link> et voyez{" "}
           <Link href="/conseils/choisir-son-biographe" className={link}>comment choisir son biographe</Link>.
         </p>
+        <p>Vous penchez pour l’écriture seul&nbsp;? Commencez par le <Link href="/conseils/plan-livre-de-vie" className={link}>plan d’une autobiographie</Link> et ces idées pour <Link href="/conseils/commencer-une-autobiographie" className={link}>commencer le récit</Link>.</p>
       </>
     ),
     callToAction: "Vous racontez, j’écris : en parler ne vous engage à rien.",
@@ -215,11 +239,15 @@ export const articles: Article[] = [
       { href: "/tarif-biographe", label: "Le tarif d’un écrivain biographe" },
       { href: "/conseils/choisir-son-biographe", label: "Comment choisir son biographe" },
       { href: "/exemple-biographie-familiale", label: "Exemples de biographies familiales" },
+      { href: "/conseils/recit-de-vie", label: "Le récit de vie, définition et méthode" },
+      { href: "/conseils/commencer-une-autobiographie", label: "Comment commencer une autobiographie" },
+      { href: "/conseils/plan-livre-de-vie", label: "Le plan d’une autobiographie" },
     ],
   },
   {
     slug: "cadeau-grands-parents",
     group: "offrir",
+    featured: true,
     title: "Cadeau pour ses grands-parents : 10 idées qui ont du sens",
     description:
       "Un cadeau original pour sa grand-mère ou son grand-père qui a déjà tout : 10 idées personnalisées autour de leurs souvenirs, de l’album photo à la biographie.",
@@ -261,6 +289,7 @@ export const articles: Article[] = [
           détaillé séance par séance. Et pour savoir comment l’annoncer et l’organiser, lisez comment{" "}
           <Link href="/offrir-une-biographie" className={link}>offrir une biographie à ses grands-parents</Link>.
         </p>
+        <p>Pour l’un des deux seulement, voyez les idées de cadeaux pour une <Link href="/conseils/cadeau-grand-mere" className={link}>grand-mère</Link> ou pour un <Link href="/conseils/cadeau-grand-pere" className={link}>grand-père</Link>&nbsp;; pour les fêtes, les <Link href="/conseils/cadeau-noel-grands-parents" className={link}>cadeaux de Noël pour ses grands-parents</Link>.</p>
       </>
     ),
     callToAction: "Et si vous leur offriez le livre de leur vie ?",
@@ -269,6 +298,10 @@ export const articles: Article[] = [
       { href: "/conseils/cadeau-noces-d-or-parents", label: "Cadeau de noces d’or pour ses parents" },
       { href: "/conseils/ecrire-l-histoire-de-sa-famille", label: "Écrire l’histoire de sa famille" },
       { href: "/tarif-biographe", label: "Le tarif d’un écrivain biographe" },
+      { href: "/conseils/cadeau-grand-mere", label: "Cadeau pour sa grand-mère" },
+      { href: "/conseils/cadeau-grand-pere", label: "Cadeau pour son grand-père" },
+      { href: "/conseils/cadeau-noel-grands-parents", label: "Cadeau de Noël pour ses grands-parents" },
+      { href: "/conseils/cadeau-personne-agee", label: "Cadeau pour une personne âgée" },
     ],
   },
   {
@@ -345,6 +378,11 @@ export const articles: Article[] = [
           <Link href="/conseils/ecrire-sa-biographie" className={link}>écrire sa biographie seul ou avec un biographe</Link>,
           et pour le déroulé pas à pas, voyez comment <Link href="/faire-ecrire-sa-biographie" className={link}>faire écrire sa biographie</Link>.
         </p>
+
+        <h2>Approfondir chaque étape</h2>
+        <p>Quatre articles détaillent le travail&nbsp;: établir le <Link href="/conseils/plan-livre-de-vie" className={link}>plan d’une autobiographie</Link>, trouver <Link href="/conseils/commencer-une-autobiographie" className={link}>comment commencer</Link>, <Link href="/conseils/ecrire-souvenirs-d-enfance" className={link}>écrire ses souvenirs d’enfance</Link> et choisir un <Link href="/conseils/titre-autobiographie" className={link}>titre</Link>.</p>
+        <p>D’autres formes vous conviendront peut-être mieux&nbsp;: le <Link href="/conseils/ecrire-un-temoignage" className={link}>témoignage</Link>, le <Link href="/conseils/ecrire-un-recit-de-voyage" className={link}>récit de voyage</Link>, le <Link href="/conseils/tenir-un-journal-intime" className={link}>journal intime</Link> ou le <Link href="/conseils/recit-de-vie" className={link}>récit de vie</Link> issu d’entretiens. L’article <Link href="/conseils/biographie-autobiographie-memoires" className={link}>biographie, autobiographie, mémoires</Link> explique ce qui les sépare.</p>
+        <p>Deux sujets demandent de la délicatesse&nbsp;: l’<Link href="/conseils/ecriture-therapeutique" className={link}>écriture thérapeutique</Link>, quand le récit touche à une épreuve, et la manière de <Link href="/conseils/parler-de-ses-proches-dans-un-livre" className={link}>parler de ses proches dans un livre</Link>.</p>
       </>
     ),
     callToAction: "Vous avez les souvenirs, mais vous préférez les raconter ?",
@@ -353,6 +391,10 @@ export const articles: Article[] = [
       { href: "/conseils/ecrire-l-histoire-de-sa-famille", label: "Écrire l’histoire de sa famille" },
       { href: "/conseils/biographie-autobiographie-memoires", label: "Biographie, autobiographie, mémoires : la différence" },
       { href: "/conseils/imprimer-sa-biographie", label: "Imprimer sa biographie" },
+      { href: "/conseils/plan-livre-de-vie", label: "Le plan d’une autobiographie" },
+      { href: "/conseils/commencer-une-autobiographie", label: "Comment commencer une autobiographie" },
+      { href: "/conseils/titre-autobiographie", label: "Trouver le titre d’une autobiographie" },
+      { href: "/conseils/ecrire-souvenirs-d-enfance", label: "Écrire ses souvenirs d’enfance" },
     ],
   },
   {
@@ -410,6 +452,7 @@ export const articles: Article[] = [
           comprend le prix. Voici le détail du <Link href="/tarif-biographe" className={link}>tarif d’un écrivain biographe</Link>,
           et la façon dont se déroulent les <Link href="/faire-ecrire-sa-biographie" className={link}>étapes pour faire écrire sa biographie</Link>.
         </p>
+        <p>Votre choix se porte sur une biographe&nbsp;? Voici <Link href="/conseils/choisir-son-biographe" className={link}>comment choisir son biographe</Link> et <Link href="/conseils/combien-de-temps-ecrire-une-biographie" className={link}>combien de temps faut-il pour écrire une biographie</Link>.</p>
       </>
     ),
     callToAction: "Vous hésitez encore ? Décrivez-moi votre projet.",
@@ -418,6 +461,8 @@ export const articles: Article[] = [
       { href: "/tarif-biographe", label: "Le tarif d’un écrivain biographe" },
       { href: "/qui-suis-je", label: "Le parcours de Delphine de Lapeyrière" },
       { href: "/biographe-versailles-yvelines", label: "Biographe à Versailles et dans les Yvelines" },
+      { href: "/conseils/recit-de-vie", label: "Le récit de vie, définition et méthode" },
+      { href: "/conseils/parler-de-ses-proches-dans-un-livre", label: "Parler de ses proches dans un livre" },
     ],
   },
   {
@@ -475,6 +520,7 @@ export const articles: Article[] = [
           votre façon de parler. Si vous voulez écrire la vôtre, voici <Link href="/conseils/comment-ecrire-ses-memoires" className={link}>comment écrire ses mémoires</Link>&nbsp;;
           si vous préférez la confier, découvrez comment <Link href="/faire-ecrire-sa-biographie" className={link}>faire écrire sa biographie</Link>.
         </p>
+        <p>Deux formes voisines ont leur propre article&nbsp;: le <Link href="/conseils/recit-de-vie" className={link}>récit de vie</Link>, né d’entretiens, et le <Link href="/conseils/ecrire-un-temoignage" className={link}>témoignage</Link>, centré sur une seule expérience.</p>
       </>
     ),
     callToAction: "Quel récit vous ressemble ? Cherchons-le ensemble.",
@@ -483,6 +529,9 @@ export const articles: Article[] = [
       { href: "/conseils/comment-ecrire-ses-memoires", label: "Comment écrire ses mémoires" },
       { href: "/conseils/ecrire-l-histoire-de-sa-famille", label: "Écrire l’histoire de sa famille" },
       { href: "/conseils/biographe-prete-plume-ecrivain-public", label: "Biographe, prête-plume ou écrivain public" },
+      { href: "/conseils/recit-de-vie", label: "Le récit de vie, définition et méthode" },
+      { href: "/conseils/ecrire-un-temoignage", label: "Écrire un témoignage" },
+      { href: "/conseils/commencer-une-autobiographie", label: "Comment commencer une autobiographie" },
     ],
   },
   {
@@ -535,6 +584,7 @@ export const articles: Article[] = [
           <Link href="/faire-ecrire-sa-biographie" className={link}>étapes pour faire écrire sa biographie</Link>{" "}
           sont détaillées ici.
         </p>
+        <p>Gardez aussi une marge pour la fabrication&nbsp;: la <Link href="/conseils/mise-en-page-livre" className={link}>mise en page</Link> et l’<Link href="/conseils/imprimer-sa-biographie" className={link}>impression</Link> viennent après la dernière relecture.</p>
       </>
     ),
     callToAction: "Une date en tête ? Voyons si le livre peut être prêt.",
@@ -543,6 +593,8 @@ export const articles: Article[] = [
       { href: "/tarif-biographe", label: "Le tarif d’un écrivain biographe" },
       { href: "/conseils/imprimer-sa-biographie", label: "Imprimer sa biographie" },
       { href: "/conseils/cadeau-noces-d-or-parents", label: "Cadeau de noces d’or pour ses parents" },
+      { href: "/conseils/enregistrer-retranscrire-entretien", label: "Retranscrire un entretien audio" },
+      { href: "/conseils/cadeau-80-ans", label: "Cadeau pour 80 ans" },
     ],
   },
   {
@@ -584,6 +636,7 @@ export const articles: Article[] = [
           dans le livre. Choisissez-les pour ce qu’elles racontent&nbsp;: un visage, une maison, un moment. Plus il y a
           de photos, plus le prix par exemplaire augmente.
         </p>
+        <p>Avant l’impression, soignez la <Link href="/conseils/mise-en-page-livre" className={link}>mise en page du livre</Link>, choisissez la <Link href="/conseils/relier-un-livre" className={link}>reliure</Link>, et décidez entre <Link href="/conseils/autoedition-ou-tirage-prive" className={link}>autoédition et tirage privé</Link>. Si le texte n’est pas encore écrit, voyez comment <Link href="/faire-ecrire-sa-biographie" className={link}>faire écrire sa biographie</Link>.</p>
       </>
     ),
     callToAction: "Avant l’impression, il y a un récit à écrire.",
@@ -592,6 +645,9 @@ export const articles: Article[] = [
       { href: "/conseils/combien-de-temps-ecrire-une-biographie", label: "Combien de temps pour écrire une biographie" },
       { href: "/offrir-une-biographie", label: "Offrir une biographie à ses parents ou grands-parents" },
       { href: "/exemple-biographie-familiale", label: "Exemples de biographies familiales" },
+      { href: "/conseils/mise-en-page-livre", label: "La mise en page d’un livre" },
+      { href: "/conseils/relier-un-livre", label: "Faire relier un livre" },
+      { href: "/conseils/autoedition-ou-tirage-prive", label: "Autoédition ou tirage privé" },
     ],
   },
   {
@@ -643,6 +699,7 @@ export const articles: Article[] = [
           <li>Que comprend le prix, et comment se règle-t-il&nbsp;?</li>
           <li>Qui s’occupe de l’impression, et combien coûte un exemplaire&nbsp;?</li>
         </ul>
+        <p>Pour situer les métiers, lisez les différences entre <Link href="/conseils/biographe-prete-plume-ecrivain-public" className={link}>biographe, prête-plume et écrivain public</Link>. Pour prévoir votre calendrier, voyez <Link href="/conseils/combien-de-temps-ecrire-une-biographie" className={link}>combien de temps demande une biographie</Link>, puis les étapes pour <Link href="/faire-ecrire-sa-biographie" className={link}>faire écrire sa biographie</Link>.</p>
       </>
     ),
     callToAction: "Posez-moi vos questions, de vive voix.",
@@ -653,6 +710,8 @@ export const articles: Article[] = [
       { href: "/biographe-paris", label: "Biographe à Paris et dans les Hauts-de-Seine" },
       { href: "/biographe-versailles-yvelines", label: "Biographe à Versailles et dans les Yvelines" },
       { href: "/qui-suis-je", label: "Le parcours de Delphine de Lapeyrière" },
+      { href: "/conseils/recit-de-vie", label: "Le récit de vie, définition et méthode" },
+      { href: "/conseils/parler-de-ses-proches-dans-un-livre", label: "Parler de ses proches dans un livre" },
     ],
   },
   {
@@ -714,6 +773,7 @@ export const articles: Article[] = [
           soixante ans, préférez ce qui demande peu de déplacements&nbsp;: les lettres, l’album, les entretiens à la
           maison.
         </p>
+        <p>Pour quarante, soixante ou soixante-dix ans de mariage, un autre article traite des <Link href="/conseils/cadeau-noces-de-diamant" className={link}>noces d’émeraude, de diamant et de platine</Link>. Et si vos parents disent n’avoir besoin de rien, voyez <Link href="/conseils/cadeau-parents-qui-ont-tout" className={link}>quel cadeau offrir à des parents qui ont tout</Link>.</p>
       </>
     ),
     callToAction: "Racontez-moi l’histoire de vos parents.",
@@ -722,11 +782,14 @@ export const articles: Article[] = [
       { href: "/conseils/cadeau-grands-parents", label: "10 idées de cadeaux pour ses grands-parents" },
       { href: "/conseils/ecrire-l-histoire-de-sa-famille", label: "Écrire l’histoire de sa famille" },
       { href: "/conseils/imprimer-sa-biographie", label: "Imprimer sa biographie" },
+      { href: "/conseils/cadeau-noces-de-diamant", label: "Cadeau de noces de diamant" },
+      { href: "/conseils/discours-anniversaire-80-ans", label: "Discours d’anniversaire de 80 ans" },
+      { href: "/conseils/cadeau-parents-qui-ont-tout", label: "Que offrir à des parents qui ont tout" },
     ],
   },
   {
     slug: "ecrire-l-histoire-de-sa-famille",
-    group: "ecrire",
+    group: "recueillir",
     title: "Écrire l’histoire de sa famille : la méthode",
     description:
       "Écrire son histoire familiale pas à pas : choisir une branche, interroger les anciens, retrouver les documents, bâtir un plan et faire un livre que l’on lira.",
@@ -792,6 +855,7 @@ export const articles: Article[] = [
           <Link href="/faire-ecrire-sa-biographie" className={link}>faire écrire sa biographie</Link>. Une fois le texte
           terminé, il reste à <Link href="/conseils/imprimer-sa-biographie" className={link}>l’imprimer pour toute la famille</Link>.
         </p>
+        <p>Pour rassembler la matière, voyez comment classer ses <Link href="/conseils/archives-familiales" className={link}>archives familiales</Link>, retrouver un <Link href="/conseils/retrouver-parcours-militaire" className={link}>parcours militaire</Link> et composer un <Link href="/conseils/livre-genealogique" className={link}>livre généalogique</Link>.</p>
       </>
     ),
     callToAction: "Par qui commencer dans votre famille ? Parlons-en.",
@@ -800,9 +864,15 @@ export const articles: Article[] = [
       { href: "/exemple-biographie-familiale", label: "Exemples de biographies familiales" },
       { href: "/conseils/questions-a-poser-a-ses-grands-parents", label: "Questions à poser à ses grands-parents" },
       { href: "/tarif-biographe", label: "Le tarif d’un écrivain biographe" },
+      { href: "/conseils/livre-genealogique", label: "Faire un livre généalogique" },
+      { href: "/conseils/archives-familiales", label: "Classer ses archives familiales" },
+      { href: "/conseils/retrouver-parcours-militaire", label: "Retrouver un parcours militaire" },
+      { href: "/conseils/transmission-familiale", label: "La transmission familiale" },
     ],
   },
 ];
+
+export const articles: Article[] = [...firstArticles, ...ecriture, ...recueillir, ...cadeaux, ...discours, ...livre];
 
 export function getArticle(slug: string): Article | undefined {
   return articles.find((article) => article.slug === slug);
