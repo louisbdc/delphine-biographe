@@ -36,7 +36,7 @@ export const articles: Article[] = [
     datePublished: "2026-12-13",
     dateModified: "2026-12-23",
     image: "/entretien.jpg",
-    imageAlt: "Entretien de biographie autour d’une table",
+    imageAlt: "Entretien de biographie près d’une cheminée",
     intro:
       "Pour recueillir les souvenirs de ses grands-parents, mieux vaut poser des questions ouvertes, une période de vie à la fois, en commençant par l’enfance : où ils sont nés, la maison, l’école, les jeux. Voici 40 questions classées par thème, et quelques conseils pour que la conversation vienne naturellement.",
     content: (
@@ -160,7 +160,7 @@ export const articles: Article[] = [
     datePublished: "2026-12-13",
     dateModified: "2026-12-23",
     image: "/writing_job.jpg",
-    imageAlt: "Cahier et stylo pour écrire le récit d’une vie",
+    imageAlt: "Des mains sur le clavier d’un ordinateur portable",
     intro:
       "Écrivez seul si vous aimez écrire et si vous avez du temps devant vous. Faites-vous accompagner si vous préférez parler, si la page blanche vous arrête ou si le livre est destiné à un parent qui n’écrira pas. Voici ce que chaque choix demande vraiment.",
     content: (
@@ -280,7 +280,7 @@ export const articles: Article[] = [
     datePublished: "2026-12-16",
     dateModified: "2026-12-23",
     image: "/to_not_forget.jpg",
-    imageAlt: "Carnet et souvenirs posés sur une table",
+    imageAlt: "Lettres et actes anciens écrits à la plume",
     intro:
       "Pour écrire ses mémoires, le plus simple est de commencer par une liste de souvenirs, sans ordre, puis de les regrouper par périodes de vie et d’en écrire un à la fois, un peu chaque semaine. Inutile de commencer par la naissance ni de viser la perfection : le récit se construit au fil des souvenirs.",
     content: (
@@ -363,7 +363,7 @@ export const articles: Article[] = [
     datePublished: "2026-12-16",
     dateModified: "2026-12-23",
     image: "/first_contact2.jpg",
-    imageAlt: "Premier rendez-vous autour d’un café",
+    imageAlt: "Deux tasses et des biscuits sur une table basse",
     intro:
       "Le biographe familial écrit le récit de votre vie à partir d’entretiens, pour votre famille. Le prête-plume, aussi appelé écrivain fantôme, écrit un livre qui paraîtra sous le nom de quelqu’un d’autre, souvent pour être publié. L’écrivain public rédige surtout des courriers et des documents. Pour transmettre vos souvenirs, c’est le biographe qu’il vous faut.",
     content: (
@@ -428,7 +428,7 @@ export const articles: Article[] = [
     datePublished: "2026-12-16",
     dateModified: "2026-12-23",
     image: "/hero.jpg",
-    imageAlt: "Main qui écrit au stylo plume",
+    imageAlt: "Une main écrit au stylo plume",
     intro:
       "Une biographie est le récit de la vie d’une personne écrit par quelqu’un d’autre. Une autobiographie est le récit de sa propre vie, écrit par soi-même. Les mémoires racontent une vie à travers les événements et l’époque traversés. Le récit de vie, lui, désigne tout récit d’une existence, souvent recueilli à l’oral.",
     content: (
@@ -493,7 +493,7 @@ export const articles: Article[] = [
     datePublished: "2026-12-17",
     dateModified: "2026-12-23",
     image: "/writing_job.jpg",
-    imageAlt: "Travail d’écriture d’une biographie",
+    imageAlt: "Des mains sur le clavier d’un ordinateur portable",
     intro:
       "Une biographie complète demande quinze à vingt entretiens d’une heure, un récit ciblé une dizaine. À raison d’un entretien par semaine ou par quinzaine, il faut donc compter plusieurs mois d’entretiens, puis le temps de la mise en page et de l’impression.",
     content: (
@@ -603,7 +603,7 @@ export const articles: Article[] = [
     datePublished: "2026-12-17",
     dateModified: "2026-12-23",
     image: "/first_contact2.jpg",
-    imageAlt: "Premier rendez-vous avec une biographe autour d’un café",
+    imageAlt: "Deux tasses et des biscuits sur une table basse",
     intro:
       "Pour choisir son biographe, rencontrez-le avant de vous engager, vérifiez que vous relirez le texte au fil de l’écriture, et demandez ce que comprend son prix : entretiens, écriture, relectures, mise en page, impression.",
     content: (
@@ -731,7 +731,7 @@ export const articles: Article[] = [
       "Écrire son histoire familiale pas à pas : choisir une branche, interroger les anciens, retrouver les documents, bâtir un plan et faire un livre que l’on lira.",
     datePublished: "2026-12-23",
     image: "/to_not_forget.jpg",
-    imageAlt: "Lettres et souvenirs de famille",
+    imageAlt: "Lettres et actes anciens écrits à la plume",
     intro:
       "Pour écrire l’histoire de sa famille, commencez par interroger les plus âgés, car eux seuls savent ce qui n’est écrit nulle part. Choisissez ensuite une branche ou une période, rassemblez photos et papiers, puis racontez les gens plutôt que d’aligner les dates.",
     content: (

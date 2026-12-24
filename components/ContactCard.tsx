@@ -2,7 +2,6 @@
 
 import Image from "next/image";
 import { FormEvent, useState } from "react";
-import emailjs from "@emailjs/browser";
 
 interface ContactCardProps {
   className?: string;
@@ -43,16 +42,19 @@ export default function ContactCard({ className = "", title = "Prendre rendez-vo
       message: phone ? `Téléphone : ${phone}\n\n${fields.message}` : fields.message,
     };
     setStatus("loading");
-    emailjs.send(SERVICE_ID, TEMPLATE_ID, params, { publicKey: PUBLIC_KEY }).then(
-      () => {
-        setStatus("success");
-        form.reset();
-      },
-      (error) => {
-        console.error("Envoi du formulaire impossible", error?.text);
-        setStatus("error");
-      },
-    );
+    // Chargé à l'envoi : EmailJS lit localStorage dès l'import, ce qui ferait planter la page si le stockage est bloqué.
+    import("@emailjs/browser")
+      .then(({ default: emailjs }) => emailjs.send(SERVICE_ID, TEMPLATE_ID, params, { publicKey: PUBLIC_KEY }))
+      .then(
+        () => {
+          setStatus("success");
+          form.reset();
+        },
+        (error) => {
+          console.error("Envoi du formulaire impossible", error?.text ?? error);
+          setStatus("error");
+        },
+      );
   };
 
   return (
@@ -123,7 +125,7 @@ export default function ContactCard({ className = "", title = "Prendre rendez-vo
           <button type="submit" disabled={status === "loading"} className="btn-primary w-full px-6 sm:w-auto sm:px-10 disabled:cursor-wait disabled:opacity-80">
             {status === "loading" ? "Envoi en cours…" : "Envoyer ma demande"}
           </button>
-          <p role={status === "error" ? "alert" : "status"} className="mt-4 text-lg empty:hidden">
+          <p role="status" className="mt-4 text-lg empty:mt-0">
             {status === "success" && <span className="text-ink">Merci, votre demande est bien envoyée. Je vous recontacte rapidement.</span>}
             {status === "error" && (
               <span className="text-[#9B2C2C]">
