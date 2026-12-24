@@ -71,7 +71,7 @@ export default function PourQuoi() {
             Quatre bonnes raisons d’écrire ses mémoires
           </h2>
           <div>
-            <h3 className="h3 mb-3">Répondre aux questions qu’on ne vous a pas posées</h3>
+            <h3 className="h3 mb-3">Répondre aux questions que vos proches n’ont pas posées</h3>
             <p>
               À la mort de mes grands-parents, j’ai voulu leur dédier un recueil. Mon seul regret est de ne pas les avoir
               questionnés davantage&nbsp;: ils n’étaient plus là pour me répondre. Écrire ses mémoires, c’est
@@ -120,13 +120,16 @@ export default function PourQuoi() {
           <div className="space-y-5">
             <h2 className="h2">Faire renaître des souvenirs</h2>
             <p>
-              J’ai la conviction que pour bien avancer dans la vie, il faut savoir d’où l’on vient. J’aime
-              mettre en mots une vie, voir s’animer votre regard à l’évocation de certaines anecdotes, sentir votre
-              émotion et en écrire avec vous la partition.
+              Chaque vie mérite d’être racontée et j’ai la conviction que pour bien avancer dans la vie, il faut savoir d’où l’on vient. Qui mieux que vous peut raconter votre vie, vos joies, vos souffrances, vos doutes, vos réussites&nbsp;?
             </p>
             <p>
-              À l’heure où recevoir une lettre devient une rareté, coucher sur le papier quelques bribes de sa vie, ou
-              sa vie entière, est un magnifique cadeau à faire aux générations futures.
+              J’aime l’idée de faire renaître des souvenirs, de mettre en mots une vie, votre vie. De voir s’animer votre regard à l’évocation de certaines anecdotes, de sentir votre émotion palpable et d’en écrire avec vous la partition.
+            </p>
+            <p>
+              À l’heure où l’écrit tend à disparaître, où recevoir une lettre devient une rareté, où l’on se contente de taper un SMS rapide ou même d’enregistrer un vocal pour dire des choses aussi bien banales qu’essentielles…
+            </p>
+            <p>
+              Coucher sur le papier quelques bribes de sa vie, un événement important ou sa vie entière est un magnifique cadeau à faire aux générations futures.
             </p>
             <Link href="/contact" className="btn-primary">Prendre rendez-vous</Link>
           </div>

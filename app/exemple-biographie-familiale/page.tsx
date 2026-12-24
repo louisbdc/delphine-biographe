@@ -83,7 +83,7 @@ export default function ExempleBiographieFamiliale() {
           <div>
             <h2 className="h2 mb-6">Ce que ces extraits ont en commun</h2>
             <p>
-              On y entend quelqu’un parler. Pendant les entretiens, je prends tout en note, puis je construis un récit
+              Chacun laisse entendre une voix. Pendant les entretiens, je prends tout en note, puis je construis un récit
               vivant en gardant le style et le ton de la personne. Elle relit le texte après chaque entretien&nbsp;: elle
               valide, corrige, supprime ou ajoute. Je ne raconte que ce qu’elle a bien voulu me confier.
             </p>
@@ -107,7 +107,7 @@ export default function ExempleBiographieFamiliale() {
           <div>
             <h2 className="h2 mb-6">Et si vous écriviez la vôtre&nbsp;?</h2>
             <p>
-              Pour vous lancer seul, partez d’un souvenir précis, comme dans ces extraits&nbsp;: la méthode est dans{" "}
+              Pour écrire seul, partez d’un souvenir précis, comme dans ces extraits&nbsp;: la méthode est dans{" "}
               <Link href="/conseils/comment-ecrire-ses-memoires" className="link">comment écrire ses mémoires</Link>. Si vous préférez
               raconter et me laisser écrire, parlons-en.
             </p>

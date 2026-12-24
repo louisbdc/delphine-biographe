@@ -95,58 +95,53 @@ export default function QuiSuisJe() {
           <ol className="space-y-12 border-l-2 border-line pl-7 md:pl-10">
             <li className="relative space-y-4">
               <Marker />
-              <h3 className="h3">Le bibliobus et le journal secret</h3>
+              <h3 className="h3">Dévoreuse de livres</h3>
               <p>
-                Dès que j’ai su lire, j’ai dévoré tout ce qui me tombait sous la main, à une vitesse folle
-                paraît-il. Mes parents avaient du mal à suivre et moi je suivais le bibliobus dans tous ses déplacements
-                dans mon quartier.
+                Dès que j’ai su lire, j’ai dévoré tout ce qui me tombait sous la main, à une vitesse folle paraît-il. Mes parents avaient du mal à suivre et moi je suivais le bibliobus dans tous ses déplacements dans mon quartier.
               </p>
               <p>
-                En même temps, j’ai commencé à écrire mon journal secret. Tous les soirs, consciencieusement, j’y
-                consignais ma journée, mes joies, mes états d’âme et aussi le menu de la cantine&nbsp;! Plus tard, il y
-                a eu des lettres, des poèmes, des nouvelles, un roman même&nbsp;!
-              </p>
-            </li>
-            <li className="relative space-y-4">
-              <Marker />
-              <h3 className="h3">Un recueil pour mes grands-parents</h3>
-              <p>
-                J’avais une dizaine d’années à la mort de mon arrière-grand-mère. Mon arrière-grand-père nous avait
-                demandé d’écrire les souvenirs que nous avions d’elle. J’avais aimé cet exercice et il
-                m’avait marquée.
+                En même temps que la lecture, j’ai commencé à écrire, mon journal secret. Je me revois dans notre maison familiale, j’avais aménagé un petit coin tranquille dans lequel j’avais installé mon bureau. Tous les soirs, consciencieusement j’y consignais ma journée, mes joies, mes états d’âme et aussi le menu de la cantine&nbsp;!
               </p>
               <p>
-                Quelques années après, à la mort de mes grands-parents cette fois-ci, j’ai voulu leur dédier un recueil,
-                pour transmettre à mes enfants ce passé qui nous avait construits. Mon seul regret est de ne pas les avoir
-                questionnés plus. Ils n’étaient plus là pour me répondre…
+                Plus tard, j’ai écrit des lettres, des poèmes exprimant mon mal-être, racontant mes chagrins d’amour ou mes révoltes, des nouvelles, un roman même&nbsp;! Au fil de la vie, mes écrits se sont plus tournés vers les autres. En plus des lettres, à mon mari, mes enfants et ceux que j’aime, je me suis mise à écrire des biographies.
               </p>
             </li>
             <li className="relative space-y-4">
               <Marker />
-              <h3 className="h3">Une vie de femme de marin</h3>
-              <blockquote className="font-serif text-[1.5rem] leading-snug text-ink md:text-[1.9rem]">
-                Ma vie ne ressemble pas à un grand lac aux eaux calmes.
-              </blockquote>
+              <h3 className="h3">Femme de marin</h3>
               <p>
-                Après des études d’histoire et de communication, j’ai eu une vie remplie de déménagements,
-                d’enfants, de voyages, de rencontres, d’adieux et de retrouvailles. Nous avons eu la chance
-                d’habiter à Tahiti, en Belgique, en Russie et en Afrique du Sud. J’ai été aussi tour à tour
-                toulonnaise, parisienne, crozonnaise et havraise.
+                Après des études d’histoire et de communication, j’ai eu une vie de femme de marin remplie de déménagements, d’enfants, de voyages, de destinations exotiques, de rencontres, d’adieux et de retrouvailles.
               </p>
               <p>
-                J’ai le grand bonheur d’avoir un mari merveilleux, six enfants et une belle-fille en or et depuis
-                quelque temps, un trésor de petite-fille. Cette vie trépidante laisse peu de place à l’écriture d’un
-                grand roman&nbsp;! Mais ma plume m’a souvent démangée.
+                J’ai le grand bonheur d’avoir un mari merveilleux, six enfants et une belle-fille en or et depuis quelque temps, un trésor de petite-fille.
+              </p>
+              <p>
+                Ma vie ne ressemble pas à un grand lac aux eaux calmes. Je n’ai pas suivi mon mari sur toutes les mers du globe mais j’ai vécu quelques tempêtes, de belles accalmies et de magnifiques escales. Nous avons eu la chance d’habiter à Tahiti, en Belgique, en Russie et en Afrique du Sud. J’ai été aussi tour à tour toulonnaise, parisienne, crozonnaise et havraise.
+              </p>
+              <p>
+                Une vie trépidante au cours de laquelle il faut sans cesse se réadapter et qui laisse peu de place à la routine, encore moins à l’écriture d’un grand roman&nbsp;! Cependant l’écriture ne m’a finalement jamais complètement abandonnée, j’ai toujours éprouvé le besoin de coucher des mots sur le papier et sans écrire de grands romans, ma plume m’a souvent démangée.
               </p>
             </li>
             <li className="relative space-y-4">
               <Marker />
-              <h3 className="h3">La Plume Académie</h3>
+              <h3 className="h3">Plume d’un recueil unique pour des personnes uniques</h3>
               <p>
-                Avant de proposer mes services à un cercle plus élargi que la famille, j’ai suivi la formation{" "}
+                Quand j’y repense, cette aventure a même démarré lorsque j’avais une dizaine d’années, à la mort de mon arrière-grand-mère. Mon arrière-grand-père nous avait demandé d’écrire les souvenirs que nous avions d’elle. J’avais aimé cet exercice et il m’avait marquée.
+              </p>
+              <p>
+                Quelques années après, à la mort de mes grands-parents cette fois-ci, j’ai voulu leur dédier un recueil, pour garder une trace de leur vie si riche, pour transmettre à mes enfants ce passé qui nous avait construits et qui nous permettait de regarder l’avenir en étant fiers de nos racines.
+              </p>
+              <p>
+                Mon seul regret est de ne pas les avoir questionnés plus sur certains événements, certaines décisions qu’ils avaient pu prendre. Ils n’étaient plus là pour me répondre…
+              </p>
+            </li>
+            <li className="relative space-y-4">
+              <Marker />
+              <h3 className="h3">Une formation reconnue</h3>
+              <p>
+                Avant de me lancer et de proposer mes services à un cercle plus élargi que la famille, j’ai suivi la formation{" "}
                 <a href="https://plume-academie.com/" target="_blank" rel="noopener noreferrer" className="link">Plume Académie</a>{" "}
-                d’Anne-Sylvie Pinel, biographe depuis de nombreuses années. J’y ai appris une méthodologie, les
-                différentes manières de conduire un entretien, toutes les facettes de ce métier si passionnant&nbsp;!
+                d’Anne-Sylvie Pinel. Biographe renommée depuis de nombreuses années, sa formation est de grande qualité. J’y ai appris une méthodologie, les différentes manières de conduire un entretien, toutes les facettes de ce métier si passionnant&nbsp;!
               </p>
             </li>
           </ol>
@@ -156,7 +151,7 @@ export default function QuiSuisJe() {
       <BiographyExcerpts />
 
       <CallToAction title="Et vous, qu’aimeriez-vous raconter ?">
-        Quelques mots au téléphone suffisent pour commencer. Nous nous retrouvons ensuite autour d’un café ou en visio, et vous voyez si le courant passe.
+        Quelques mots au téléphone suffisent pour commencer. Nous nous retrouvons ensuite autour d’un café ou en visio, et vous décidez en toute liberté.
       </CallToAction>
 
       <RelatedLinks

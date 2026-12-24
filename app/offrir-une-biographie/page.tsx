@@ -43,7 +43,7 @@ const FAQ_ITEMS: FaqItem[] = [
       "Oui. Après chaque entretien, je lui soumets le texte : il valide, corrige, supprime ou ajoute ce qu’il souhaite. Je ne raconte que ce qu’il a bien voulu me confier.",
   },
   {
-    question: "Peut-on offrir un exemplaire à chaque membre de la famille ?",
+    question: "Est-il possible d’offrir un exemplaire à chaque membre de la famille ?",
     answer:
       "Oui. À la fin, vous commandez à l’imprimeur le nombre d’exemplaires que vous souhaitez, pour environ 17 € à 22 € par livre selon le nombre de pages.",
   },
@@ -52,19 +52,19 @@ const FAQ_ITEMS: FaqItem[] = [
 const OCCASIONS = [
   {
     title: "Un cadeau à offrir",
-    text: "Vous avez une grand-mère qui aime raconter ses souvenirs, ou un grand-père plutôt silencieux mais vous savez que sa vie a été riche. Offrez-leur de raconter leurs souvenirs et d’en faire un livre.",
+    text: "Vous avez une grand-mère qui aime raconter ses souvenirs, ou un grand-père plutôt silencieux mais vous savez que sa vie a été riche. Vous aimez écouter les souvenirs des plus anciens, vous leur posez souvent des questions sur leur vie. Offrez-leur de raconter leurs souvenirs et d’en faire un livre. C’est un magnifique cadeau pour eux et pour vous !",
     image: "/present_to_offer.jpg",
     alt: "Une femme aux cheveux gris et deux enfants se tiennent la main sur un chemin",
   },
   {
     title: "Un cadeau à se faire",
-    text: "Une période de votre vie vous a particulièrement marqué et vous aimeriez en laisser une trace écrite. Rien n’oblige à raconter toute sa vie : le récit peut s’en tenir à cette période.",
+    text: "Vous avez vécu une épreuve et vous avez besoin de mettre des mots dessus, une période de votre vie vous a particulièrement marqué et vous aimeriez en laisser une trace écrite…",
     image: "/Gift_to_make_yourself.jpg",
     alt: "Une vague se brise sur une jetée, par gros temps",
   },
   {
     title: "Pour ne pas oublier",
-    text: "Vous avez retrouvé des lettres émouvantes, photographie d’une époque révolue. Que diriez-vous d’en faire un livre en y ajoutant des renseignements, des photos, votre témoignage ?",
+    text: "Vous avez retrouvé des lettres émouvantes, touchantes, importantes, photographie d’une époque révolue. Que diriez-vous d’en faire un livre en y ajoutant votre touche, des renseignements, des photos, votre témoignage ?",
     image: "/to_not_forget.jpg",
     alt: "Lettres et actes anciens écrits à la plume",
   },
@@ -103,8 +103,8 @@ export default function PourQui() {
           <div>
             <h3 className="h3 mb-2">En parler avant, plutôt que faire la surprise</h3>
             <p>
-              C’est votre parent qui va raconter&nbsp;: il faut qu’il en ait envie. Dites-lui simplement ce que vous
-              aimeriez garder de lui, une époque, une histoire que vous lui avez toujours entendu raconter. S’il hésite,
+              Votre parent sera le narrateur&nbsp;: encore faut-il qu’il en ait le désir. Dites-lui simplement ce que
+              vous aimeriez garder de lui&nbsp;: une époque, une histoire que vous lui avez toujours entendu raconter. S’il hésite,
               proposez-lui une première rencontre, sans rien décider.
             </p>
           </div>
@@ -119,7 +119,7 @@ export default function PourQui() {
           <div>
             <h3 className="h3 mb-2">S’y prendre plusieurs mois à l’avance</h3>
             <p>
-              Pour un anniversaire ou une fête de famille, comptez large&nbsp;: voici{" "}
+              Pour un anniversaire ou une fête de famille, prévoyez une marge confortable&nbsp;: voici{" "}
               <Link href="/conseils/combien-de-temps-ecrire-une-biographie" className="link">combien de temps il faut pour écrire une biographie</Link>.
               Un anniversaire de mariage approche&nbsp;? Voyez les{" "}
               <Link href="/conseils/cadeau-noces-d-or-parents" className="link">idées de cadeau pour les noces d’or de ses parents</Link>.

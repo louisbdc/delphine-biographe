@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   description: "Faire écrire sa biographie par une biographe : premier contact, entretiens, écriture, validation et impression de votre livre, étape par étape.",
   alternates: { canonical: "/faire-ecrire-sa-biographie" },
   openGraph: {
-    title: "Faire écrire sa biographie : comment ça se passe ?",
+    title: "Faire écrire sa biographie : les étapes",
     description: "Premier contact, entretiens, écriture, validation, impression : ma méthode pas à pas pour écrire votre biographie.",
     url: "/faire-ecrire-sa-biographie",
     type: "article",
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Faire écrire sa biographie : comment ça se passe ?",
+    title: "Faire écrire sa biographie : les étapes",
     description: "Premier contact, entretiens, écriture, validation, impression.",
     images: ["/partage/faire-ecrire-sa-biographie.jpg"],
   },
@@ -28,30 +28,31 @@ export const metadata: Metadata = {
 
 const timelineSteps: TimelineItem[] = [
   {
-    title: "On fait connaissance",
+    title: "Nous faisons connaissance",
     summary: "Un premier appel, puis une rencontre autour d’un café, ou en visio.",
     paragraphs: [
-      "Après un premier contact téléphonique, si vous habitez Paris ou sa proche banlieue, je vous propose une rencontre informelle autour d’un café. Je réponds à vos éventuelles questions et, si vous souhaitez vous lancer, nous prenons rendez-vous pour le premier entretien.",
-      "Si vous habitez plus loin, cette première rencontre se passera en visio. Nous aviserons ensemble pour la suite.",
+      "Après un premier contact téléphonique, si vous habitez Paris ou sa proche banlieue, je vous propose une rencontre informelle autour d’un café. Nous faisons connaissance, je réponds à vos éventuelles questions et si vous souhaitez vous lancer dans cette aventure, nous prenons rendez-vous pour le premier entretien.",
+      "Si vous habitez en dehors de Paris et de sa proche banlieue, la première rencontre pour faire connaissance se passera en visio. Nous aviserons ensemble pour la suite.",
     ],
     image: "/first_contact2.jpg",
     alt: "Deux tasses de café et des biscuits sur une table",
   },
   {
     title: "Les entretiens",
-    summary: "Je vous écoute pendant une heure, chez vous de préférence.",
+    summary: "Je vous écoute avec attention pendant une heure.",
     paragraphs: [
-      "J’arrive avec mes oreilles ouvertes et attentives, un cahier, un stylo et un dictaphone. Je prends tout en note, l’enregistrement me sert de support éventuel pour vérifier un nom, une date.",
-      "Vous allez me parler de vous, de vos souvenirs d’enfance, de votre vie de famille, professionnelle, de vos réflexions sur la vie. C’est vous qui mènerez les entretiens, sauf si je sens qu’il faut creuser un peu plus. Quelques photos choisies en avance vous aideront peut-être à retrouver des souvenirs bien enfouis.",
+      "Un entretien dure une heure. Il se passe généralement chez vous, dans un café si vous préférez ou même en visio. Je privilégie la première option. J’arrive avec mes oreilles ouvertes et attentives, un cahier, un stylo et un dictaphone. Je prends tout en note, l’enregistrement me sert de support éventuel pour vérifier un nom, une date.",
+      "Au cours de ces entretiens vous allez me parler de vous, de vos souvenirs d’enfance, de votre vie de famille, professionnelle, de vos réflexions sur la vie. Je ne vous poserai pas ou peu de questions, c’est vous qui mènerez les entretiens sauf si je sens qu’il faut creuser un peu plus.",
+      "Vous pourrez agrémenter vos propos de photos que vous aurez choisies en avance et qui vous aideront peut-être à retrouver des souvenirs bien enfouis. Une biographie complète demande de quinze à vingt entretiens.",
     ],
     image: "/entretien.jpg",
     alt: "Delphine, carnet sur les genoux, écoute un homme près d’une cheminée",
   },
   {
     title: "L’écriture",
-    summary: "Sept heures d’écriture après chaque entretien, puis vous relisez.",
+    summary: "Je transforme vos mots en récit littéraire.",
     paragraphs: [
-      "Je retranscris de façon plus littéraire, je construis un récit vivant tout en gardant votre style, votre ton. C’est votre histoire, elle doit être à votre image, je ne raconterai que ce que vous avez bien voulu me confier.",
+      "Après chaque entretien, j’ai sept heures de travail d’écriture. Je retranscris de façon plus littéraire, je construis un récit vivant tout en gardant votre style, votre ton. C’est votre histoire, elle doit être à votre image, je ne raconterai que ce que vous avez bien voulu me confier.",
       "Je vous soumets mes écrits après chaque entretien afin que vous validiez, que vous corrigiez, que vous supprimiez ou rajoutiez des éléments. Nous sommes alors prêts pour l’entretien suivant.",
     ],
     image: "/writing_job.jpg",
@@ -59,7 +60,7 @@ const timelineSteps: TimelineItem[] = [
   },
   {
     title: "Le livre",
-    summary: "Vous choisissez les photos et le titre, l’imprimeur fait le reste.",
+    summary: "Vous choisissez les photos et le titre, puis l’imprimeur réalise vos exemplaires.",
     paragraphs: [
       "Une fois votre récit validé, les photos choisies et le titre trouvé, j’envoie le fichier à un imprimeur qui imprime d’abord un bon à tirer. Après relecture et corrections éventuelles, vous commandez le nombre d’exemplaires que vous souhaitez.",
     ],
@@ -74,7 +75,7 @@ const FAQ_ITEMS: FaqItem[] = [
     question: "Biographe, prête-plume ou écrivain public : quelle différence ?",
     answer:
       "Le biographe écrit le récit de votre vie à partir d’entretiens, pour votre famille. Le prête-plume et l’écrivain public répondent à d’autres besoins.",
-    link: { href: "/conseils/biographe-prete-plume-ecrivain-public", label: "Biographe, prête-plume ou écrivain public : qui fait quoi ?" },
+    link: { href: "/conseils/biographe-prete-plume-ecrivain-public", label: "Biographe, prête-plume ou écrivain public : les différences" },
   },
   {
     question: "Combien d’entretiens faut-il pour écrire une biographie ?",
@@ -95,7 +96,7 @@ const FAQ_ITEMS: FaqItem[] = [
   {
     question: "Ce que je raconte reste-t-il confidentiel ?",
     answer:
-      "Je ne raconte que ce que vous avez bien voulu me confier. Après chaque entretien, vous relisez le texte et vous corrigez, supprimez ou ajoutez ce que vous voulez. L’enregistrement me sert seulement à vérifier un nom ou une date.",
+      "Je ne raconte que ce que vous avez bien voulu me confier. Après chaque entretien, vous relisez le texte et vous corrigez, supprimez ou ajoutez ce que vous souhaitez. L’enregistrement me sert seulement à vérifier un nom ou une date.",
   },
 ];
 
@@ -141,7 +142,7 @@ export default function Comment() {
       <FaqSection title="Questions fréquentes" items={FAQ_ITEMS} />
 
       <CallToAction title="Commençons par un appel">
-        Vous me parlez de votre projet, je réponds à vos questions. Si vous souhaitez vous lancer, nous fixons la date du premier entretien.
+        Vous me parlez de votre projet, je réponds à vos questions. Si le projet vous convient, nous fixons la date du premier entretien.
       </CallToAction>
 
       <RelatedLinks

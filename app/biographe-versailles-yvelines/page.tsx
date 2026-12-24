@@ -27,7 +27,7 @@ const FAQ_ITEMS: FaqItem[] = [
       "Oui. Les entretiens ont lieu chez vous, à Versailles, dans les Yvelines, à Paris et dans les Hauts-de-Seine. C’est la formule que je privilégie.",
   },
   {
-    question: "Et si mon parent habite loin de Versailles ?",
+    question: "Mon parent habite loin de Versailles : est-ce possible ?",
     answer:
       "Je me déplace ailleurs en France sur demande. Nous pouvons aussi alterner rencontres et séances en visio ; la première rencontre se fait alors en visio.",
   },
@@ -69,7 +69,7 @@ export default function BiographeVersaillesYvelines() {
       <section className="section">
         <div className="wrap-read space-y-14 text-lg text-navy-light leading-relaxed">
           <div>
-            <h2 className="h2 mb-6">Où se passent les entretiens&nbsp;?</h2>
+            <h2 className="h2 mb-6">Où se déroulent les entretiens&nbsp;?</h2>
             <p>
               Chez vous, de préférence&nbsp;: à Versailles, au Chesnay-Rocquencourt, à Saint-Cyr-l’École, à
               Saint-Germain-en-Laye et partout dans les Yvelines. Je suis aussi{" "}

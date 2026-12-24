@@ -13,11 +13,15 @@ export default function Introduction() {
           className="hidden aspect-[4/3] w-full rounded-card object-cover md:block"
         />
         <div className="space-y-5">
-          <h2 className="h2">Écrire le livre de votre vie</h2>
+          <h2 className="h2">Votre vie est unique, écrivons-la ensemble&nbsp;!</h2>
           <p>
-            Je propose de vous prêter mon oreille pour écouter vos souvenirs remonter doucement à la surface. Et avant
-            que le vent ne les emporte, je les mettrai en mots. Je m’adapterai à votre style afin que les lecteurs
-            entendent votre voix sous ma plume caméléon.
+            Je propose de vous prêter mon oreille pour écouter vos souvenirs remonter doucement à la surface. Et avant que le vent ne les emporte, je les mettrai en mots pour écrire le livre de votre vie.
+          </p>
+          <p>
+            Lorsque les histoires ne sont pas écrites, elles finissent malheureusement par disparaître. Je m’adapterai à votre style afin que les lecteurs entendent votre voix sous ma plume caméléon.
+          </p>
+          <p>
+            Vous êtes parents, peut-être même déjà grands-parents, ce sera un beau témoignage que vous offrirez à votre famille.
           </p>
           <p>
             Découvrez <a href="/qui-suis-je" className="link">mon parcours de biographe</a>, lisez{" "}

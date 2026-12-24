@@ -17,7 +17,7 @@ export const ROUTES: SiteRoute[] = [
     summary: "Présentation, étapes, tarif, avis et prise de rendez-vous",
     priority: 1.0,
     changeFrequency: "weekly",
-    lastModified: "2026-12-23",
+    lastModified: "2026-12-24",
   },
   {
     path: "/qui-suis-je",
@@ -25,7 +25,7 @@ export const ROUTES: SiteRoute[] = [
     summary: "Parcours, formation, extraits de biographies écrites",
     priority: 0.9,
     changeFrequency: "monthly",
-    lastModified: "2026-12-23",
+    lastModified: "2026-12-24",
   },
   {
     path: "/pourquoi-ecrire-ses-memoires",
@@ -33,7 +33,7 @@ export const ROUTES: SiteRoute[] = [
     summary: "Quatre raisons d’écrire et de transmettre son histoire",
     priority: 0.8,
     changeFrequency: "monthly",
-    lastModified: "2026-12-23",
+    lastModified: "2026-12-24",
   },
   {
     path: "/offrir-une-biographie",
@@ -41,7 +41,7 @@ export const ROUTES: SiteRoute[] = [
     summary: "Préparer ce cadeau pour un parent ou un grand-parent, questions fréquentes",
     priority: 0.8,
     changeFrequency: "monthly",
-    lastModified: "2026-12-23",
+    lastModified: "2026-12-24",
   },
   {
     path: "/faire-ecrire-sa-biographie",
@@ -49,7 +49,7 @@ export const ROUTES: SiteRoute[] = [
     summary: "Les étapes, du premier café au livre imprimé",
     priority: 0.8,
     changeFrequency: "monthly",
-    lastModified: "2026-12-23",
+    lastModified: "2026-12-24",
   },
   {
     path: "/tarif-biographe",
@@ -57,7 +57,7 @@ export const ROUTES: SiteRoute[] = [
     summary: "Prix d’une séance, budgets selon le projet, ce qui fait varier le devis",
     priority: 0.9,
     changeFrequency: "monthly",
-    lastModified: "2026-12-23",
+    lastModified: "2026-12-24",
   },
   {
     path: "/exemple-biographie-familiale",
@@ -65,7 +65,7 @@ export const ROUTES: SiteRoute[] = [
     summary: "Trois extraits de livres écrits à partir d’entretiens",
     priority: 0.9,
     changeFrequency: "monthly",
-    lastModified: "2026-12-23",
+    lastModified: "2026-12-24",
   },
   {
     path: "/biographe-versailles-yvelines",
@@ -73,7 +73,7 @@ export const ROUTES: SiteRoute[] = [
     summary: "Zone d’intervention, entretiens à domicile, tarif",
     priority: 0.8,
     changeFrequency: "monthly",
-    lastModified: "2026-12-23",
+    lastModified: "2026-12-24",
   },
   {
     path: "/biographe-paris",
@@ -81,7 +81,7 @@ export const ROUTES: SiteRoute[] = [
     summary: "Rencontre, entretiens à domicile, tarif",
     priority: 0.8,
     changeFrequency: "monthly",
-    lastModified: "2026-12-23",
+    lastModified: "2026-12-24",
   },
   {
     path: "/avis",
@@ -89,7 +89,7 @@ export const ROUTES: SiteRoute[] = [
     summary: "Témoignages de clients et de leurs proches",
     priority: 0.7,
     changeFrequency: "monthly",
-    lastModified: "2026-12-23",
+    lastModified: "2026-12-24",
   },
   {
     path: "/contact",
@@ -97,7 +97,7 @@ export const ROUTES: SiteRoute[] = [
     summary: "Prendre rendez-vous par téléphone, e-mail ou formulaire",
     priority: 0.7,
     changeFrequency: "yearly",
-    lastModified: "2026-12-23",
+    lastModified: "2026-12-24",
   },
   {
     path: "/conseils",
@@ -105,6 +105,6 @@ export const ROUTES: SiteRoute[] = [
     summary: "Articles pour écrire et transmettre son histoire",
     priority: 0.6,
     changeFrequency: "weekly",
-    lastModified: "2026-12-23",
+    lastModified: "2026-12-24",
   },
 ];
