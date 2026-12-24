@@ -7,7 +7,7 @@ import RelatedLinks from "@/components/RelatedLinks";
 
 // Page locale : uniquement des faits déjà publiés sur le site (zone, déroulé, tarif).
 export const metadata: Metadata = {
-  title: { absolute: "Biographe à Versailles et dans les Yvelines | Delphine de Lapeyrière" },
+  title: { absolute: "Biographe à Versailles et dans les Yvelines, chez vous" },
   description:
     "Biographe familiale basée dans les Yvelines, près de Versailles : entretiens chez vous, relecture de chaque chapitre, livre imprimé. 55 € de l'heure.",
   alternates: { canonical: "/biographe-versailles-yvelines" },

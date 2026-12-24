@@ -7,7 +7,7 @@ import RelatedLinks from "@/components/RelatedLinks";
 
 // Uniquement des faits déjà publiés sur le site. Versailles et les Yvelines restent sur /biographe-versailles-yvelines.
 export const metadata: Metadata = {
-  title: { absolute: "Biographe à Paris et dans les Hauts-de-Seine | Delphine de Lapeyrière" },
+  title: { absolute: "Biographe à Paris et dans les Hauts-de-Seine, chez vous" },
   description:
     "Biographe familiale à Paris et dans les Hauts-de-Seine : une première rencontre autour d'un café, des entretiens chez vous, un livre écrit avec votre voix.",
   alternates: { canonical: "/biographe-paris" },
