@@ -71,14 +71,14 @@ export default function ContactCard({ className = "", title = "Prendre rendez-vo
         <p className="mb-6">
           Nous nous parlons d’abord au téléphone, puis nous faisons connaissance autour d’un café ou en visio.
         </p>
-        <div className="flex items-center gap-5">
+        <div className="flex items-center gap-5 max-[359px]:gap-3">
           <Image
             src="/delphine_first_page.jpg"
             alt="Delphine de Lapeyrière"
             width={176}
             height={176}
             sizes="88px"
-            className="h-[88px] w-[88px] rounded-full object-cover"
+            className="h-[88px] w-[88px] max-[359px]:h-14 max-[359px]:w-14 rounded-full object-cover"
           />
           <div>
             <p className="text-[17px] text-navy-light">Par téléphone</p>

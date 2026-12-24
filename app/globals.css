@@ -52,6 +52,10 @@ h1, h2, h3 { text-wrap: balance; }
 a:focus-visible, button:focus-visible, summary:focus-visible {
   outline: 3px solid rgb(var(--color-navy));
   outline-offset: 3px;
+}
+
+/* :where, sans poids : un bouton rond ou une carte garde sa propre forme au focus. */
+:where(a:focus-visible, button:focus-visible, summary:focus-visible) {
   border-radius: 6px;
 }
 

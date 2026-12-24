@@ -2,7 +2,7 @@
 
 import { X } from "lucide-react";
 
-import { forwardRef, useEffect, useState } from "react";
+import { forwardRef, useEffect, useLayoutEffect, useRef, useState } from "react";
 import dynamic from "next/dynamic";
 
 const HTMLFlipBook = dynamic(() => import("react-pageflip"), {
@@ -93,6 +93,14 @@ const BookPage = forwardRef<HTMLDivElement, PageProps>(function BookPage(
 
 export default function BiographyBookModal({ excerpt, onClose }: Props) {
   const [layout, setLayout] = useState<Layout>(() => getLayout());
+  const dialogRef = useRef<HTMLDialogElement>(null);
+
+  // useLayoutEffect : close() doit précéder le retrait du DOM pour que le navigateur rende le focus à la carte.
+  useLayoutEffect(() => {
+    const dialog = dialogRef.current;
+    dialog?.showModal();
+    return () => dialog?.close();
+  }, []);
 
   useEffect(() => {
     const onResize = () => setLayout(getLayout());
@@ -103,22 +111,17 @@ export default function BiographyBookModal({ excerpt, onClose }: Props) {
   useEffect(() => {
     const previousOverflow = document.body.style.overflow;
     document.body.style.overflow = "hidden";
-    const onKey = (e: KeyboardEvent) => {
-      if (e.key === "Escape") onClose();
-    };
-    document.addEventListener("keydown", onKey);
     return () => {
       document.body.style.overflow = previousOverflow;
-      document.removeEventListener("keydown", onKey);
     };
-  }, [onClose]);
+  }, []);
 
   return (
-    <div
-      className="fixed inset-0 z-[200] bg-black/85 backdrop-blur-sm flex items-center justify-center p-4 md:p-8"
+    <dialog
+      ref={dialogRef}
+      className="fixed inset-0 h-full w-full max-h-none max-w-none bg-black/85 backdrop-blur-sm flex items-center justify-center p-4 md:p-8"
       onClick={onClose}
-      role="dialog"
-      aria-modal="true"
+      onCancel={onClose}
       aria-label={excerpt.title}
     >
       <button
@@ -196,6 +199,6 @@ export default function BiographyBookModal({ excerpt, onClose }: Props) {
           </BookPage>
         </HTMLFlipBook>
       </div>
-    </div>
+    </dialog>
   );
 }
