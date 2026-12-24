@@ -147,6 +147,10 @@ export default function Combien() {
       <section className="section">
         <div className="wrap-read">
           <h2 className="h2 mb-4">Quel budget prévoir au total&nbsp;?</h2>
+          <p className="mb-6">
+            Le budget d’une biographie dépend du nombre de séances&nbsp;: cinq pour un souvenir précis, une dizaine pour une
+            période de vie, quinze à vingt pour une vie entière. Vous réglez séance par séance.
+          </p>
           <dl className="rounded-card bg-white px-6 py-2 shadow-card md:px-9">
             {BUDGETS.map((budget) => (
               <div key={budget.project} className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1 border-b border-line py-4 last:border-0">
@@ -158,7 +162,7 @@ export default function Combien() {
               </div>
             ))}
           </dl>
-          <p className="mt-4 text-base">Estimations hors impression. TVA non applicable.</p>
+          <p className="mt-4 text-base">Estimations hors impression et hors déplacements éventuels. TVA non applicable.</p>
           <Link href="/contact" className="btn-primary mt-8">Prendre rendez-vous</Link>
         </div>
       </section>
@@ -167,8 +171,8 @@ export default function Combien() {
         <div className="wrap-read space-y-8">
           <h2 className="h2">Que comprend le prix d’une biographie&nbsp;?</h2>
           <p>
-            Tout est compris dans le tarif horaire&nbsp;: les entretiens, l’écriture et les relectures avec vous. Seule
-            l’impression est à part.
+            Le prix d’une biographie comprend, à chaque séance, une heure d’entretien, sept heures d’écriture et les
+            relectures avec vous. L’impression des livres se règle à part, directement à l’imprimeur.
           </p>
           <div>
             <h3 className="h3 mb-2">Pourquoi sept heures d’écriture&nbsp;?</h3>
@@ -219,7 +223,11 @@ export default function Combien() {
 
       <section className="section">
         <div className="wrap">
-          <h2 className="h2 mb-8">Tarifs des écrivains biographes&nbsp;: comment comparer&nbsp;?</h2>
+          <h2 className="h2 mb-4">Tarifs des écrivains biographes&nbsp;: comment comparer&nbsp;?</h2>
+          <p className="mb-8 max-w-[720px]">
+            Un écrivain biographe facture à l’heure, à la page ou au forfait. Pour comparer deux devis, ramenez-les au même
+            livre&nbsp;: nombre d’entretiens, écriture, relectures et impression, comprises ou non.
+          </p>
           <div className="grid gap-6 md:grid-cols-3 md:gap-10">
             {PRICING_MODES.map((mode) => (
               <div key={mode.title}>

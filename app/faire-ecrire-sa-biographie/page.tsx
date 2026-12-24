@@ -84,7 +84,7 @@ const FAQ_ITEMS: FaqItem[] = [
   {
     question: "À quel rythme se déroulent les entretiens ?",
     answer:
-      "Je suggère un entretien tous les quinze jours maximum pour éviter de perdre le fil de vos souvenirs.",
+      "Je suggère un entretien par semaine, ou tous les quinze jours au maximum, pour ne pas perdre le fil de vos souvenirs. Une dizaine d’entretiens prennent alors de deux mois et demi à cinq mois environ, vingt entretiens de quatre mois et demi à neuf mois.",
     link: { href: "/conseils/combien-de-temps-ecrire-une-biographie", label: "Combien de temps faut-il pour écrire une biographie ?" },
   },
   {

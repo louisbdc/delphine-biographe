@@ -173,7 +173,7 @@ export const articles: Article[] = [
           <li>Pour qui est le livre&nbsp;? S’il raconte la vie d’un parent, demandez-lui d’abord s’il préfère écrire ou raconter.</li>
         </ul>
 
-        <h2>Écrire seul&nbsp;: ce que cela demande</h2>
+        <h2>Écrire seul&nbsp;: ce qu’il faut prévoir</h2>
         <p>
           Écrire seul ne coûte que l’impression, mais demande du temps et de la régularité&nbsp;: plusieurs mois
           de séances d’écriture, puis la relecture, la mise en page, le choix des photos et le bon à tirer de
@@ -469,7 +469,7 @@ export const articles: Article[] = [
         </p>
         <h2>Et la biographie familiale&nbsp;?</h2>
         <p>
-          C’est le récit de la vie d’un particulier, écrit pour sa famille. La personne raconte, la biographe écrit&nbsp;:
+          Une biographie familiale est le récit de la vie d’un particulier, écrit pour sa famille. La personne raconte, la biographe écrit&nbsp;:
           c’est une biographie par sa méthode, mais une autobiographie par sa voix, puisque le texte reprend vos mots et
           votre façon de parler. Si vous voulez écrire la vôtre, voici <Link href="/conseils/comment-ecrire-ses-memoires" className={link}>comment écrire ses mémoires</Link>&nbsp;;
           si vous préférez la confier, découvrez comment <Link href="/faire-ecrire-sa-biographie" className={link}>faire écrire sa biographie</Link>.
