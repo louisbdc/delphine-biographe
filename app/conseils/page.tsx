@@ -28,22 +28,22 @@ export default function Conseils() {
       />
       <Navigation />
 
-      <section className="py-20 bg-cream">
-        <div className="container mx-auto px-6 max-w-4xl text-left">
-          <h1 className="text-4xl md:text-6xl font-serif text-ink leading-tight mb-6">Conseils pour écrire et transmettre</h1>
-          <p className="text-lg text-navy-light max-w-2xl">
+      <section className="section">
+        <div className="wrap-read">
+          <h1 className="h1 mb-6">Conseils pour écrire et transmettre</h1>
+          <p className="lead">
             Recueillir les souvenirs d&apos;un proche, écrire sa propre histoire, la transmettre : quelques repères tirés de
             mon métier de biographe familiale.
           </p>
         </div>
       </section>
 
-      <section className="py-16">
-        <div className="container mx-auto px-6 max-w-4xl">
+      <section className="section">
+        <div className="wrap-read">
           <ul className="grid gap-8">
             {articles.map((article) => (
-              <li key={article.slug} className="bg-cream-dark p-8 rounded-2xl shadow-lg">
-                <h2 className="text-2xl md:text-3xl font-serif font-medium text-ink mb-3">
+              <li key={article.slug} className="bg-cream-dark p-8 rounded-card shadow-card">
+                <h2 className="h3 mb-3">
                   <a href={`/conseils/${article.slug}`} className="hover:text-navy">
                     {article.title}
                   </a>

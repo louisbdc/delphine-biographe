@@ -32,8 +32,6 @@ const NOTES: Record<string, string> = {
 // Paragraphes remplacés par […] sur cette page indexable : santé de tiers, identité et naissance du narrateur.
 const OMITTED_PARAGRAPH: Record<string, number> = { pelerinage: 1, "nouvelle-vie": 1 };
 
-const H2 = "text-3xl md:text-4xl font-serif font-medium text-ink leading-tight mb-6";
-const LINK = "text-navy-dark underline decoration-navy/40 underline-offset-4 hover:text-ink";
 
 export default function ExempleBiographieFamiliale() {
   return (
@@ -46,12 +44,12 @@ export default function ExempleBiographieFamiliale() {
       />
       <Navigation />
 
-      <section className="py-20 md:py-24 bg-cream">
-        <div className="container mx-auto px-6 max-w-4xl">
-          <h1 className="text-4xl md:text-6xl font-serif text-ink leading-tight mb-8 fade-in">
+      <section className="section-intro">
+        <div className="wrap-read">
+          <h1 className="h1 mb-6">
             Exemples de biographies familiales&nbsp;: trois extraits
           </h1>
-          <p className="text-lg md:text-xl text-ink leading-relaxed max-w-3xl">
+          <p className="lead">
             Une biographie familiale raconte la vie d&apos;une personne avec ses propres mots, le plus souvent à la
             première personne. Voici trois passages écrits à partir d&apos;entretiens&nbsp;: une enfance, un chemin de
             Compostelle, un nouveau départ.
@@ -59,19 +57,19 @@ export default function ExempleBiographieFamiliale() {
           <ul className="mt-8 flex flex-wrap gap-x-8 gap-y-3 text-lg">
             {EXCERPTS.map((excerpt) => (
               <li key={excerpt.id}>
-                <a href={`#${excerpt.id}`} className={LINK}>{excerpt.title}</a>
+                <a href={`#${excerpt.id}`} className="link">{excerpt.title}</a>
               </li>
             ))}
           </ul>
         </div>
       </section>
 
-      <div className="container mx-auto px-6 max-w-3xl py-20 space-y-20">
+      <div className="wrap-read section space-y-20">
         {EXCERPTS.map((excerpt) => (
           <section key={excerpt.id} id={excerpt.id} className="scroll-mt-28">
-            <h2 className={H2}>{excerpt.title}</h2>
+            <h2 className="h2 mb-6">{excerpt.title}</h2>
             <p className="mb-8 text-lg text-navy-light leading-relaxed">{NOTES[excerpt.id]}</p>
-            <blockquote className="space-y-5 rounded-2xl bg-white p-6 font-serif text-xl leading-relaxed text-ink shadow-lg md:p-10">
+            <blockquote className="space-y-5 rounded-card bg-white p-6 font-serif text-xl leading-relaxed text-ink shadow-card md:p-10">
               {excerpt.paragraphs.map((paragraph, index) => (
                 <p key={index}>{index === OMITTED_PARAGRAPH[excerpt.id] ? "[…]" : paragraph}</p>
               ))}
@@ -80,10 +78,10 @@ export default function ExempleBiographieFamiliale() {
         ))}
       </div>
 
-      <section className="bg-cream py-20">
-        <div className="container mx-auto px-6 max-w-3xl space-y-14 text-lg text-navy-light leading-relaxed">
+      <section className="section">
+        <div className="wrap-read space-y-14 text-lg text-navy-light leading-relaxed">
           <div>
-            <h2 className={H2}>Ce que ces extraits ont en commun</h2>
+            <h2 className="h2 mb-6">Ce que ces extraits ont en commun</h2>
             <p>
               On y entend quelqu&apos;un parler. Pendant les entretiens, je prends tout en note, puis je construis un récit
               vivant en gardant le style et le ton de la personne. Elle relit le texte après chaque entretien&nbsp;: elle
@@ -92,25 +90,25 @@ export default function ExempleBiographieFamiliale() {
           </div>
 
           <div>
-            <h2 className={H2}>Comment s&apos;organise le livre</h2>
+            <h2 className="h2 mb-6">Comment s&apos;organise le livre</h2>
             <p>
               Un récit ciblé se concentre sur une période&nbsp;: l&apos;enfance, une guerre, une rencontre. Il demande une
               dizaine d&apos;entretiens. Une biographie complète va de la naissance à aujourd&apos;hui, en quinze à vingt
               entretiens. À la fin, vous choisissez les photos et le titre, puis vient le moment
-              d&apos;<Link href="/conseils/imprimer-sa-biographie" className={LINK}>imprimer la biographie</Link>.
+              d&apos;<Link href="/conseils/imprimer-sa-biographie" className="link">imprimer la biographie</Link>.
             </p>
             <p className="mt-4">
               Le déroulement complet est expliqué dans{" "}
-              <Link href="/faire-ecrire-sa-biographie" className={LINK}>faire écrire sa biographie, étape par étape</Link>, et le
-              budget dans <Link href="/tarif-biographe" className={LINK}>le tarif d&apos;un écrivain biographe</Link>.
+              <Link href="/faire-ecrire-sa-biographie" className="link">faire écrire sa biographie, étape par étape</Link>, et le
+              budget dans <Link href="/tarif-biographe" className="link">le tarif d&apos;un écrivain biographe</Link>.
             </p>
           </div>
 
           <div>
-            <h2 className={H2}>Et si vous écriviez la vôtre&nbsp;?</h2>
+            <h2 className="h2 mb-6">Et si vous écriviez la vôtre&nbsp;?</h2>
             <p>
               Pour vous lancer seul, partez d&apos;un souvenir précis, comme dans ces extraits&nbsp;: la méthode est dans{" "}
-              <Link href="/conseils/comment-ecrire-ses-memoires" className={LINK}>comment écrire ses mémoires</Link>. Si vous préférez
+              <Link href="/conseils/comment-ecrire-ses-memoires" className="link">comment écrire ses mémoires</Link>. Si vous préférez
               raconter et me laisser écrire, parlons-en.
             </p>
             <Link href="/contact" className="btn-primary mt-8">Prendre rendez-vous</Link>

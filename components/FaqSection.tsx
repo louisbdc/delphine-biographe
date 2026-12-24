@@ -23,10 +23,10 @@ export default function FaqSection({ title, items }: Props) {
   };
 
   return (
-    <section className="py-[72px] md:py-[104px]">
+    <section className="section">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
-      <div className="container mx-auto px-6 max-w-3xl">
-        <h2 className="text-3xl md:text-4xl font-serif font-medium text-ink leading-tight mb-8">{title}</h2>
+      <div className="wrap-read">
+        <h2 className="h2 mb-6">{title}</h2>
         {/* <details> natif : accessible au clavier, réponses présentes dans le HTML pour Google et les IA */}
         <div className="border-t border-line">
           {items.map((item) => (
@@ -43,7 +43,7 @@ export default function FaqSection({ title, items }: Props) {
               <p className="pb-6 pr-10 text-lg text-navy-light leading-relaxed">
                 {item.answer}
                 {item.link && (
-                  <a href={item.link.href} className="mt-3 block text-navy-dark underline underline-offset-4 hover:text-ink">
+                  <a href={item.link.href} className="mt-3 block link">
                     {item.link.label}
                   </a>
                 )}

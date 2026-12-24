@@ -40,8 +40,6 @@ const FAQ_ITEMS: FaqItem[] = [
   },
 ];
 
-const H2 = "text-3xl md:text-4xl font-serif font-medium text-ink leading-tight mb-6";
-const LINK = "text-navy-dark underline decoration-navy/40 underline-offset-4 hover:text-ink";
 
 export default function BiographeParis() {
   return (
@@ -54,12 +52,12 @@ export default function BiographeParis() {
       />
       <Navigation />
 
-      <section className="py-20 md:py-24 bg-cream">
-        <div className="container mx-auto px-6 max-w-4xl">
-          <h1 className="text-4xl md:text-6xl font-serif text-ink leading-tight mb-8 fade-in">
+      <section className="section-intro">
+        <div className="wrap-read">
+          <h1 className="h1 mb-6">
             Biographe à Paris et dans les Hauts-de-Seine
           </h1>
-          <p className="text-lg md:text-xl text-ink leading-relaxed max-w-3xl">
+          <p className="lead">
             Vous habitez Paris ou sa proche banlieue&nbsp;? Rencontrons-nous d&apos;abord autour d&apos;un café. Si le
             courant passe, je viens ensuite chez vous, une heure à chaque fois, écouter vos souvenirs et en faire un livre.
           </p>
@@ -67,47 +65,47 @@ export default function BiographeParis() {
         </div>
       </section>
 
-      <section className="py-20">
-        <div className="container mx-auto px-6 max-w-3xl space-y-14 text-lg text-navy-light leading-relaxed">
+      <section className="section">
+        <div className="wrap-read space-y-14 text-lg text-navy-light leading-relaxed">
           <div>
-            <h2 className={H2}>Tout commence par une rencontre</h2>
+            <h2 className="h2 mb-6">Tout commence par une rencontre</h2>
             <p>
               Confier sa vie à quelqu&apos;un demande de la confiance. Après un premier appel, nous faisons connaissance dans
               un café. Vous me posez vos questions, je vous explique ma façon de travailler, et vous décidez ensuite, sans
               engagement. Pour préparer cet échange, voici{" "}
-              <Link href="/conseils/choisir-son-biographe" className={LINK}>les questions à poser pour choisir son biographe</Link>.
+              <Link href="/conseils/choisir-son-biographe" className="link">les questions à poser pour choisir son biographe</Link>.
             </p>
           </div>
 
           <div>
-            <h2 className={H2}>Des entretiens chez vous, à Paris ou dans le 92</h2>
+            <h2 className="h2 mb-6">Des entretiens chez vous, à Paris ou dans le 92</h2>
             <p>
               Je me déplace dans Paris et dans les Hauts-de-Seine. J&apos;arrive avec un cahier, un stylo et un dictaphone.
               Vous racontez, je note. Vous n&apos;avez rien à préparer, sinon quelques photos si vous en avez envie.
             </p>
             <p className="mt-4">
               Vous habitez plus à l&apos;ouest&nbsp;? Je suis installée près de Versailles et je travaille aussi comme{" "}
-              <Link href="/biographe-versailles-yvelines" className={LINK}>biographe à Versailles et dans les Yvelines</Link>.
+              <Link href="/biographe-versailles-yvelines" className="link">biographe à Versailles et dans les Yvelines</Link>.
             </p>
           </div>
 
           <div>
-            <h2 className={H2}>Une biographe qui a beaucoup déménagé</h2>
+            <h2 className="h2 mb-6">Une biographe qui a beaucoup déménagé</h2>
             <p>
               J&apos;ai été tour à tour toulonnaise, parisienne, crozonnaise et havraise, et j&apos;ai vécu à Tahiti, en
               Belgique, en Russie et en Afrique du Sud. Les départs, les nouvelles villes, les adieux et les
               retrouvailles, je les connais. C&apos;est souvent de cela que parle une vie. Voici{" "}
-              <Link href="/qui-suis-je" className={LINK}>mon parcours de biographe familiale</Link>.
+              <Link href="/qui-suis-je" className="link">mon parcours de biographe familiale</Link>.
             </p>
           </div>
 
           <div>
-            <h2 className={H2}>De vos mots à un livre</h2>
+            <h2 className="h2 mb-6">De vos mots à un livre</h2>
             <p>
               Chaque heure d&apos;entretien est suivie de sept heures d&apos;écriture. Vous relisez le texte au fur et à
               mesure, et vous corrigez ce que vous voulez. Pour voir le résultat, lisez ces{" "}
-              <Link href="/exemple-biographie-familiale" className={LINK}>exemples de biographies familiales</Link>. Toutes les étapes
-              sont décrites dans <Link href="/faire-ecrire-sa-biographie" className={LINK}>faire écrire sa biographie</Link>.
+              <Link href="/exemple-biographie-familiale" className="link">exemples de biographies familiales</Link>. Toutes les étapes
+              sont décrites dans <Link href="/faire-ecrire-sa-biographie" className="link">faire écrire sa biographie</Link>.
             </p>
           </div>
         </div>

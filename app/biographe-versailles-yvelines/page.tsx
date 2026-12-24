@@ -37,8 +37,6 @@ const FAQ_ITEMS: FaqItem[] = [
   },
 ];
 
-const H2 = "text-3xl md:text-4xl font-serif font-medium text-ink leading-tight mb-6";
-const LINK = "text-navy-dark underline decoration-navy/40 underline-offset-4 hover:text-ink";
 
 export default function BiographeVersaillesYvelines() {
   return (
@@ -51,12 +49,12 @@ export default function BiographeVersaillesYvelines() {
       />
       <Navigation />
 
-      <section className="py-20 md:py-24 bg-cream">
-        <div className="container mx-auto px-6 max-w-4xl">
-          <h1 className="text-4xl md:text-6xl font-serif text-ink leading-tight mb-8 fade-in">
+      <section className="section-intro">
+        <div className="wrap-read">
+          <h1 className="h1 mb-6">
             Biographe à Versailles et dans les Yvelines
           </h1>
-          <p className="text-lg md:text-xl text-ink leading-relaxed max-w-3xl">
+          <p className="lead">
             Je suis biographe familiale, installée dans les Yvelines, près de Versailles. Je viens chez vous, ou chez
             votre parent, recueillir ses souvenirs au fil d&apos;entretiens d&apos;une heure, puis j&apos;en fais un livre
             écrit avec sa voix.
@@ -67,14 +65,14 @@ export default function BiographeVersaillesYvelines() {
         </div>
       </section>
 
-      <section className="py-20">
-        <div className="container mx-auto px-6 max-w-3xl space-y-14 text-lg text-navy-light leading-relaxed">
+      <section className="section">
+        <div className="wrap-read space-y-14 text-lg text-navy-light leading-relaxed">
           <div>
-            <h2 className={H2}>Où se passent les entretiens&nbsp;?</h2>
+            <h2 className="h2 mb-6">Où se passent les entretiens&nbsp;?</h2>
             <p>
               Chez vous, de préférence&nbsp;: à Versailles, au Chesnay-Rocquencourt, à Saint-Cyr-l&apos;École, à
               Saint-Germain-en-Laye et partout dans les Yvelines. Je suis aussi{" "}
-              <a href="/biographe-paris" className={LINK}>biographe à Paris et dans les Hauts-de-Seine</a>. Si vous préférez, nous pouvons nous retrouver dans un café, ou travailler en visio.
+              <a href="/biographe-paris" className="link">biographe à Paris et dans les Hauts-de-Seine</a>. Si vous préférez, nous pouvons nous retrouver dans un café, ou travailler en visio.
             </p>
             <p className="mt-4">
               Ailleurs en France, je me déplace sur demande. Pour un parent qui habite loin, nous pouvons alterner les
@@ -83,7 +81,7 @@ export default function BiographeVersaillesYvelines() {
           </div>
 
           <div>
-            <h2 className={H2}>Un premier rendez-vous autour d&apos;un café</h2>
+            <h2 className="h2 mb-6">Un premier rendez-vous autour d&apos;un café</h2>
             <p>
               Après un premier contact téléphonique, si vous habitez Paris ou sa proche banlieue, je vous propose une
               rencontre informelle autour d&apos;un café. Nous faisons connaissance, je réponds à vos questions et, si
@@ -92,7 +90,7 @@ export default function BiographeVersaillesYvelines() {
           </div>
 
           <div>
-            <h2 className={H2}>Comment se déroule la biographie</h2>
+            <h2 className="h2 mb-6">Comment se déroule la biographie</h2>
             <p>
               Un entretien dure une heure. Après chaque entretien, j&apos;ai sept heures de travail d&apos;écriture, puis
               je vous soumets le texte&nbsp;: vous validez, corrigez, supprimez ou ajoutez ce que vous voulez. Une
@@ -100,16 +98,16 @@ export default function BiographeVersaillesYvelines() {
             </p>
             <p className="mt-4">
               Le détail de chaque étape&nbsp;:{" "}
-              <a href="/faire-ecrire-sa-biographie" className={LINK}>faire écrire sa biographie</a>.
+              <a href="/faire-ecrire-sa-biographie" className="link">faire écrire sa biographie</a>.
             </p>
           </div>
 
           <div>
-            <h2 className={H2}>Le tarif</h2>
+            <h2 className="h2 mb-6">Le tarif</h2>
             <p>
               Il faut compter 55 euros × 8 heures par séance. Chaque séance est réglée en avance. Un récit ciblé revient
               à environ 4 400 €, une biographie complète à 6 600 € – 8 800 €, impression en plus. Le détail&nbsp;:{" "}
-              <a href="/tarif-biographe" className={LINK}>tarif d&apos;un écrivain biographe</a>.
+              <a href="/tarif-biographe" className="link">tarif d&apos;un écrivain biographe</a>.
             </p>
           </div>
         </div>
@@ -117,9 +115,9 @@ export default function BiographeVersaillesYvelines() {
 
       <FaqSection title="Questions fréquentes" items={FAQ_ITEMS} />
 
-      <section className="py-20 bg-cream-dark">
-        <div className="container mx-auto px-6 max-w-3xl">
-          <h2 className={H2}>Parlons de votre projet</h2>
+      <section className="section bg-cream-dark">
+        <div className="wrap-read">
+          <h2 className="h2 mb-6">Parlons de votre projet</h2>
           <p className="text-xl text-navy-light mb-8">
             Appelez-moi au{" "}
             <a href="tel:+33619426686" className="text-ink font-semibold underline underline-offset-4 hover:text-navy-dark whitespace-nowrap">

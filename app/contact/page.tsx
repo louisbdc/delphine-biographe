@@ -66,8 +66,8 @@ export default function ContactPage() {
       />
       <Navigation />
 
-      <div className="mx-auto max-w-[1160px] px-5 py-14 md:px-8 md:py-20">
-        <h1 className="mb-12 max-w-4xl font-serif text-[40px] font-medium leading-[1.08] text-ink md:text-[56px]">Contacter Delphine de Lapeyrière, biographe familiale</h1>
+      <div className="wrap section-intro">
+        <h1 className="h1 mb-10">Contacter Delphine de Lapeyrière, biographe familiale</h1>
         <ContactCard />
       </div>
       <FaqSection title="Avant de me contacter" items={FAQ_ITEMS} />

@@ -21,14 +21,13 @@ const config: Config = {
         serif: ['var(--font-serif)', 'Georgia', 'serif'],
         sans: ['var(--font-sans)', 'system-ui', 'sans-serif'],
       },
-      // Ombres superposées : plusieurs petites ombres teintées plutôt qu'une grosse ombre grise.
+      // Une ombre (deux couches teintées) et deux arrondis pour tout le site.
       boxShadow: {
-        sm: '0 1px 2px rgb(34 48 63 / 0.06)',
-        DEFAULT: '0 1px 2px rgb(34 48 63 / 0.06), 0 2px 6px rgb(34 48 63 / 0.05)',
-        md: '0 1px 2px rgb(34 48 63 / 0.06), 0 4px 10px rgb(34 48 63 / 0.05)',
-        lg: '0 1px 2px rgb(34 48 63 / 0.06), 0 4px 10px rgb(34 48 63 / 0.05), 0 14px 28px rgb(34 48 63 / 0.06)',
-        xl: '0 1px 2px rgb(34 48 63 / 0.06), 0 6px 14px rgb(34 48 63 / 0.06), 0 20px 40px rgb(34 48 63 / 0.07)',
-        '2xl': '0 2px 4px rgb(34 48 63 / 0.06), 0 10px 24px rgb(34 48 63 / 0.07), 0 30px 60px rgb(34 48 63 / 0.08)',
+        card: '0 1px 2px rgb(34 48 63 / 0.06), 0 4px 10px rgb(34 48 63 / 0.05), 0 14px 28px rgb(34 48 63 / 0.06)',
+      },
+      borderRadius: {
+        card: '18px',
+        field: '10px',
       },
       fontSize: {
         'base-lg': '1.125rem', /* 18px minimum for body */

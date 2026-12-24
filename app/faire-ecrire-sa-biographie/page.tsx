@@ -28,7 +28,7 @@ const timelineSteps = [
   {
     title: "Premier contact",
     headline: "Nous nous rencontrons pour faire connaissance",
-    body: "Après un premier contact téléphonique, si vous habitez Paris ou sa proche banlieue, je vous propose une rencontre informelle autour d'un café. Nous faisons connaissance, je réponds à vos éventuelles questions et si vous souhaitez vous lancer dans cette aventure, nous prenons rendez-vous pour le premier entretien. Si vous habitez en dehors de Paris et de sa proche banlieue, la première rencontre pour faire connaissance se passera en visio. Nous aviserons ensemble pour la suite.",
+    body: "Après un premier contact téléphonique, si vous habitez Paris ou sa proche banlieue, je vous propose une rencontre informelle autour d'un café. Nous faisons connaissance, je réponds à vos éventuelles questions et si vous souhaitez vous lancer, nous prenons rendez-vous pour le premier entretien. Si vous habitez en dehors de Paris et de sa proche banlieue, la première rencontre pour faire connaissance se passera en visio. Nous aviserons ensemble pour la suite.",
     image: "/first_contact2.jpg",
     alt: "Rencontre autour d'un café pour discuter du projet de biographie",
     width: 2000,
@@ -103,14 +103,14 @@ export default function Comment() {
       <Navigation />
 
       {/* Hero Section : Portrait Élégant */}
-      <section className="relative py-24 bg-cream overflow-hidden">
+      <section className="section-intro">
 
-        <div className="container mx-auto px-6 max-w-4xl relative z-10">
+        <div className="wrap-read">
           <div className="text-left">
-            <h1 className="text-4xl md:text-6xl font-serif text-ink leading-tight mb-8 fade-in">
+            <h1 className="h1 mb-6">
               Comment faire écrire sa biographie&nbsp;?
             </h1>
-            <p className="text-lg md:text-xl text-ink leading-relaxed max-w-3xl mt-8 text-left">
+            <p className="lead">
               Faire écrire sa biographie avec moi se fait en quelques étapes simples : un premier échange gratuit, des entretiens d&apos;une heure chez vous ou en visio, sept heures d&apos;écriture après chaque entretien, votre relecture au fil du récit, puis l&apos;impression de votre livre.
             </p>
           </div>
@@ -118,8 +118,8 @@ export default function Comment() {
       </section>
 
       {/* Timeline Section */}
-      <section className="py-20">
-        <div className="container mx-auto px-6 max-w-5xl">
+      <section className="section">
+        <div className="wrap-read">
           <Timeline items={timelineSteps} />
         </div>
       </section>
@@ -127,14 +127,13 @@ export default function Comment() {
       <FaqSection title="Questions fréquentes" items={FAQ_ITEMS} />
 
       {/* Call to Action */}
-      <section className="py-20 bg-cream-dark text-navy-light">
-        <div className="container mx-auto px-6 max-w-4xl text-left sm:text-center">
-          <h2 className="text-3xl md:text-4xl font-serif font-medium text-ink leading-tight mb-6">
-            Envie de commencer cette belle aventure&nbsp;?
+      <section className="section bg-cream-dark text-navy-light">
+        <div className="wrap-read">
+          <h2 className="h2 mb-6">
+            Commençons par un appel
           </h2>
           <p className="text-xl mb-8">
-            Contactez-moi pour une première discussion sans engagement et découvrons ensemble
-            comment écrire votre histoire.
+            Vous me parlez de votre projet, je réponds à vos questions. Vous décidez ensuite, sans engagement.
           </p>
           <a
             href="/contact"

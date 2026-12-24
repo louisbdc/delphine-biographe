@@ -49,26 +49,26 @@ export default function QuiSuisJe() {
       <Navigation />
 
       {/* Hero Section : Portrait Élégant */}
-      <section className="relative py-24 bg-cream overflow-hidden">
+      <section className="section-intro">
 
-        <div className="container mx-auto px-6 max-w-6xl relative z-10">
+        <div className="wrap">
           <div className="grid md:grid-cols-12 gap-12 items-center">
             {/* Colonne Texte (7 cols) */}
             <div className="md:col-span-7 order-2 md:order-1">
-              <h1 className="text-4xl md:text-6xl font-serif text-ink leading-tight mb-8 fade-in">
+              <h1 className="h1 mb-6">
                 Qui suis-je&nbsp;?{" "}
                 <span className="block mt-3 text-3xl md:text-4xl leading-tight">Delphine de Lapeyrière, biographe familiale</span>
               </h1>
-              <p className="text-xl text-navy-light leading-relaxed max-w-2xl">
+              <p className="lead">
                 Écrivain{" "}
-                <a href="/biographe-versailles-yvelines" className="text-navy-dark underline decoration-navy/40 underline-offset-4 hover:text-ink">biographe dans les Yvelines, près de Versailles</a>, formée à la Plume Académie. Passionnée des mots
+                <a href="/biographe-versailles-yvelines" className="link">biographe dans les Yvelines, près de Versailles</a>, formée à la Plume Académie. Passionnée des mots
                 et des histoires de vie, je suis prête à écouter la vôtre avec bienveillance et sensibilité.
               </p>
             </div>
 
             {/* Colonne Image (5 cols) - Style Album photo unifié */}
             <div className="md:col-span-5 order-1 md:order-2 relative">
-              <div className="relative z-10 h-[500px] w-full rounded-xl overflow-hidden shadow-xl">
+              <div className="relative z-10 h-[500px] w-full rounded-card overflow-hidden shadow-card">
                 <Image
                   src="/Delphine.jpg"
                   alt="Delphine de Lapeyrière - Biographe familiale"
@@ -85,13 +85,13 @@ export default function QuiSuisJe() {
       </section>
 
       {/* Chapitre 1 : Dévoreuse de livres (Fond Blanc) */}
-      <section className="py-24">
-        <div className="container mx-auto px-6 max-w-5xl">
+      <section className="section">
+        <div className="wrap">
           <div className="flex flex-col md:flex-row gap-16 items-start">
 
             {/* Colonne Visuelle "Chapitre" */}
             <div className="md:w-1/3 flex flex-col items-start text-left md:sticky md:top-32">
-              <h2 className="text-3xl md:text-4xl font-serif font-medium text-ink leading-tight mb-4">Dévoreuse de livres</h2>
+              <h2 className="h2 mb-6">Dévoreuse de livres</h2>
             </div>
 
             {/* Colonne Récit */}
@@ -100,13 +100,13 @@ export default function QuiSuisJe() {
                 Dès que j&apos;ai su lire, j&apos;ai dévoré tout ce qui me tombait sous la main, à une vitesse folle paraît-il. Mes parents avaient du mal à suivre et moi je suivais le bibliobus dans tous ses déplacements dans mon quartier.
               </p>
 
-              <div className="pl-6 border-l-4 border-line italic text-ink my-8">
+              <div className="text-ink">
                 <p className="mb-4">
                   En même temps que la lecture, j&apos;ai commencé à écrire, mon journal secret. Je me revois dans notre maison familiale, j&apos;avais aménagé un petit coin tranquille dans lequel j&apos;avais installé mon bureau. Tous les soirs, consciencieusement j&apos;y consignais ma journée, mes joies, mes états d&apos;âme et aussi le menu de la cantine !
                 </p>
               </div>
 
-              <div className="bg-cream p-8 rounded-xl relative">
+              <div>
                 <p>
                   Plus tard, j&apos;ai écrit des lettres, des poèmes exprimant mon mal-être, racontant mes chagrins d&apos;amour ou mes révoltes, des nouvelles, un roman même ! Au fil de la vie, mes écrits se sont plus tournés vers les autres. En plus des lettres, à mon mari, mes enfants et ceux que j&apos;aime, je me suis mise à écrire des biographies.
                 </p>
@@ -117,15 +117,15 @@ export default function QuiSuisJe() {
       </section>
 
       {/* Chapitre 2 : Femme de marin (Fond Navy Inversé pour le contraste ou Crème foncé) */}
-      <section className="py-24 bg-cream-dark text-navy-light relative">
+      <section className="section bg-cream-dark text-navy-light">
         {/* <div className="absolute inset-0 opacity-5 bg-[url('/background.png')] bg-cover bg-center mix-blend-overlay overflow-hidden"></div> */}
 
-        <div className="container mx-auto px-6 max-w-5xl relative z-10">
+        <div className="wrap">
           <div className="flex flex-col md:flex-row-reverse gap-16 items-start">
 
             {/* Colonne Visuelle "Chapitre" */}
             <div className="md:w-1/3 flex flex-col items-start text-left md:sticky md:top-32">
-              <h2 className="text-3xl md:text-4xl font-serif font-medium text-ink leading-tight mb-4">Femme de marin</h2>
+              <h2 className="h2 mb-6">Femme de marin</h2>
             </div>
 
             {/* Colonne Récit */}
@@ -134,15 +134,15 @@ export default function QuiSuisJe() {
                 Après des études d&apos;histoire et de communication, j&apos;ai eu une vie de femme de marin remplie de déménagements, d&apos;enfants, de voyages, de destinations exotiques, de rencontres, d&apos;adieux et de retrouvailles.
               </p>
 
-              <p className="text-xl text-ink font-serif italic">
-                «&nbsp;J&apos;ai le grand bonheur d&apos;avoir un mari merveilleux, six enfants et une belle-fille en or et depuis quelque temps, un trésor de petite-fille.&nbsp;»
+              <p className="text-xl text-ink font-serif">
+                J&apos;ai le grand bonheur d&apos;avoir un mari merveilleux, six enfants et une belle-fille en or et depuis quelque temps, un trésor de petite-fille.
               </p>
 
               <p>
                 Ma vie ne ressemble pas à un grand lac aux eaux calmes. Je n&apos;ai pas suivi mon mari sur toutes les mers du globe mais j&apos;ai vécu quelques tempêtes, de belles accalmies et de magnifiques escales. Nous avons eu la chance d&apos;habiter à Tahiti, en Belgique, en Russie et en Afrique du Sud. J&apos;ai été aussi tour à tour toulonnaise, parisienne, crozonnaise et havraise.
               </p>
 
-              <div className="bg-white p-8 rounded-xl border-l-2 border-line">
+              <div className="bg-white p-8 rounded-card">
                 <p>
                   Une vie trépidante au cours de laquelle il faut sans cesse se réadapter et qui laisse peu de place à la routine, encore moins à l&apos;écriture d&apos;un grand roman ! Cependant l&apos;écriture ne m&apos;a finalement jamais complètement abandonnée, j&apos;ai toujours éprouvé le besoin de coucher des mots sur le papier et sans écrire de grands romans, ma plume m&apos;a souvent démangée.
                 </p>
@@ -153,13 +153,13 @@ export default function QuiSuisJe() {
       </section>
 
       {/* Chapitre 3 : Plume d'un recueil unique (Fond Crème) */}
-      <section className="py-24 bg-cream">
-        <div className="container mx-auto px-6 max-w-5xl">
+      <section className="section">
+        <div className="wrap">
           <div className="flex flex-col md:flex-row gap-16 items-start">
 
             {/* Colonne Visuelle "Chapitre" */}
             <div className="md:w-1/3 flex flex-col items-start text-left md:sticky md:top-32">
-              <h2 className="text-3xl md:text-4xl font-serif font-medium text-ink leading-tight mb-4">
+              <h2 className="h2 mb-6">
                 Plume d&apos;un recueil unique<br />
                 <span className="text-lg font-sans font-normal text-navy-light block mt-2">pour des personnes uniques</span>
               </h2>
@@ -174,19 +174,20 @@ export default function QuiSuisJe() {
                 Quelques années après, à la mort de mes grands-parents cette fois-ci, j&apos;ai voulu leur dédier un recueil, pour garder une trace de leur vie si riche, pour transmettre à mes enfants ce passé qui nous avait construits et qui nous permettait de regarder l&apos;avenir en étant fiers de nos racines.
               </p>
 
-              <div className="flex gap-4 bg-white p-6 rounded-xl shadow-sm">
-                <p className="italic text-ink">
+              <div className="flex gap-4 bg-white p-6 rounded-card shadow-card">
+                <p className="text-ink">
                   Mon seul regret est de ne pas les avoir questionnés plus sur certains événements, certaines décisions qu&apos;ils avaient pu prendre. Ils n&apos;étaient plus là pour me répondre…
                 </p>
               </div>
 
               {/* Bloc Formation / Crédibilité */}
-              <div className="mt-12 pt-12 border-t border-line">
-                <div className="flex flex-col md:flex-row gap-6 items-center bg-cream-dark p-8 rounded-2xl">
+              <div className="mt-12">
+                <div className="flex flex-col md:flex-row gap-6 items-center bg-cream-dark p-8 rounded-card">
                   <div>
-                    <h3 className="font-serif font-medium text-ink text-xl mb-2">Une formation reconnue</h3>
+                    <h3 className="h3 mb-2">Une formation reconnue</h3>
                     <p className="text-base">
-                      Avant de me lancer et de proposer mes services à un cercle plus élargi que la famille, j&apos;ai suivi la formation <a href="https://plume-academie.com/" target="_blank" rel="noopener noreferrer" className="underline hover:text-navy">Plume Académie</a> d&apos;Anne-Sylvie Pinel. Biographe renommée depuis de nombreuses années, sa formation est de grande qualité. J&apos;y ai appris une méthodologie, les différentes manières de conduire un entretien, toutes les facettes de ce métier si passionnant !
+                      Avant de me lancer et de proposer mes services à un cercle plus élargi que la famille, j&apos;ai suivi la formation <a href="https://plume-academie.com/" target="_blank" rel="noopener noreferrer" className="underline hover:text-navy">Plume Académie</a>{" "}
+                      d&apos;Anne-Sylvie Pinel. Biographe renommée depuis de nombreuses années, sa formation est de grande qualité. J&apos;y ai appris une méthodologie, les différentes manières de conduire un entretien, toutes les facettes de ce métier si passionnant !
                     </p>
                   </div>
                 </div>
@@ -199,13 +200,13 @@ export default function QuiSuisJe() {
       <BiographyExcerpts />
 
       {/* CTA Final */}
-      <section className="py-24 text-left sm:text-center relative">
-        <div className="container mx-auto px-6 max-w-3xl relative z-10">
-          <h2 className="text-3xl md:text-4xl font-serif font-medium text-ink leading-tight mb-6">
-            Envie d&apos;écrire votre histoire ensemble&nbsp;?
+      <section className="section">
+        <div className="wrap-read">
+          <h2 className="h2 mb-6">
+            Et vous, qu&apos;aimeriez-vous raconter&nbsp;?
           </h2>
           <p className="text-xl text-navy-light mb-10 leading-relaxed">
-            Je suis là pour vous accompagner dans cette belle aventure qu&apos;est l&apos;écriture de votre biographie.
+            Appelez-moi ou écrivez-moi&nbsp;: nous faisons connaissance, sans engagement.
           </p>
           <a
             href="/contact"

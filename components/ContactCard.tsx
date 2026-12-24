@@ -17,7 +17,7 @@ const TEMPLATE_ID = "template_n44gsya";
 const PUBLIC_KEY = "zbh12J84qvbou5Jgj";
 
 const inputClass =
-  "w-full rounded-[10px] border-[1.5px] border-[#B9C3C9] bg-white px-4 py-3.5 text-lg text-ink focus:border-navy focus:outline focus:outline-[3px] focus:outline-offset-1 focus:outline-navy";
+  "w-full rounded-field border-[1.5px] border-[#B9C3C9] bg-white px-4 py-3.5 text-lg text-ink focus:border-navy focus:outline focus:outline-[3px] focus:outline-offset-1 focus:outline-navy";
 const labelClass = "mb-2 block font-semibold text-ink";
 
 export default function ContactCard({ className = "", title = "Prendre rendez-vous", headingLevel = "h2" }: ContactCardProps) {
@@ -44,11 +44,11 @@ export default function ContactCard({ className = "", title = "Prendre rendez-vo
   return (
     <div className={`grid items-start gap-10 md:grid-cols-[1.05fr_1fr] md:gap-[72px] ${className}`}>
       <div>
-        <Heading className="mb-6 font-serif text-[34px] font-medium leading-[1.12] text-ink md:text-[44px]">{title}</Heading>
+        <Heading className="mb-6 h2">{title}</Heading>
         <p className="mb-8">
           Je navigue{" "}
-          <a href="/biographe-versailles-yvelines" className="text-navy-dark underline underline-offset-4 hover:text-ink">à Versailles et dans les Yvelines</a>,{" "}
-          <a href="/biographe-paris" className="text-navy-dark underline underline-offset-4 hover:text-ink">à Paris et dans les Hauts-de-Seine</a>,
+          <a href="/biographe-versailles-yvelines" className="link">à Versailles et dans les Yvelines</a>,{" "}
+          <a href="/biographe-paris" className="link">à Paris et dans les Hauts-de-Seine</a>,
           mais je peux me déplacer plus loin sur demande. N&apos;hésitez pas à me contacter pour une première discussion sans engagement.
         </p>
         <p className="mb-1 text-[17px] text-navy-light">Par téléphone</p>
@@ -58,13 +58,13 @@ export default function ContactCard({ className = "", title = "Prendre rendez-vo
         <p className="mb-1 mt-6 text-[17px] text-navy-light">Par e-mail</p>
         <a
           href="mailto:delphine.biographe@gmail.com"
-          className="break-all text-xl text-navy-dark underline underline-offset-4 hover:text-ink"
+          className="break-all text-xl link"
         >
           delphine.biographe@gmail.com
         </a>
       </div>
 
-      <form ref={form} onSubmit={handleSubmit} className="flex flex-col gap-6 rounded-[20px] bg-white p-6 shadow-lg md:p-10">
+      <form ref={form} onSubmit={handleSubmit} className="flex flex-col gap-6 rounded-card bg-white p-6 shadow-card md:p-10">
         <div>
           <label htmlFor="user_name" className={labelClass}>Votre nom</label>
           <input type="text" name="user_name" id="user_name" autoComplete="name" required className={inputClass} />

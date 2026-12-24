@@ -11,7 +11,7 @@ export default function Hero() {
   return (
     <>
       <header className="pb-20 pt-6 md:pb-24 md:pt-[72px]">
-        <div className="mx-auto grid max-w-[1160px] items-center gap-10 px-5 md:grid-cols-[1.05fr_1fr] md:gap-[72px] md:px-8">
+        <div className="wrap grid items-center gap-10 md:grid-cols-[1.05fr_1fr] md:gap-[72px]">
           <Image
             src="/Delphine.jpg"
             alt="Delphine de Lapeyrière, carnet en main, pendant un entretien"
@@ -19,10 +19,10 @@ export default function Hero() {
             height={1085}
             sizes="(min-width: 768px) 45vw, 100vw"
             priority
-            className="aspect-[3/2] w-full rounded-[20px] object-cover object-[70%_30%] md:order-2 md:aspect-[5/4]"
+            className="aspect-[3/2] w-full rounded-card object-cover object-[70%_30%] md:order-2 md:aspect-[5/4]"
           />
           <div>
-            <h1 className="font-serif text-[40px] font-medium leading-[1.06] tracking-[-0.01em] text-ink md:text-[62px]">
+            <h1 className="h1">
               Delphine de Lapeyrière, biographe familiale
               <span className="mt-4 block font-sans text-xl font-normal leading-snug tracking-normal text-navy-light md:text-[22px]">
                 à Versailles et en région parisienne
@@ -35,7 +35,7 @@ export default function Hero() {
               <a href="#contact" className="btn-primary">
                 Prendre rendez-vous
               </a>
-              <a href="/tarif-biographe" className="text-lg text-navy-dark underline underline-offset-4 hover:text-ink">
+              <a href="/tarif-biographe" className="text-lg link">
                 Voir les tarifs
               </a>
             </div>
@@ -47,10 +47,10 @@ export default function Hero() {
       </header>
 
       <section className="bg-cream-dark py-9">
-        <ul className="mx-auto grid max-w-[1160px] gap-6 px-5 sm:grid-cols-2 md:px-8 lg:grid-cols-4 lg:gap-8">
+        <ul className="wrap grid gap-6 sm:grid-cols-2 lg:grid-cols-4 lg:gap-8">
           {FACTS.map((fact) => (
             <li key={fact.title} className="text-[17px] leading-snug">
-              <strong className="block text-[19px] text-ink">{fact.title}</strong>
+              <strong className="block text-[19px] text-ink">{fact.title}</strong>{" "}
               {fact.detail}
             </li>
           ))}
