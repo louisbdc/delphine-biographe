@@ -230,7 +230,7 @@ const firstArticles: Article[] = [
           <Link href="/exemple-biographie-familiale" className={link}>des exemples de biographies familiales</Link> et voyez{" "}
           <Link href="/conseils/choisir-son-biographe" className={link}>comment choisir son biographe</Link>.
         </p>
-        <p>Vous penchez pour l’écriture seul&nbsp;? Commencez par le <Link href="/conseils/plan-livre-de-vie" className={link}>plan d’une autobiographie</Link> et ces idées pour <Link href="/conseils/commencer-une-autobiographie" className={link}>commencer le récit</Link>.</p>
+        <p>Vous préférez écrire vous-même&nbsp;? Commencez par le <Link href="/conseils/plan-livre-de-vie" className={link}>plan d’une autobiographie</Link> et ces idées pour <Link href="/conseils/commencer-une-autobiographie" className={link}>commencer le récit</Link>.</p>
       </>
     ),
     callToAction: "Vous racontez, j’écris : en parler ne vous engage à rien.",
@@ -250,7 +250,7 @@ const firstArticles: Article[] = [
     featured: true,
     title: "Cadeau pour ses grands-parents : 10 idées qui ont du sens",
     description:
-      "Un cadeau original pour sa grand-mère ou son grand-père qui a déjà tout : 10 idées personnalisées autour de leurs souvenirs, de l’album photo à la biographie.",
+      "Un cadeau original pour des grands-parents qui ont déjà tout : 10 idées personnalisées autour de leurs souvenirs, de l’album photo à la biographie.",
     datePublished: "2026-12-16",
     image: "/present_to_offer.jpg",
     imageAlt: "Une femme aux cheveux gris et deux enfants se tiennent la main sur un chemin",
@@ -452,7 +452,7 @@ const firstArticles: Article[] = [
           comprend le prix. Voici le détail du <Link href="/tarif-biographe" className={link}>tarif d’un écrivain biographe</Link>,
           et la façon dont se déroulent les <Link href="/faire-ecrire-sa-biographie" className={link}>étapes pour faire écrire sa biographie</Link>.
         </p>
-        <p>Votre choix se porte sur une biographe&nbsp;? Voici <Link href="/conseils/choisir-son-biographe" className={link}>comment choisir son biographe</Link> et <Link href="/conseils/combien-de-temps-ecrire-une-biographie" className={link}>combien de temps faut-il pour écrire une biographie</Link>.</p>
+        <p>Votre choix se porte sur une biographe&nbsp;? Voici <Link href="/conseils/choisir-son-biographe" className={link}>comment choisir son biographe</Link> et <Link href="/conseils/combien-de-temps-ecrire-une-biographie" className={link}>combien de temps demande une biographie</Link>.</p>
       </>
     ),
     callToAction: "Vous hésitez encore ? Décrivez-moi votre projet.",
@@ -719,12 +719,12 @@ const firstArticles: Article[] = [
     group: "offrir",
     title: "Cadeau de noces d’or pour ses parents : 8 idées",
     description:
-      "Quel cadeau offrir à ses parents pour leurs noces d’or ou de diamant ? 8 idées autour de leur histoire, à préparer en famille, et les questions à leur poser.",
+      "Quel cadeau offrir à ses parents pour leurs noces d’or ? 8 idées pour 50 ans de mariage, autour de leur histoire, à préparer en famille, et les questions à leur poser.",
     datePublished: "2026-12-23",
     image: "/present_to_offer.jpg",
     imageAlt: "Une femme aux cheveux gris et deux enfants se tiennent la main sur un chemin",
     intro:
-      "Pour des noces d’or, le cadeau qui touche le plus est souvent celui qui raconte le couple : un album commenté, des lettres de leurs enfants, un retour sur les lieux de leur rencontre ou le livre de leur histoire. Voici huit idées à préparer à plusieurs, pour 50 ans de mariage comme pour 60.",
+      "Pour des noces d’or, le cadeau qui touche le plus est souvent celui qui raconte le couple : un album commenté, des lettres de leurs enfants, un retour sur les lieux de leur rencontre ou le livre de leur histoire. Voici huit idées à préparer à plusieurs, pour célébrer leurs cinquante ans de mariage.",
     content: (
       <>
         <h2>Huit idées qui parlent d’eux</h2>
@@ -767,12 +767,7 @@ const firstArticles: Article[] = [
           <Link href="/offrir-une-biographie" className={link}>offrir une biographie à ses parents</Link>. Les frères et
           sœurs peuvent se partager le <Link href="/tarif-biographe" className={link}>tarif de la biographe</Link>.
         </p>
-        <h2>Noces d’or ou de diamant&nbsp;?</h2>
-        <p>
-          Les noces d’or fêtent cinquante ans de mariage, les noces de diamant soixante. Les idées sont les mêmes. Pour
-          soixante ans, préférez ce qui demande peu de déplacements&nbsp;: les lettres, l’album, les entretiens à la
-          maison.
-        </p>
+        <h2>Pour un autre anniversaire de mariage</h2>
         <p>Pour quarante, soixante ou soixante-dix ans de mariage, un autre article traite des <Link href="/conseils/cadeau-noces-de-diamant" className={link}>noces d’émeraude, de diamant et de platine</Link>. Et si vos parents disent n’avoir besoin de rien, voyez <Link href="/conseils/cadeau-parents-qui-ont-tout" className={link}>quel cadeau offrir à des parents qui ont tout</Link>.</p>
       </>
     ),

@@ -121,6 +121,10 @@ export default function ContactCard({ className = "", title = "Prendre rendez-vo
           </label>
           <textarea name="message" id="message" rows={2} className={`${inputClass} resize-y`} />
         </div>
+        <p className="text-base text-navy-light">
+          Vos coordonnées servent uniquement à vous répondre.{" "}
+          <a href="/mentions-legales" className="link">Protection de vos données</a>
+        </p>
         <div>
           <button type="submit" disabled={status === "loading"} className="btn-primary w-full px-6 sm:w-auto sm:px-10 disabled:cursor-wait disabled:opacity-80">
             {status === "loading" ? "Envoi en cours…" : "Envoyer ma demande"}

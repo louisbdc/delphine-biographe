@@ -5,6 +5,8 @@ import { readFileSync, existsSync } from "node:fs";
 const BASE = "https://www.biographedelphinedelapeyriere.fr";
 const OUT = ".next/server/app";
 const MIN_INBOUND = 3;
+// Pages liées mais volontairement hors du sitemap.
+const UNLISTED = ["/mentions-legales"];
 // Au-delà, Google coupe le texte dans ses résultats.
 const LENGTHS = { title: [20, 65], description: [70, 170] };
 
@@ -108,6 +110,7 @@ for (const path of paths) {
     if (href.startsWith("#") && !ids.has(href.slice(1))) errors.push(`${path} : ancre absente ${href}`);
     if (!href.startsWith("/")) continue;
     const target = href.split("#")[0];
+    if (UNLISTED.includes(target) && existsSync(`${OUT}${target}.html`)) continue;
     if (!inbound.has(target)) errors.push(`${path} : lien vers ${href}, absent du sitemap`);
     else if (target !== path) inbound.get(target).add(path);
   }
