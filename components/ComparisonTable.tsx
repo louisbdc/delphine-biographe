@@ -7,7 +7,7 @@ interface ComparisonTableProps {
 
 export default function ComparisonTable({ caption, head, rows }: ComparisonTableProps) {
   return (
-    <table className="w-full border-collapse text-left text-base leading-snug">
+    <table className="w-full border-collapse text-left text-base leading-snug max-[359px]:hyphens-auto max-[359px]:text-sm">
       <caption className="pb-3 text-left font-semibold text-ink">{caption}</caption>
       <thead>
         <tr className="border-b-2 border-line text-ink">
