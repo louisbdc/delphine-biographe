@@ -479,7 +479,7 @@ export const recueillir: Article[] = [
         <p>C’est la pièce maîtresse. Elle résume l’état civil, la description physique, le métier, les affectations, les campagnes, les blessures et les décorations. Beaucoup de registres anciens sont numérisés sur le site des archives départementales&nbsp;; le portail <a href="https://francearchives.gouv.fr/" className={link}>FranceArchives</a> indique lesquels.</p>
 
         <h2>Les ressources du ministère des Armées</h2>
-        <p>Le site <a href="https://www.memoiredeshommes.sga.defense.gouv.fr/" className={link}>Mémoire des hommes</a> donne accès gratuitement à des bases de noms et à des documents numérisés, dont des journaux d’unités. Vous y lisez parfois, jour après jour, ce que vivait le régiment d’un ancêtre.</p>
+        <p>Le site <a href="https://www.memoiredeshommes.defense.gouv.fr/" className={link}>Mémoire des hommes</a> donne accès gratuitement à des bases de noms et à des documents numérisés, dont des journaux d’unités. Vous y lisez parfois, jour après jour, ce que vivait le régiment d’un ancêtre.</p>
         <p>Pour un militaire du XXe siècle dont le dossier n’est pas en ligne, le Service historique de la Défense conserve des archives de personnel à Pau. Une <a href="https://demarche.numerique.gouv.fr/commencer/demande-aupres-du-centre-des-archives-de-pau" className={link}>demande en ligne</a> est possible. Les délais et les règles de communication varient selon les périodes&nbsp;: vérifiez-les avant de compter sur une date.</p>
 
         <h2>Lire entre les lignes</h2>

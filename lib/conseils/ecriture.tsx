@@ -466,7 +466,7 @@ export const ecriture: Article[] = [
     content: (
       <>
         <h2>Ce que dit la loi, en deux mots</h2>
-        <p>«&nbsp;Chacun a droit au respect de sa vie privée&nbsp;», énonce l’<a href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006419288" className={link}>article 9 du code civil</a>. La santé, la vie amoureuse ou la filiation en font partie. Présenter le livre comme un roman ne met pas à l’abri si la personne reste reconnaissable. Ce droit s’éteint avec la personne, mais ses proches peuvent agir si le texte les atteint eux-mêmes.</p>
+        <p>«&nbsp;Chacun a droit au respect de sa vie privée&nbsp;», énonce l’article 9 du code civil, que présente la <a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F32103" className={link}>fiche de Service Public sur la vie privée</a>. La santé, la vie amoureuse ou la filiation en font partie. Présenter le livre comme un roman ne met pas à l’abri si la personne reste reconnaissable. Ce droit s’éteint avec la personne, mais ses proches peuvent agir si le texte les atteint eux-mêmes.</p>
         <p>Ces repères ne remplacent pas un conseil juridique. Pour un livre publié et un sujet sensible, consultez un avocat.</p>
 
         <h2>Un cercle privé change la mesure, non le principe</h2>
