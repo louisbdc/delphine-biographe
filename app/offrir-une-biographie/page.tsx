@@ -16,13 +16,13 @@ export const metadata: Metadata = {
     description: "Cadeau pour vos aînés, démarche personnelle ou simple envie de ne pas oublier : à qui s’adresse une biographie familiale.",
     url: "/offrir-une-biographie",
     type: "article",
-    images: [{ url: "/delphine_first_page.jpg", width: 1280, height: 879, alt: "Delphine de Lapeyrière, biographe familiale" }],
+    images: [{ url: "/partage/offrir-une-biographie.jpg", width: 1200, height: 630, alt: "Une femme aux cheveux gris et deux enfants se tiennent la main sur un chemin" }],
   },
   twitter: {
     card: "summary_large_image",
     title: "Offrir une biographie à ses parents ou grands-parents",
     description: "À qui s’adresse une biographie familiale ?",
-    images: ["/delphine_first_page.jpg"],
+    images: ["/partage/offrir-une-biographie.jpg"],
   },
 };
 

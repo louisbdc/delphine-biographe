@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     description: "Des entretiens chez vous, un livre écrit avec votre voix. Premier rendez-vous autour d’un café.",
     url: "/biographe-versailles-yvelines",
     type: "website",
-    images: [{ url: "/first_contact2.jpg", width: 2000, height: 1333, alt: "Premier rendez-vous autour d’un café" }],
+    images: [{ url: "/partage/biographe-versailles-yvelines.jpg", width: 1200, height: 630, alt: "Deux tasses et des biscuits sur une table basse" }],
   },
 };
 

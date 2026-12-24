@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     description: "Une première rencontre autour d’un café, des entretiens chez vous, un livre écrit avec votre voix.",
     url: "/biographe-paris",
     type: "website",
-    images: [{ url: "/first_contact2.jpg", width: 2000, height: 1333, alt: "Premier rendez-vous autour d’un café" }],
+    images: [{ url: "/partage/biographe-paris.jpg", width: 1200, height: 630, alt: "Delphine de Lapeyrière, assise près d’une fenêtre, un carnet à la main" }],
   },
 };
 

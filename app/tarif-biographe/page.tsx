@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     description: "Tarification transparente à 55€/heure. Récit ciblé (~4 400 €) ou biographie complète (~6 600 € à 8 800 €). Paiement échelonné.",
     url: "/tarif-biographe",
     type: "website",
-    images: [{ url: "/delphine_first_page.jpg", width: 1280, height: 879, alt: "Delphine de Lapeyrière, biographe familiale" }],
+    images: [{ url: "/partage/tarif-biographe.jpg", width: 1200, height: 630, alt: "Des mains sur le clavier d’un ordinateur portable" }],
   },
   twitter: {
     card: "summary_large_image",
     title: "Tarif écrivain biographe : combien coûte une biographie ?",
     description: "Tarification transparente à 55€/heure. Paiement échelonné, sans engagement.",
-    images: ["/delphine_first_page.jpg"],
+    images: ["/partage/tarif-biographe.jpg"],
   },
 };
 

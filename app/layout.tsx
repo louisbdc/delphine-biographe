@@ -38,14 +38,7 @@ export const metadata: Metadata = {
     siteName: "Delphine de Lapeyrière, biographe familiale",
     locale: "fr_FR",
     type: "website",
-    images: [
-      {
-        url: "/delphine_first_page.jpg",
-        width: 1280,
-        height: 879,
-        alt: "Delphine de Lapeyrière, biographe familiale",
-      },
-    ],
+    images: [{ url: "/partage/accueil.jpg", width: 1200, height: 630, alt: "Delphine de Lapeyrière, assise près d’une fenêtre, un carnet à la main" }],
   },
   twitter: {
     // Titre, description et image sont repris de l'Open Graph de chaque page.
