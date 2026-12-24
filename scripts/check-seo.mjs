@@ -92,6 +92,11 @@ for (const path of paths) {
   }
 }
 
+const llms = readFileSync(`${OUT}/llms.txt.body`, "utf8");
+for (const path of paths) {
+  if (!llms.includes(`](${BASE}${path})`)) errors.push(`${path} : absente de llms.txt`);
+}
+
 for (const [path, sources] of inbound) {
   console.log(`${String(sources.size).padStart(3)} pages mènent à ${path}`);
   if (path !== "/" && sources.size < MIN_INBOUND) errors.push(`${path} : ${sources.size} page(s) entrante(s), minimum ${MIN_INBOUND}`);
