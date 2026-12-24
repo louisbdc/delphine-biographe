@@ -6,7 +6,7 @@ export function Steps() {
   return (
     <section className="section bg-cream-dark">
       <div className="wrap">
-        <h2 className="h2 mb-10">Comment se passe une biographie</h2>
+        <h2 className="h2 mb-10">Comment se déroule une biographie</h2>
         <ProcessDiagram />
         <p className="mt-10">
           <a href="/faire-ecrire-sa-biographie" className="link">

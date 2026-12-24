@@ -28,12 +28,12 @@ const FAQ_ITEMS: FaqItem[] = [
     link: { href: "/tarif-biographe", label: "Le tarif d’un écrivain biographe en détail" },
   },
   {
-    question: "Peut-on se voir ailleurs que chez moi ?",
+    question: "Pouvons-nous nous rencontrer ailleurs que chez moi ?",
     answer:
       "Oui, dans un café si vous préférez, ou en visio. Je privilégie les entretiens à domicile.",
   },
   {
-    question: "Mon parent vit à Paris et moi non : comment faire ?",
+    question: "Mon parent vit à Paris et moi non : comment procéder ?",
     answer:
       "Je le rencontre chez lui, à son rythme, une heure à chaque fois. Il relit le texte après chaque entretien. Vous pouvez m’appeler avant de vous décider, pour me parler de lui et de ce que vous aimeriez garder.",
     link: { href: "/offrir-une-biographie", label: "Offrir une biographie à ses parents ou grands-parents" },
@@ -58,8 +58,9 @@ export default function BiographeParis() {
             Biographe à Paris et dans les Hauts-de-Seine
           </h1>
           <p className="lead">
-            Vous habitez Paris ou sa proche banlieue&nbsp;? Rencontrons-nous d’abord autour d’un café. Si le
-            courant passe, je viens ensuite chez vous, une heure à chaque fois, écouter vos souvenirs et en faire un livre.
+            Vous habitez Paris ou sa proche banlieue&nbsp;? Rencontrons-nous d’abord autour d’un café. Si la confiance
+            s’installe, je viens ensuite chez vous, une heure à chaque fois, écouter vos souvenirs pour en faire un
+            livre.
           </p>
           <Link href="/contact" className="btn-primary mt-10">Prendre rendez-vous</Link>
         </div>
@@ -102,8 +103,8 @@ export default function BiographeParis() {
           <div>
             <h2 className="h2 mb-6">De vos mots à un livre</h2>
             <p>
-              Chaque heure d’entretien est suivie de sept heures d’écriture. Vous relisez le texte au fur et à
-              mesure, et vous corrigez ce que vous voulez. Pour voir le résultat, lisez ces{" "}
+              Chaque heure d’entretien est suivie de sept heures d’écriture. Vous relisez le texte au fil de
+              l’écriture, et vous corrigez ce que vous souhaitez. Pour voir le résultat, lisez ces{" "}
               <Link href="/exemple-biographie-familiale" className="link">exemples de biographies familiales</Link>. Toutes les étapes
               sont décrites dans <Link href="/faire-ecrire-sa-biographie" className="link">faire écrire sa biographie</Link>.
             </p>

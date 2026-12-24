@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/tarif-biographe" },
   openGraph: {
     title: "Tarif écrivain biographe : combien coûte une biographie ?",
-    description: "Tarification transparente à 55€/heure. Récit ciblé (~4 400 €) ou biographie complète (~6 600 € à 8 800 €). Paiement échelonné.",
+    description: "55 € de l’heure. Récit ciblé : environ 4 400 €. Biographie complète : de 6 600 € à 8 800 €. Vous réglez séance par séance.",
     url: "/tarif-biographe",
     type: "website",
     images: [{ url: "/partage/tarif-biographe.jpg", width: 1200, height: 630, alt: "Des mains sur le clavier d’un ordinateur portable" }],
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Tarif écrivain biographe : combien coûte une biographie ?",
-    description: "Tarification transparente à 55€/heure. Paiement échelonné, sans engagement.",
+    description: "55 € de l’heure, réglés séance par séance, sans engagement sur la durée.",
     images: ["/partage/tarif-biographe.jpg"],
   },
 };
@@ -34,7 +34,7 @@ const FAQ_ITEMS: FaqItem[] = [
   {
     question: "Pourquoi un tarif à la séance plutôt qu’un forfait ?",
     answer:
-      "Parce que personne ne sait à l’avance combien de souvenirs vont remonter. Avec un tarif à la séance, vous ne payez que le travail réellement fait, vous gardez la main sur la longueur du livre et vous pouvez arrêter à tout moment.",
+      "Parce que nul ne sait à l’avance combien de souvenirs reviendront. Avec un tarif à la séance, vous ne réglez que le travail réellement accompli, vous décidez de la longueur du livre et vous pouvez arrêter à tout moment.",
   },
   {
     question: "Un biographe coûte-t-il plus cher qu’un écrivain public ?",
@@ -42,7 +42,7 @@ const FAQ_ITEMS: FaqItem[] = [
       "Ce n’est pas le même travail. L’écrivain public rédige surtout des courriers, des dossiers ou des discours, souvent facturés à la page ou à la prestation. Une biographie demande des entretiens répétés, puis plusieurs heures d’écriture pour chaque heure d’entretien : c’est pourquoi le biographe facture au temps passé, ici 55 € de l’heure.",
   },
   {
-    question: "Peut-on écrire sa biographie gratuitement ?",
+    question: "Est-il possible d’écrire sa biographie gratuitement ?",
     answer:
       "Oui, en l’écrivant soi-même : il suffit de temps, d’un cahier et d’un peu de méthode. Faire appel à une biographe est utile si vous manquez de temps, si l’écriture vous intimide ou si vous voulez offrir le livre à un proche. Le premier échange avec moi est gratuit, pour en parler sans engagement.",
   },
@@ -63,8 +63,8 @@ const BUDGETS = [
 
 const PRICING_MODES = [
   { title: "À l’heure", text: "C’est mon choix : vous payez le temps réellement passé, séance par séance, sans engagement sur la durée totale." },
-  { title: "À la page", text: "Le prix suit la longueur du livre. Vérifiez ce qu’on appelle une « page » et si les entretiens sont comptés en plus." },
-  { title: "Au forfait", text: "Un prix fixé d’avance. Demandez combien d’entretiens et de relectures il comprend, et ce qui se passe s’il en faut davantage." },
+  { title: "À la page", text: "Le prix suit la longueur du livre. Vérifiez ce que recouvre une « page » et si les entretiens sont comptés en plus." },
+  { title: "Au forfait", text: "Un prix fixé d’avance. Demandez combien d’entretiens et de relectures il comprend, et ce qui est prévu s’il en faut davantage." },
 ];
 
 const serviceSchema = {
@@ -147,9 +147,14 @@ export default function Combien() {
       <section className="section">
         <div className="wrap-read">
           <h2 className="h2 mb-4">Quel budget prévoir au total&nbsp;?</h2>
+          <p className="mb-4">
+            Parce que chaque histoire est unique, il est difficile de fixer un prix global à l’avance. J’ai donc opté pour une
+            tarification à la séance. Cela vous offre une liberté totale&nbsp;: vous maîtrisez votre budget et la longueur de
+            votre récit.
+          </p>
           <p className="mb-6">
-            Le budget d’une biographie dépend du nombre de séances&nbsp;: cinq pour un souvenir précis, une dizaine pour une
-            période de vie, quinze à vingt pour une vie entière. Vous réglez séance par séance.
+            Le budget dépend du nombre de séances&nbsp;: cinq pour un souvenir précis, une dizaine pour une période de vie,
+            quinze à vingt pour une vie entière.
           </p>
           <dl className="rounded-card bg-white px-6 py-2 shadow-card md:px-9">
             {BUDGETS.map((budget) => (
@@ -184,10 +189,9 @@ export default function Combien() {
             </p>
           </div>
           <div>
-            <h3 className="h3 mb-2">Peut-on s’arrêter en cours de route&nbsp;?</h3>
+            <h3 className="h3 mb-2">Est-il possible d’arrêter avant la fin&nbsp;?</h3>
             <p>
-              Oui, quand vous le souhaitez. Vous réglez au fur et à mesure, à chaque séance&nbsp;: vous maîtrisez votre
-              budget et la longueur de votre récit.
+              Oui. Vous ne réglez qu’au fur et à mesure, à chaque séance. Vous pouvez arrêter quand vous le souhaitez.
             </p>
           </div>
         </div>

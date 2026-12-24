@@ -65,11 +65,11 @@ export default function ContactCard({ className = "", title = "Prendre rendez-vo
           Je navigue{" "}
           <a href="/biographe-versailles-yvelines" className="link">à Versailles et dans les Yvelines</a>,{" "}
           <a href="/biographe-paris" className="link">à Paris et dans les Hauts-de-Seine</a>,
-          mais je peux me déplacer plus loin sur demande.
+          mais je peux me déplacer plus loin sur demande. N’hésitez pas à me contacter pour une première discussion sans
+          engagement.
         </p>
         <p className="mb-6">
-          Nous nous parlons au téléphone, puis nous faisons connaissance autour d’un café ou en visio. Vous décidez
-          ensuite, sans engagement.
+          Nous nous parlons d’abord au téléphone, puis nous faisons connaissance autour d’un café ou en visio.
         </p>
         <div className="flex items-center gap-5">
           <Image
@@ -126,10 +126,10 @@ export default function ContactCard({ className = "", title = "Prendre rendez-vo
             {status === "loading" ? "Envoi en cours…" : "Envoyer ma demande"}
           </button>
           <p role="status" className="mt-4 text-lg empty:mt-0">
-            {status === "success" && <span className="text-ink">Merci, votre demande est bien envoyée. Je vous recontacte rapidement.</span>}
+            {status === "success" && <span className="text-ink">Merci, votre demande a bien été envoyée. Je vous répondrai rapidement.</span>}
             {status === "error" && (
               <span className="text-[#9B2C2C]">
-                L’envoi n’a pas fonctionné. Appelez-moi au 06 19 42 66 86 ou écrivez à delphine.biographe@gmail.com.
+                Votre demande n’a pas pu être envoyée. Vous pouvez m’appeler au 06 19 42 66 86 ou m’écrire à delphine.biographe@gmail.com.
               </span>
             )}
           </p>

@@ -77,7 +77,7 @@ export default function Conseils() {
       })}
 
       <CallToAction title="Une question que ces pages n’abordent pas&nbsp;?">
-        Posez-la-moi au téléphone ou par écrit, même si votre projet n’est encore qu’une idée. Nous regardons ensuite ensemble par où commencer.
+        Posez-la-moi au téléphone ou par écrit, même si votre projet n’est encore qu’une idée. Nous verrons ensemble par où commencer.
       </CallToAction>
     </>
   );

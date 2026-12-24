@@ -17,6 +17,14 @@ const seen = { title: new Map(), description: new Map(), h1: new Map() };
 const text = (html) => html.replace(/<[^>]+>/g, "").replace(/\s+/g, " ").trim();
 const decode = (value) => value.replace(/&(?:#x27|quot|amp|lt|gt);/g, "x"); // une entité = un caractère affiché
 
+// Texte lu par le visiteur, title et description compris ; chaque balise devient un saut de ligne.
+const visibleText = (html) =>
+  html
+    .replace(/<(script|style)\b[\s\S]*?<\/\1>/g, "")
+    .replace(/<!--[\s\S]*?-->/g, "")
+    .replace(/<(?!title|meta name="description")[^>]+>/g, "\n")
+    .replace(/&#x27;/g, "'");
+
 for (const path of paths) {
   const file = `${OUT}${path === "/" ? "/index" : path}.html`;
   if (!existsSync(file)) {
@@ -37,17 +45,19 @@ for (const path of paths) {
   if (glued) errors.push(`${path} : espace manquante « ${text(glued[0])} »`);
 
   // Typographie française, dans le texte visible, le title et la description.
-  const visible = html
-    .replace(/<(script|style)\b[\s\S]*?<\/\1>/g, "")
-    .replace(/<!--[\s\S]*?-->/g, "")
-    .replace(/<(?!title|meta name="description")[^>]+>/g, "\n")
-    .replace(/&#x27;/g, "'");
+  const visible = visibleText(html);
   const straight = visible.match(/.{0,20}\p{L}'.{0,15}/u);
   if (straight) errors.push(`${path} : apostrophe droite « ${straight[0].trim()} »`);
   const breakable = visible.match(/.{0,20}(?:\S [;:!?»]|« )(?=[\s"<]|\S).{0,15}/u);
   if (breakable) errors.push(`${path} : espace sécable « ${breakable[0].trim()} »`);
   const amount = visible.match(/.{0,20}\d €/u);
   if (amount) errors.push(`${path} : espace sécable avant € « ${amount[0].trim()} »`);
+
+  // Registre soutenu : « nous » ou « vous », jamais « on » (« l’on » reste permis).
+  // Les avis, extraits et citations (blockquote, cartes d'extraits) gardent les mots de leurs auteurs.
+  const ownText = visibleText(html.replace(/<(blockquote|button)\b[\s\S]*?<\/\1>/g, ""));
+  const familiar = ownText.match(/.{0,25}(?<!l’)(?<!\p{L})on(?!\p{L}).{0,20}/iu);
+  if (familiar) errors.push(`${path} : « on » familier « ${familiar[0].trim()} »`);
 
   const h1s = [...html.matchAll(/<h1[^>]*>([\s\S]*?)<\/h1>/g)].map(([, inner]) => text(inner));
   if (h1s.length !== 1) errors.push(`${path} : ${h1s.length} H1`);

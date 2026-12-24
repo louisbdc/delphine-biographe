@@ -6,7 +6,7 @@ type Step = {
 
 // Mêmes étapes et mêmes intitulés que `components/Timeline.tsx` sur /faire-ecrire-sa-biographie.
 const STEPS: Step[] = [
-  { mark: "Un café", title: "On fait connaissance", text: "Après un premier appel, nous nous rencontrons, ou en visio." },
+  { mark: "Un café", title: "Nous faisons connaissance", text: "Après un premier appel, nous nous rencontrons autour d’un café ou en visio." },
   { mark: "1 h", title: "Les entretiens", text: "Chez vous. Vous racontez, je note." },
   { mark: "7 h", title: "L’écriture", text: "J’écris. Vous relisez, corrigez, ajoutez." },
   { mark: "Imprimé", title: "Le livre", text: "Photos choisies, titre trouvé\u00a0: l’imprimeur fait un bon à tirer, puis vos exemplaires." },
@@ -35,7 +35,7 @@ export default function ProcessDiagram() {
                 <path d="M32 17 39.5 5.5 51 13" strokeWidth="2" {...penStroke} />
               </svg>
               <p className="lg:mt-2 lg:text-center">
-                Et on recommence&nbsp;: 10 séances pour un récit ciblé, 15 à 20 pour une biographie complète.
+                Puis nous recommençons&nbsp;: 10 séances pour un récit ciblé, 15 à 20 pour une biographie complète.
               </p>
             </div>
           )}

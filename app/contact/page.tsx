@@ -40,9 +40,9 @@ const FAQ_ITEMS: FaqItem[] = [
       "Non. Le premier échange est gratuit et sans engagement : vous m’expliquez votre projet et je réponds à vos questions.",
   },
   {
-    question: "Comment se passe la première rencontre ?",
+    question: "Comment se déroule la première rencontre ?",
     answer:
-      "Après un premier contact téléphonique, si vous habitez Paris ou sa proche banlieue, je vous propose une rencontre informelle autour d’un café. Si vous habitez plus loin, elle se fait en visio.",
+      "Après un premier contact téléphonique, si vous habitez Paris ou sa proche banlieue, je vous propose une rencontre informelle autour d’un café. Si vous habitez plus loin, elle a lieu en visio.",
   },
   {
     question: "Puis-je vous contacter pour un parent ?",
