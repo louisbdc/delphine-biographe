@@ -100,11 +100,17 @@ export default function MentionsLegales() {
                 personnelles vous concernant.
               </p>
               <p className="text-navy-light mb-4">
-                Les données personnelles collectées sur ce site sont utilisées
-                uniquement pour répondre à vos demandes de contact et ne sont
-                en aucun cas transmises à des tiers.
+                Le formulaire de contact recueille votre nom, votre e-mail et, si
+                vous les indiquez, votre téléphone et votre projet. Ces données sont
+                utilisées uniquement pour répondre à votre demande.
               </p>
-              <p className="text-navy-light">
+              <p className="text-navy-light mb-4">
+                Votre message est acheminé par le service EmailJS, dont les serveurs se
+                trouvent aux États-Unis, puis me parvient par e-mail.
+                Si vous préférez ne pas utiliser ce formulaire, vous pouvez téléphoner
+                au 06&nbsp;19&nbsp;42&nbsp;66&nbsp;86.
+              </p>
+              <p className="text-navy-light mb-4">
                 Pour exercer ces droits, vous pouvez nous contacter à l’adresse
                 suivante&nbsp;:{" "}
                 <a
@@ -114,6 +120,11 @@ export default function MentionsLegales() {
                   delphine.biographe@gmail.com
                 </a>
               </p>
+              <p className="text-navy-light">
+                Si vous estimez que vos droits ne sont pas respectés, vous pouvez
+                adresser une réclamation à la{" "}
+                <a href="https://www.cnil.fr/fr/plaintes" className="link">CNIL</a>.
+              </p>
             </section>
 
             {/* Cookies */}
@@ -122,9 +133,10 @@ export default function MentionsLegales() {
                 5. Cookies
               </h2>
               <p className="text-navy-light">
-                Ce site peut utiliser des cookies pour améliorer l’expérience
-                utilisateur. En naviguant sur ce site, vous acceptez l’utilisation
-                de cookies conformément à notre politique de confidentialité.
+                Ce site ne dépose aucun cookie. La fréquentation est mesurée par
+                Vercel Web Analytics, qui fonctionne sans cookie. Si vous modifiez la
+                taille du texte, ce choix est conservé dans votre navigateur et n’est
+                transmis à personne.
               </p>
             </section>
 
