@@ -1,0 +1,75 @@
+{
+  "recueillir": {
+    "mere": "/conseils/questions-a-poser-a-ses-grands-parents",
+    "filles": [
+      "/conseils/ecrire-l-histoire-de-sa-famille",
+      "/conseils/livre-raconte-moi-ton-histoire",
+      "/conseils/enregistrer-retranscrire-entretien",
+      "/conseils/boite-a-souvenirs",
+      "/conseils/capsule-temporelle-famille",
+      "/conseils/album-photo-souvenir",
+      "/conseils/archives-familiales",
+      "/conseils/frise-chronologique-de-vie",
+      "/conseils/livre-genealogique",
+      "/conseils/transmission-familiale",
+      "/conseils/recettes-de-famille-livre",
+      "/conseils/retrouver-parcours-militaire",
+      "/conseils/lettre-a-ses-enfants",
+      "/conseils/atelier-reminiscence"
+    ]
+  },
+  "ecrire": {
+    "mere": "/conseils/comment-ecrire-ses-memoires",
+    "filles": [
+      "/conseils/ecrire-sa-biographie",
+      "/conseils/biographie-autobiographie-memoires",
+      "/conseils/commencer-une-autobiographie",
+      "/conseils/titre-autobiographie",
+      "/conseils/plan-livre-de-vie",
+      "/conseils/ecrire-souvenirs-d-enfance",
+      "/conseils/ecrire-un-temoignage",
+      "/conseils/ecriture-therapeutique",
+      "/conseils/tenir-un-journal-intime",
+      "/conseils/ecrire-un-recit-de-voyage",
+      "/conseils/recit-de-vie",
+      "/conseils/parler-de-ses-proches-dans-un-livre"
+    ]
+  },
+  "offrir": {
+    "mere": "/offrir-une-biographie",
+    "filles": [
+      "/conseils/cadeau-grands-parents",
+      "/conseils/cadeau-noces-d-or-parents",
+      "/conseils/cadeau-grand-mere",
+      "/conseils/cadeau-grand-pere",
+      "/conseils/cadeau-fete-des-grands-meres",
+      "/conseils/cadeau-depart-retraite",
+      "/conseils/cadeau-80-ans",
+      "/conseils/cadeau-personne-agee",
+      "/conseils/cadeau-noces-de-diamant",
+      "/conseils/cadeau-fete-des-meres",
+      "/conseils/cadeau-fete-des-peres",
+      "/conseils/cadeau-parents-qui-ont-tout",
+      "/conseils/cadeau-noel-grands-parents"
+    ]
+  },
+  "biographe": {
+    "mere": "/faire-ecrire-sa-biographie",
+    "filles": [
+      "/conseils/biographe-prete-plume-ecrivain-public",
+      "/conseils/combien-de-temps-ecrire-une-biographie",
+      "/conseils/imprimer-sa-biographie",
+      "/conseils/choisir-son-biographe",
+      "/conseils/mise-en-page-livre",
+      "/conseils/autoedition-ou-tirage-prive",
+      "/conseils/relier-un-livre"
+    ]
+  },
+  "discours": {
+    "mere": "/conseils/discours-anniversaire-80-ans",
+    "filles": [
+      "/conseils/eloge-funebre",
+      "/conseils/discours-depart-retraite"
+    ]
+  }
+}

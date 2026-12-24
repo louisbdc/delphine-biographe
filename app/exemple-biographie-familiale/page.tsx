@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Navigation from "@/components/Navigation";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import ArticleList from "@/components/ArticleList";
 import RelatedLinks from "@/components/RelatedLinks";
 import { EXCERPTS } from "@/lib/excerpts";
 
@@ -126,6 +127,7 @@ export default function ExempleBiographieFamiliale() {
           { href: "/conseils/choisir-son-biographe", label: "Comment choisir son biographe" },
         ]}
       />
+      <ArticleList group="ecrire" />
     </>
   );
 }

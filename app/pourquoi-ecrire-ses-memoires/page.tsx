@@ -3,6 +3,7 @@ import Navigation from "@/components/Navigation";
 import Image from "next/image";
 import { Metadata } from "next";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import ArticleList from "@/components/ArticleList";
 import RelatedLinks from "@/components/RelatedLinks";
 
 export const metadata: Metadata = {
@@ -144,6 +145,7 @@ export default function PourQuoi() {
           { href: "/conseils/comment-ecrire-ses-memoires", label: "Comment écrire ses mémoires" },
         ]}
       />
+          <ArticleList group="recueillir" />
     </>
   );
 }
