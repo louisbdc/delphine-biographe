@@ -485,7 +485,7 @@ export const ecriture: Article[] = [
         </ul>
 
         <h2>En parler avant, et comment</h2>
-        <p>Une annonce simple désamorce bien des craintes&nbsp;: «&nbsp;J’écris mes souvenirs pour les enfants. Tu y figures, et j’aimerais que tu lises ces pages avant les autres.&nbsp;» La plupart des proches demandent une correction de détail, et se disent touchés.</p>
+        <p>Une annonce simple désamorce bien des craintes&nbsp;: «&nbsp;J’écris mes souvenirs pour les enfants. Tu y figures, et j’aimerais que tu lises ces pages avant les autres.&nbsp;» Un proche averti à temps relit plus volontiers, et vous signalera peut-être une erreur de date ou de lieu.</p>
 
         <h2>Le rôle d’une personne extérieure</h2>
         <p>Une biographe n’a pas de place à défendre dans la famille. Elle entend, propose une formulation, et n’écrit que ce que vous acceptez de confier. Vous relisez tout avant l’impression, comme l’expliquent les <Link href="/faire-ecrire-sa-biographie" className={link}>étapes d’une biographie</Link>. La même prudence guide l’<Link href="/conseils/ecrire-l-histoire-de-sa-famille" className={link}>histoire de toute une famille</Link>.</p>

@@ -59,6 +59,9 @@ for (const path of paths) {
   const familiar = ownText.match(/.{0,25}(?<!l’)(?<!\p{L})on(?!\p{L}).{0,20}/iu);
   if (familiar) errors.push(`${path} : « on » familier « ${familiar[0].trim()} »`);
 
+  const unelided = ownText.match(/.{0,20}(?<![\p{L}-])(?:que|de|je|ne|se|le|la) (?:offrir|écrire|un|une|il|elle|ils|elles|est|a|ai|en|y)(?!\p{L}).{0,15}/iu);
+  if (unelided) errors.push(`${path} : élision manquante « ${unelided[0].trim()} »`);
+
   const h1s = [...html.matchAll(/<h1[^>]*>([\s\S]*?)<\/h1>/g)].map(([, inner]) => text(inner));
   if (h1s.length !== 1) errors.push(`${path} : ${h1s.length} H1`);
   const values = {

@@ -121,7 +121,7 @@ export const recueillir: Article[] = [
         <p>Remplir la boîte à deux est la moitié du plaisir. Posez trois objets sur la table et demandez lequel elle garderait. Son choix, et la raison de ce choix, ouvrent souvent des portes que nulle <Link href="/conseils/questions-a-poser-a-ses-grands-parents" className={link}>question</Link> n’aurait poussées. En établissement, ces boîtes nourrissent les <Link href="/conseils/atelier-reminiscence" className={link}>ateliers de réminiscence</Link>.</p>
 
         <h2>Quelle boîte, et où la ranger&nbsp;?</h2>
-        <p>Préférez une boîte en carton neutre ou en métal sain à une boîte en plastique. Évitez la cave, humide, et le grenier, trop chaud l’été. Séparez les photos par des feuilles de papier, et bannissez le ruban adhésif. Les règles détaillées figurent dans l’article sur les <Link href="/conseils/archives-familiales" className={link}>archives familiales</Link>.</p>
+        <p>Préférez une boîte en carton neutre ou en métal sans rouille à une boîte en plastique. Évitez la cave, humide, et le grenier, trop chaud l’été. Séparez les photos par des feuilles de papier, et bannissez le ruban adhésif. Les règles détaillées figurent dans l’article sur les <Link href="/conseils/archives-familiales" className={link}>archives familiales</Link>.</p>
 
         <h2>Boîte à souvenirs ou capsule temporelle&nbsp;?</h2>
         <p>La première s’ouvre quand le cœur en dit, la seconde se ferme jusqu’à une date choisie. Si vous aimez l’idée du rendez-vous, lisez <Link href="/conseils/capsule-temporelle-famille" className={link}>comment préparer une capsule temporelle</Link>.</p>
@@ -169,7 +169,7 @@ export const recueillir: Article[] = [
         <p>C’est le cœur de la capsule. Racontez une journée ordinaire, dans le détail&nbsp;: le trajet, le repas, ce qui vous inquiète, ce qui vous fait rire. L’ordinaire d’aujourd’hui sera l’étonnement de demain. Vous trouverez une trame dans l’article sur la <Link href="/conseils/lettre-a-ses-enfants" className={link}>lettre à ses enfants</Link>.</p>
 
         <h2>Ne pas l’oublier</h2>
-        <p>Notez l’emplacement et la date en trois endroits&nbsp;: un acte de famille, un agenda partagé, le dos d’un cadre. Désignez deux gardiens, de deux générations différentes.</p>
+        <p>Notez l’emplacement et la date en trois endroits&nbsp;: le livret de famille, un agenda partagé, le dos d’un cadre. Désignez deux gardiens, de deux générations différentes.</p>
 
         <h2>Et la mémoire des aînés&nbsp;?</h2>
         <p>Une capsule parle du présent à l’avenir. Le passé, lui, n’attend pas&nbsp;: ce que savent vos parents et grands-parents doit être recueilli maintenant. Profitez du même après-midi pour leur poser quelques <Link href="/conseils/questions-a-poser-a-ses-grands-parents" className={link}>questions</Link>, et pour réfléchir à ce que signifie la <Link href="/conseils/transmission-familiale" className={link}>transmission familiale</Link>.</p>
@@ -573,7 +573,7 @@ export const recueillir: Article[] = [
           <li>La cuisine&nbsp;: les odeurs, le pain, les conserves.</li>
           <li>Les bals, les chansons, le cinéma du samedi.</li>
           <li>Les saisons&nbsp;: les moissons, les vendanges, la neige.</li>
-          <li>Les Noëls d’enfance, très demandés en décembre.</li>
+          <li>Les Noëls d’enfance, à évoquer en décembre.</li>
         </ul>
 
         <h2>Le déroulement d’une séance</h2>

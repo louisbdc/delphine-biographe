@@ -37,6 +37,15 @@ export default function Conseils() {
             Recueillir les souvenirs d’un proche, écrire sa propre histoire, la transmettre : quelques repères tirés de
             mon métier de biographe familiale.
           </p>
+          <nav aria-label="Rubriques" className="mt-8">
+            <ul className="flex flex-wrap gap-x-8 gap-y-1">
+              {ARTICLE_GROUPS.map(({ id, title }) => (
+                <li key={id}>
+                  <a href={`#${id}`} className="link inline-flex min-h-[44px] items-center text-lg">{title}</a>
+                </li>
+              ))}
+            </ul>
+          </nav>
         </div>
       </section>
 
@@ -45,7 +54,7 @@ export default function Conseils() {
         const featured = inGroup.find((article) => article.featured);
         const others = inGroup.filter((article) => !article.featured);
         return (
-          <section key={group.id} className="section">
+          <section key={group.id} id={group.id} className="section">
             <div className="wrap">
               <h2 className="h2 mb-6">{group.title}</h2>
               {featured && (

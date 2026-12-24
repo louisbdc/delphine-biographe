@@ -72,7 +72,7 @@ export const livre: Article[] = [
         </ul>
 
         <h2>Ce que choisissent les familles</h2>
-        <p>La grande majorité des récits de vie n’ont pas besoin d’un public. Leurs lecteurs sont connus par leur prénom. Le tirage privé garde l’intimité, coûte peu et ne demande aucune démarche. Vous écrivez aussi plus librement, puisque vous savez qui lira.</p>
+        <p>Un récit de vie n’a pas toujours besoin d’un public&nbsp;: ses lecteurs sont souvent connus par leur prénom. Le tirage privé garde l’intimité, coûte peu et ne demande aucune démarche. Vous écrivez aussi plus librement, puisque vous savez qui lira.</p>
 
         <h2>ISBN et dépôt légal</h2>
         <p>La <a href="https://www.bnf.fr/fr/le-depot-legal-de-lautoedition-la-bnf" className={link}>Bibliothèque nationale de France</a> est claire&nbsp;: le dépôt légal devient obligatoire dès qu’un livre est mis à la disposition d’un public, hors du cercle de la famille et des amis, qu’il soit vendu ou donné. L’ISBN, attribué par l’AFNIL ou par une plateforme d’autoédition, identifie le livre dans le commerce. Ce sont deux démarches distinctes.</p>
