@@ -14,9 +14,9 @@ export const metadata: Metadata = {
 
 const FAQ_ITEMS: FaqItem[] = [
   {
-    question: "Qu'est-ce qu'une biographe familiale ?",
+    question: "Qu’est-ce qu’une biographe familiale ?",
     answer:
-      "Une biographe familiale écrit le récit de vie d'une personne à partir d'entretiens : elle écoute ses souvenirs, les met en mots et en fait un livre imprimé, transmis à ses enfants et petits-enfants.",
+      "Une biographe familiale écrit le récit de vie d’une personne à partir d’entretiens : elle écoute ses souvenirs, les met en mots et en fait un livre imprimé, transmis à ses enfants et petits-enfants.",
   },
   {
     question: "Où se déroulent les entretiens ?",

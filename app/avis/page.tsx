@@ -7,10 +7,10 @@ import RelatedLinks from "@/components/RelatedLinks";
 
 export const metadata: Metadata = {
   title: { absolute: "Avis biographe : témoignages sur Delphine de Lapeyrière" },
-  description: "Ils m'ont confié leur histoire ou ont lu le livre d'un proche : découvrez les avis et témoignages sur mon travail de biographe familiale.",
+  description: "Ils m’ont confié leur histoire ou ont lu le livre d’un proche : découvrez les avis et témoignages sur mon travail de biographe familiale.",
   alternates: { canonical: "/avis" },
   openGraph: {
-    title: "Avis clients : ils m'ont confié leur histoire",
+    title: "Avis clients : ils m’ont confié leur histoire",
     description: "Témoignages de personnes accompagnées et de leurs proches sur le livre de leur vie.",
     url: "/avis",
     type: "website",
@@ -32,10 +32,10 @@ export default function Avis() {
       <section className="section">
         <div className="wrap-read">
           <h1 className="h1 mb-6">
-            Avis clients&nbsp;: ils m&apos;ont confié leur histoire
+            Avis clients&nbsp;: ils m’ont confié leur histoire
           </h1>
           <p className="lead">
-            Les personnes que j&apos;ai accompagnées, et les proches qui ont lu leur livre, racontent ici ce que ce travail
+            Les personnes que j’ai accompagnées, et les proches qui ont lu leur livre, racontent ici ce que ce travail
             leur a apporté.
           </p>
         </div>
@@ -60,7 +60,7 @@ export default function Avis() {
         </div>
       </section>
 
-      <CallToAction title="Et si c'était votre histoire ?">
+      <CallToAction title="Et si c’était votre histoire ?">
         Appelez-moi pour me dire qui vous êtes et ce que vous aimeriez raconter. Le premier échange est gratuit.
       </CallToAction>
 
@@ -69,7 +69,7 @@ export default function Avis() {
           { href: "/exemple-biographie-familiale", label: "Exemples de biographies familiales" },
           { href: "/qui-suis-je", label: "Le parcours de Delphine de Lapeyrière" },
           { href: "/conseils/choisir-son-biographe", label: "Comment choisir son biographe" },
-          { href: "/tarif-biographe", label: "Le tarif d'un écrivain biographe" },
+          { href: "/tarif-biographe", label: "Le tarif d’un écrivain biographe" },
         ]}
       />
     </>

@@ -17,7 +17,7 @@ export default function Hero() {
         <div>
           <h1 className="h1 max-md:text-[2rem]">Delphine de Lapeyrière, biographe familiale</h1>
           <p className="lead mt-4 md:mt-6">
-            J&apos;écoute vos souvenirs, une heure à la fois, et j&apos;en fais un livre pour votre famille.
+            J’écoute vos souvenirs, une heure à la fois, et j’en fais un livre pour votre famille.
           </p>
           <div className="mt-6 flex flex-wrap items-center gap-x-7 gap-y-4 md:mt-8">
             <a href="#contact" className="btn-primary">

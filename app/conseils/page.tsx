@@ -8,7 +8,7 @@ import { articles, type ArticleGroup } from "@/lib/articles";
 export const metadata: Metadata = {
   title: { absolute: "Conseils pour écrire et transmettre son histoire" },
   description:
-    "Conseils d'une biographe familiale pour recueillir les souvenirs de ses proches, écrire sa biographie et transmettre son histoire.",
+    "Conseils d’une biographe familiale pour recueillir les souvenirs de ses proches, écrire sa biographie et transmettre son histoire.",
   alternates: { canonical: "/conseils" },
   openGraph: {
     title: "Conseils pour écrire et transmettre son histoire",
@@ -40,7 +40,7 @@ export default function Conseils() {
         <div className="wrap-read">
           <h1 className="h1 mb-6">Conseils pour écrire et transmettre</h1>
           <p className="lead">
-            Recueillir les souvenirs d&apos;un proche, écrire sa propre histoire, la transmettre : quelques repères tirés de
+            Recueillir les souvenirs d’un proche, écrire sa propre histoire, la transmettre : quelques repères tirés de
             mon métier de biographe familiale.
           </p>
         </div>
@@ -76,8 +76,8 @@ export default function Conseils() {
         );
       })}
 
-      <CallToAction title="Une question que ces pages n'abordent pas&nbsp;?">
-        Posez-la-moi au téléphone ou par écrit, même si votre projet n&apos;est encore qu&apos;une idée. Nous regardons ensuite ensemble par où commencer.
+      <CallToAction title="Une question que ces pages n’abordent pas&nbsp;?">
+        Posez-la-moi au téléphone ou par écrit, même si votre projet n’est encore qu’une idée. Nous regardons ensuite ensemble par où commencer.
       </CallToAction>
     </>
   );

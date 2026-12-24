@@ -32,35 +32,35 @@ export const articles: Article[] = [
     featured: true,
     title: "Questions à poser à ses grands-parents : 40 idées",
     description:
-      "Les bonnes questions à poser à ses grands-parents pour recueillir leurs souvenirs : enfance, jeunesse, travail, famille, valeurs. Conseils d'une biographe familiale.",
+      "Les bonnes questions à poser à ses grands-parents pour recueillir leurs souvenirs : enfance, jeunesse, travail, famille, valeurs. Conseils d’une biographe familiale.",
     datePublished: "2026-12-13",
     dateModified: "2026-12-23",
     image: "/entretien.jpg",
-    imageAlt: "Entretien de biographie autour d'une table",
+    imageAlt: "Entretien de biographie autour d’une table",
     intro:
-      "Pour recueillir les souvenirs de ses grands-parents, mieux vaut poser des questions ouvertes, une période de vie à la fois, en commençant par l'enfance : où ils sont nés, la maison, l'école, les jeux. Voici 40 questions classées par thème, et quelques conseils pour que la conversation vienne naturellement.",
+      "Pour recueillir les souvenirs de ses grands-parents, mieux vaut poser des questions ouvertes, une période de vie à la fois, en commençant par l’enfance : où ils sont nés, la maison, l’école, les jeux. Voici 40 questions classées par thème, et quelques conseils pour que la conversation vienne naturellement.",
     content: (
       <>
         <h2>Avant de commencer</h2>
         <p>
-          « Racontez-moi votre école » fait parler bien plus que « Vous aimiez l&apos;école ? ». Préférez les questions
+          «&nbsp;Racontez-moi votre école&nbsp;» fait parler bien plus que «&nbsp;Vous aimiez l’école ?&nbsp;». Préférez les questions
           ouvertes, et laissez venir les silences : un souvenir met parfois quelques secondes à remonter. Pendant mes
-          entretiens, je pose d&apos;ailleurs peu de questions, c&apos;est la personne qui mène le récit.
+          entretiens, je pose d’ailleurs peu de questions, c’est la personne qui mène le récit.
         </p>
         <p>
           Sortez un vieil album, une lettre, un objet : ils réveillent des souvenirs bien enfouis. Et ne dépassez pas une
-          heure. Au-delà, la fatigue s&apos;installe ; mieux vaut plusieurs rendez-vous réguliers qu&apos;une longue
-          après-midi. Si vos grands-parents sont d&apos;accord, enregistrez la conversation avec un téléphone : vous
+          heure. Au-delà, la fatigue s’installe ; mieux vaut plusieurs rendez-vous réguliers qu’une longue
+          après-midi. Si vos grands-parents sont d’accord, enregistrez la conversation avec un téléphone : vous
           pourrez vérifier plus tard un nom, une date, une expression.
         </p>
 
-        <h2>L&apos;enfance</h2>
+        <h2>L’enfance</h2>
         <ol>
           <li>Où êtes-vous né, et comment était la maison de votre enfance ?</li>
           <li>Que faisaient vos parents ? Comment étaient-ils avec vous ?</li>
           <li>Aviez-vous des frères et sœurs ? Quelle place aviez-vous parmi eux ?</li>
           <li>À quoi jouiez-vous ? Avec qui ?</li>
-          <li>Comment se passait l&apos;école ? Vous souvenez-vous d&apos;un maître ou d&apos;une maîtresse ?</li>
+          <li>Comment se passait l’école ? Vous souvenez-vous d’un maître ou d’une maîtresse ?</li>
           <li>Que mangeait-on à la maison ? Y avait-il un plat de fête ?</li>
           <li>Comment fêtait-on Noël ou les anniversaires ?</li>
           <li>Quel est votre plus ancien souvenir ?</li>
@@ -68,20 +68,20 @@ export const articles: Article[] = [
 
         <h2>La jeunesse</h2>
         <ol start={9}>
-          <li>À quel âge avez-vous quitté l&apos;école ? Pourquoi ?</li>
+          <li>À quel âge avez-vous quitté l’école ? Pourquoi ?</li>
           <li>Quels étaient vos rêves à vingt ans ?</li>
           <li>Que faisiez-vous le samedi soir ?</li>
           <li>Quelle musique, quels films, quels livres aimiez-vous ?</li>
-          <li>Avez-vous fait votre service militaire ? Qu&apos;en gardez-vous ?</li>
-          <li>Quel grand événement de l&apos;époque vous a marqué, et où étiez-vous ce jour-là ?</li>
+          <li>Avez-vous fait votre service militaire ? Qu’en gardez-vous ?</li>
+          <li>Quel grand événement de l’époque vous a marqué, et où étiez-vous ce jour-là ?</li>
           <li>Qui étaient vos meilleurs amis ? Les avez-vous gardés ?</li>
         </ol>
 
         <h2>La rencontre et la vie de couple</h2>
         <ol start={16}>
           <li>Comment avez-vous rencontré grand-père (ou grand-mère) ?</li>
-          <li>Qu&apos;est-ce qui vous a plu chez lui, chez elle ?</li>
-          <li>Comment s&apos;est passé votre mariage ?</li>
+          <li>Qu’est-ce qui vous a plu chez lui, chez elle ?</li>
+          <li>Comment s’est passé votre mariage ?</li>
           <li>Où avez-vous vécu au début ? À quoi ressemblait votre premier logement ?</li>
           <li>Quelle a été la période la plus heureuse de votre vie à deux ?</li>
         </ol>
@@ -89,32 +89,32 @@ export const articles: Article[] = [
         <h2>Le travail</h2>
         <ol start={21}>
           <li>Quel a été votre premier emploi ? Combien gagniez-vous ?</li>
-          <li>Avez-vous choisi votre métier, ou s&apos;est-il imposé ?</li>
+          <li>Avez-vous choisi votre métier, ou s’est-il imposé ?</li>
           <li>Racontez-moi une journée de travail type.</li>
           <li>De quoi êtes-vous le plus fier dans votre vie professionnelle ?</li>
-          <li>Qu&apos;auriez-vous aimé faire d&apos;autre ?</li>
+          <li>Qu’auriez-vous aimé faire d’autre ?</li>
         </ol>
 
         <h2>Les enfants et la famille</h2>
         <ol start={26}>
           <li>Comment avez-vous vécu la naissance de votre premier enfant ?</li>
-          <li>Comment étiez-vous comme parent ? Qu&apos;avez-vous fait autrement que vos propres parents ?</li>
+          <li>Comment étiez-vous comme parent ? Qu’avez-vous fait autrement que vos propres parents ?</li>
           <li>Quelles bêtises faisaient vos enfants ?</li>
           <li>Où partiez-vous en vacances ?</li>
-          <li>Quelles traditions familiales aimeriez-vous qu&apos;on garde ?</li>
+          <li>Quelles traditions familiales aimeriez-vous qu’on garde ?</li>
           <li>Qui, dans la famille, vous a le plus marqué ?</li>
         </ol>
 
         <h2>Les épreuves et les valeurs</h2>
         <ol start={32}>
-          <li>Quel a été le moment le plus difficile de votre vie ? Comment l&apos;avez-vous traversé ?</li>
+          <li>Quel a été le moment le plus difficile de votre vie ? Comment l’avez-vous traversé ?</li>
           <li>Avez-vous connu la guerre ou une période de privations ?</li>
           <li>Y a-t-il une décision que vous regrettez ?</li>
-          <li>Qu&apos;est-ce qui compte le plus pour vous aujourd&apos;hui ?</li>
+          <li>Qu’est-ce qui compte le plus pour vous aujourd’hui ?</li>
           <li>Quel conseil donneriez-vous à vos petits-enfants ?</li>
           <li>Comment le monde a-t-il changé depuis votre jeunesse ? En mieux, en moins bien ?</li>
           <li>Y a-t-il une histoire de famille que personne ne connaît ?</li>
-          <li>De quoi aimeriez-vous qu&apos;on se souvienne de vous ?</li>
+          <li>De quoi aimeriez-vous qu’on se souvienne de vous ?</li>
           <li>Si votre vie était un livre, quel en serait le titre ?</li>
         </ol>
 
@@ -133,19 +133,19 @@ export const articles: Article[] = [
         <p>
           Ces conversations sont précieuses, mais les enregistrements finissent souvent dans un tiroir. Pour que ces
           souvenirs se transmettent, ils gagnent à être mis en mots et rassemblés dans un livre, celui d’une personne ou <Link href="/conseils/ecrire-l-histoire-de-sa-famille" className={link}>l’histoire de toute la famille</Link>. Vous pouvez le faire
-          vous-même, ou confier ce travail à une biographe : c&apos;est mon métier. Je rencontre votre parent ou grand-parent
-          chez lui, une heure à chaque fois, puis j&apos;écris son récit et le lui fais relire après chaque entretien.
+          vous-même, ou confier ce travail à une biographe : c’est mon métier. Je rencontre votre parent ou grand-parent
+          chez lui, une heure à chaque fois, puis j’écris son récit et le lui fais relire après chaque entretien.
         </p>
         <p>
-          Pour en savoir plus : <a href="/offrir-une-biographie" className={link}>offrir une biographie à ses parents ou
-          grands-parents</a>, ou <a href="/faire-ecrire-sa-biographie" className={link}>comment se passe l&apos;écriture d&apos;une
+          Pour en savoir plus&nbsp;: <a href="/offrir-une-biographie" className={link}>offrir une biographie à ses parents ou
+          grands-parents</a>, ou <a href="/faire-ecrire-sa-biographie" className={link}>comment se passe l’écriture d’une
           biographie</a>.
         </p>
       </>
     ),
-    callToAction: "Vous préférez que quelqu'un d'autre pose les questions ?",
+    callToAction: "Vous préférez que quelqu’un d’autre pose les questions ?",
     related: [
-      { href: "/conseils/ecrire-l-histoire-de-sa-famille", label: "Écrire l'histoire de sa famille" },
+      { href: "/conseils/ecrire-l-histoire-de-sa-famille", label: "Écrire l’histoire de sa famille" },
       { href: "/offrir-une-biographie", label: "Offrir une biographie à ses parents ou grands-parents" },
       { href: "/conseils/cadeau-grands-parents", label: "10 idées de cadeaux pour ses grands-parents" },
       { href: "/conseils/comment-ecrire-ses-memoires", label: "Comment écrire ses mémoires" },
@@ -156,13 +156,13 @@ export const articles: Article[] = [
     group: "ecrire",
     title: "Écrire sa biographie : seul ou avec un biographe ?",
     description:
-      "Écrire sa biographie soi-même ou la confier à un biographe : le temps, le budget, la relecture. Quatre questions simples pour choisir ce qui vous convient.",
+      "Écrire sa biographie soi-même ou la confier à un biographe : le temps, le budget, la relecture. Quatre questions simples pour choisir ce qui vous convient.",
     datePublished: "2026-12-13",
     dateModified: "2026-12-23",
     image: "/writing_job.jpg",
-    imageAlt: "Cahier et stylo pour écrire le récit d'une vie",
+    imageAlt: "Cahier et stylo pour écrire le récit d’une vie",
     intro:
-      "Écrivez seul si vous aimez écrire et si vous avez du temps devant vous. Faites-vous accompagner si vous préférez parler, si la page blanche vous arrête ou si le livre est destiné à un parent qui n'écrira pas. Voici ce que chaque choix demande vraiment.",
+      "Écrivez seul si vous aimez écrire et si vous avez du temps devant vous. Faites-vous accompagner si vous préférez parler, si la page blanche vous arrête ou si le livre est destiné à un parent qui n’écrira pas. Voici ce que chaque choix demande vraiment.",
     content: (
       <>
         <h2>Quatre questions pour décider</h2>
@@ -175,9 +175,9 @@ export const articles: Article[] = [
 
         <h2>Écrire seul&nbsp;: ce que cela demande</h2>
         <p>
-          Écrire seul ne coûte que l&apos;impression, mais demande du temps et de la régularité&nbsp;: plusieurs mois
-          de séances d&apos;écriture, puis la relecture, la mise en page, le choix des photos et le bon à tirer de
-          l&apos;imprimeur. Si vous choisissez cette voie, la méthode pas à pas est détaillée dans{" "}
+          Écrire seul ne coûte que l’impression, mais demande du temps et de la régularité&nbsp;: plusieurs mois
+          de séances d’écriture, puis la relecture, la mise en page, le choix des photos et le bon à tirer de
+          l’imprimeur. Si vous choisissez cette voie, la méthode pas à pas est détaillée dans{" "}
           <Link href="/conseils/comment-ecrire-ses-memoires" className={link}>
             comment écrire ses mémoires
           </Link>
@@ -186,18 +186,18 @@ export const articles: Article[] = [
 
         <h2>Avec un biographe&nbsp;: ce qui change</h2>
         <p>
-          Se raconter à quelqu&apos;un est souvent plus facile que de se raconter à une page blanche : la parole
-          vient souvent plus librement que l&apos;écriture.
+          Se raconter à quelqu’un est souvent plus facile que de se raconter à une page blanche : la parole
+          vient souvent plus librement que l’écriture.
         </p>
         <p>
-          Avec un biographe, vous n&apos;écrivez pas : vous racontez, une heure à chaque fois, chez vous ou en visio.
+          Avec un biographe, vous n’écrivez pas : vous racontez, une heure à chaque fois, chez vous ou en visio.
           Après chaque entretien, je consacre sept heures à mettre vos mots en récit, en gardant votre ton, puis
           vous relisez, corrigez, supprimez ou ajoutez ce que vous voulez. Une biographie complète demande 15 à 20
-          entretiens, un récit ciblé une dizaine, jusqu&apos;au livre imprimé.
+          entretiens, un récit ciblé une dizaine, jusqu’au livre imprimé.
         </p>
         <p>
           Côté budget, il faut compter 55 euros × 8 heures par séance, chaque séance étant réglée en avance. Le détail est sur la page{" "}
-          <a href="/tarif-biographe" className={link}>tarif d&apos;un écrivain biographe</a>, et le déroulement pas à pas sur{" "}
+          <a href="/tarif-biographe" className={link}>tarif d’un écrivain biographe</a>, et le déroulement pas à pas sur{" "}
           <a href="/faire-ecrire-sa-biographie" className={link}>faire écrire sa biographie</a>.
         </p>
         <h2>Et un peu des deux&nbsp;?</h2>
@@ -208,10 +208,10 @@ export const articles: Article[] = [
         </p>
       </>
     ),
-    callToAction: "Vous racontez, j'écris : en parler ne vous engage à rien.",
+    callToAction: "Vous racontez, j’écris : en parler ne vous engage à rien.",
     related: [
       { href: "/faire-ecrire-sa-biographie", label: "Faire écrire sa biographie, étape par étape" },
-      { href: "/tarif-biographe", label: "Le tarif d'un écrivain biographe" },
+      { href: "/tarif-biographe", label: "Le tarif d’un écrivain biographe" },
       { href: "/conseils/choisir-son-biographe", label: "Comment choisir son biographe" },
       { href: "/exemple-biographie-familiale", label: "Exemples de biographies familiales" },
     ],
@@ -221,12 +221,12 @@ export const articles: Article[] = [
     group: "offrir",
     title: "Cadeau pour ses grands-parents : 10 idées qui ont du sens",
     description:
-      "Un cadeau original pour sa grand-mère ou son grand-père qui a déjà tout : 10 idées personnalisées autour de leurs souvenirs, de l'album photo à la biographie.",
+      "Un cadeau original pour sa grand-mère ou son grand-père qui a déjà tout : 10 idées personnalisées autour de leurs souvenirs, de l’album photo à la biographie.",
     datePublished: "2026-12-16",
     image: "/present_to_offer.jpg",
     imageAlt: "Une femme aux cheveux gris et deux enfants se tiennent la main sur un chemin",
     intro:
-      "Le plus beau cadeau pour des grands-parents qui ont déjà tout, c'est souvent du temps et de l'attention portée à leur histoire : un album photo commenté avec eux, le recueil de leurs recettes, l'enregistrement de leurs souvenirs, ou le livre de leur vie. Voici dix idées, des plus simples aux plus ambitieuses.",
+      "Le plus beau cadeau pour des grands-parents qui ont déjà tout, c’est souvent du temps et de l’attention portée à leur histoire : un album photo commenté avec eux, le recueil de leurs recettes, l’enregistrement de leurs souvenirs, ou le livre de leur vie. Voici dix idées, des plus simples aux plus ambitieuses.",
     content: (
       <>
         <h2>Des cadeaux qui partent de leurs souvenirs</h2>
@@ -265,9 +265,9 @@ export const articles: Article[] = [
     callToAction: "Et si vous leur offriez le livre de leur vie ?",
     related: [
       { href: "/offrir-une-biographie", label: "Offrir une biographie à ses parents ou grands-parents" },
-      { href: "/conseils/cadeau-noces-d-or-parents", label: "Cadeau de noces d'or pour ses parents" },
-      { href: "/conseils/ecrire-l-histoire-de-sa-famille", label: "Écrire l'histoire de sa famille" },
-      { href: "/tarif-biographe", label: "Le tarif d'un écrivain biographe" },
+      { href: "/conseils/cadeau-noces-d-or-parents", label: "Cadeau de noces d’or pour ses parents" },
+      { href: "/conseils/ecrire-l-histoire-de-sa-famille", label: "Écrire l’histoire de sa famille" },
+      { href: "/tarif-biographe", label: "Le tarif d’un écrivain biographe" },
     ],
   },
   {
@@ -276,13 +276,13 @@ export const articles: Article[] = [
     featured: true,
     title: "Comment écrire ses mémoires ou un livre sur sa vie ?",
     description:
-      "Écrire un livre sur sa vie : par où commencer, quel plan suivre, comment trouver le ton et aller au bout. La méthode pas à pas d'une biographe familiale.",
+      "Écrire un livre sur sa vie : par où commencer, quel plan suivre, comment trouver le ton et aller au bout. La méthode pas à pas d’une biographe familiale.",
     datePublished: "2026-12-16",
     dateModified: "2026-12-23",
     image: "/to_not_forget.jpg",
     imageAlt: "Carnet et souvenirs posés sur une table",
     intro:
-      "Pour écrire ses mémoires, le plus simple est de commencer par une liste de souvenirs, sans ordre, puis de les regrouper par périodes de vie et d'en écrire un à la fois, un peu chaque semaine. Inutile de commencer par la naissance ni de viser la perfection : le récit se construit au fil des souvenirs.",
+      "Pour écrire ses mémoires, le plus simple est de commencer par une liste de souvenirs, sans ordre, puis de les regrouper par périodes de vie et d’en écrire un à la fois, un peu chaque semaine. Inutile de commencer par la naissance ni de viser la perfection : le récit se construit au fil des souvenirs.",
     content: (
       <>
         <h2>Commencer par une liste, pas par un chapitre</h2>
@@ -346,11 +346,11 @@ export const articles: Article[] = [
         </p>
       </>
     ),
-    callToAction: "Vous avez les souvenirs, mais pas l'envie d'écrire ?",
+    callToAction: "Vous avez les souvenirs, mais pas l’envie d’écrire ?",
     related: [
       { href: "/pourquoi-ecrire-ses-memoires", label: "Pourquoi écrire ses mémoires" },
-      { href: "/conseils/ecrire-l-histoire-de-sa-famille", label: "Écrire l'histoire de sa famille" },
-      { href: "/conseils/biographie-autobiographie-memoires", label: "Biographie, autobiographie, mémoires : la différence" },
+      { href: "/conseils/ecrire-l-histoire-de-sa-famille", label: "Écrire l’histoire de sa famille" },
+      { href: "/conseils/biographie-autobiographie-memoires", label: "Biographie, autobiographie, mémoires : la différence" },
       { href: "/conseils/imprimer-sa-biographie", label: "Imprimer sa biographie" },
     ],
   },
@@ -359,13 +359,13 @@ export const articles: Article[] = [
     group: "biographe",
     title: "Biographe, prête-plume, écrivain public : qui fait quoi ?",
     description:
-      "Biographe familial, prête-plume (écrivain fantôme) ou écrivain public : trois métiers de l'écriture pour les autres, et lequel choisir pour raconter sa vie.",
+      "Biographe familial, prête-plume (écrivain fantôme) ou écrivain public : trois métiers de l’écriture pour les autres, et lequel choisir pour raconter sa vie.",
     datePublished: "2026-12-16",
     dateModified: "2026-12-23",
     image: "/first_contact2.jpg",
-    imageAlt: "Premier rendez-vous autour d'un café",
+    imageAlt: "Premier rendez-vous autour d’un café",
     intro:
-      "Le biographe familial écrit le récit de votre vie à partir d'entretiens, pour votre famille. Le prête-plume, aussi appelé écrivain fantôme, écrit un livre qui paraîtra sous le nom de quelqu'un d'autre, souvent pour être publié. L'écrivain public rédige surtout des courriers et des documents. Pour transmettre vos souvenirs, c'est le biographe qu'il vous faut.",
+      "Le biographe familial écrit le récit de votre vie à partir d’entretiens, pour votre famille. Le prête-plume, aussi appelé écrivain fantôme, écrit un livre qui paraîtra sous le nom de quelqu’un d’autre, souvent pour être publié. L’écrivain public rédige surtout des courriers et des documents. Pour transmettre vos souvenirs, c’est le biographe qu’il vous faut.",
     content: (
       <>
         <ComparisonTable
@@ -414,7 +414,7 @@ export const articles: Article[] = [
     callToAction: "Vous hésitez encore ? Décrivez-moi votre projet.",
     related: [
       { href: "/conseils/choisir-son-biographe", label: "Comment choisir son biographe" },
-      { href: "/tarif-biographe", label: "Le tarif d'un écrivain biographe" },
+      { href: "/tarif-biographe", label: "Le tarif d’un écrivain biographe" },
       { href: "/qui-suis-je", label: "Le parcours de Delphine de Lapeyrière" },
       { href: "/biographe-versailles-yvelines", label: "Biographe à Versailles et dans les Yvelines" },
     ],
@@ -424,13 +424,13 @@ export const articles: Article[] = [
     group: "ecrire",
     title: "Biographie, autobiographie, mémoires : quelle différence ?",
     description:
-      "Définition simple de la biographie, de l'autobiographie, des mémoires et du récit de vie, avec des exemples, et ce que l'on appelle une biographie familiale.",
+      "Définition simple de la biographie, de l’autobiographie, des mémoires et du récit de vie, avec des exemples, et ce que l’on appelle une biographie familiale.",
     datePublished: "2026-12-16",
     dateModified: "2026-12-23",
     image: "/hero.jpg",
     imageAlt: "Main qui écrit au stylo plume",
     intro:
-      "Une biographie est le récit de la vie d'une personne écrit par quelqu'un d'autre. Une autobiographie est le récit de sa propre vie, écrit par soi-même. Les mémoires racontent une vie à travers les événements et l'époque traversés. Le récit de vie, lui, désigne tout récit d'une existence, souvent recueilli à l'oral.",
+      "Une biographie est le récit de la vie d’une personne écrit par quelqu’un d’autre. Une autobiographie est le récit de sa propre vie, écrit par soi-même. Les mémoires racontent une vie à travers les événements et l’époque traversés. Le récit de vie, lui, désigne tout récit d’une existence, souvent recueilli à l’oral.",
     content: (
       <>
         <ComparisonTable
@@ -480,22 +480,22 @@ export const articles: Article[] = [
     related: [
       { href: "/exemple-biographie-familiale", label: "Exemples de biographies familiales" },
       { href: "/conseils/comment-ecrire-ses-memoires", label: "Comment écrire ses mémoires" },
-      { href: "/conseils/ecrire-l-histoire-de-sa-famille", label: "Écrire l'histoire de sa famille" },
+      { href: "/conseils/ecrire-l-histoire-de-sa-famille", label: "Écrire l’histoire de sa famille" },
       { href: "/conseils/biographe-prete-plume-ecrivain-public", label: "Biographe, prête-plume ou écrivain public" },
     ],
   },
   {
     slug: "combien-de-temps-ecrire-une-biographie",
     group: "biographe",
-    title: "Combien de temps faut-il pour écrire une biographie ?",
+    title: "Combien de temps faut-il pour écrire une biographie ?",
     description:
-      "Combien de temps pour écrire une biographie avec une biographe : nombre d'entretiens, rythme, écriture, relecture et impression, étape par étape.",
+      "Combien de temps pour écrire une biographie avec une biographe : nombre d’entretiens, rythme, écriture, relecture et impression, étape par étape.",
     datePublished: "2026-12-17",
     dateModified: "2026-12-23",
     image: "/writing_job.jpg",
-    imageAlt: "Travail d'écriture d'une biographie",
+    imageAlt: "Travail d’écriture d’une biographie",
     intro:
-      "Une biographie complète demande quinze à vingt entretiens d'une heure, un récit ciblé une dizaine. À raison d'un entretien par semaine ou par quinzaine, il faut donc compter plusieurs mois d'entretiens, puis le temps de la mise en page et de l'impression.",
+      "Une biographie complète demande quinze à vingt entretiens d’une heure, un récit ciblé une dizaine. À raison d’un entretien par semaine ou par quinzaine, il faut donc compter plusieurs mois d’entretiens, puis le temps de la mise en page et de l’impression.",
     content: (
       <>
         <h2>Le nombre d’entretiens</h2>
@@ -539,22 +539,22 @@ export const articles: Article[] = [
     callToAction: "Une date en tête ? Voyons si le livre peut être prêt.",
     related: [
       { href: "/faire-ecrire-sa-biographie", label: "Faire écrire sa biographie, étape par étape" },
-      { href: "/tarif-biographe", label: "Le tarif d'un écrivain biographe" },
+      { href: "/tarif-biographe", label: "Le tarif d’un écrivain biographe" },
       { href: "/conseils/imprimer-sa-biographie", label: "Imprimer sa biographie" },
-      { href: "/conseils/cadeau-noces-d-or-parents", label: "Cadeau de noces d'or pour ses parents" },
+      { href: "/conseils/cadeau-noces-d-or-parents", label: "Cadeau de noces d’or pour ses parents" },
     ],
   },
   {
     slug: "imprimer-sa-biographie",
     group: "biographe",
-    title: "Imprimer sa biographie : prix, format et nombre d'exemplaires",
+    title: "Imprimer sa biographie : prix, format et nombre d’exemplaires",
     description:
-      "Comment imprimer sa biographie ou un livre de famille : bon à tirer, choix des photos, prix d'impression par livre et nombre d'exemplaires.",
+      "Comment imprimer sa biographie ou un livre de famille : bon à tirer, choix des photos, prix d’impression par livre et nombre d’exemplaires.",
     datePublished: "2026-12-17",
     image: "/present_to_offer.jpg",
     imageAlt: "Une femme aux cheveux gris et deux enfants se tiennent la main sur un chemin",
     intro:
-      "Imprimer sa biographie coûte environ 17 € par livre de 90 pages et 22 € par livre de 460 pages, selon le nombre de pages, de photos et la qualité du papier. L'impression est réglée directement à l'imprimeur, après validation d'un bon à tirer.",
+      "Imprimer sa biographie coûte environ 17 € par livre de 90 pages et 22 € par livre de 460 pages, selon le nombre de pages, de photos et la qualité du papier. L’impression est réglée directement à l’imprimeur, après validation d’un bon à tirer.",
     content: (
       <>
         <h2>Les étapes avant l’impression</h2>
@@ -585,9 +585,9 @@ export const articles: Article[] = [
         </p>
       </>
     ),
-    callToAction: "Avant l'impression, il y a un récit à écrire.",
+    callToAction: "Avant l’impression, il y a un récit à écrire.",
     related: [
-      { href: "/tarif-biographe", label: "Le tarif d'un écrivain biographe" },
+      { href: "/tarif-biographe", label: "Le tarif d’un écrivain biographe" },
       { href: "/conseils/combien-de-temps-ecrire-une-biographie", label: "Combien de temps pour écrire une biographie" },
       { href: "/offrir-une-biographie", label: "Offrir une biographie à ses parents ou grands-parents" },
       { href: "/exemple-biographie-familiale", label: "Exemples de biographies familiales" },
@@ -597,15 +597,15 @@ export const articles: Article[] = [
     slug: "choisir-son-biographe",
     group: "biographe",
     featured: true,
-    title: "Comment choisir son biographe : les questions à poser",
+    title: "Comment choisir son biographe : les questions à poser",
     description:
-      "Choisir un écrivain biographe : la rencontre, l'écoute, la relecture, ce que comprend le prix et les questions à poser avant de se lancer.",
+      "Choisir un écrivain biographe : la rencontre, l’écoute, la relecture, ce que comprend le prix et les questions à poser avant de se lancer.",
     datePublished: "2026-12-17",
     dateModified: "2026-12-23",
     image: "/first_contact2.jpg",
-    imageAlt: "Premier rendez-vous avec une biographe autour d'un café",
+    imageAlt: "Premier rendez-vous avec une biographe autour d’un café",
     intro:
-      "Pour choisir son biographe, rencontrez-le avant de vous engager, vérifiez que vous relirez le texte au fil de l'écriture, et demandez ce que comprend son prix : entretiens, écriture, relectures, mise en page, impression.",
+      "Pour choisir son biographe, rencontrez-le avant de vous engager, vérifiez que vous relirez le texte au fil de l’écriture, et demandez ce que comprend son prix : entretiens, écriture, relectures, mise en page, impression.",
     content: (
       <>
         <h2>Le rencontrer avant de s’engager</h2>
@@ -657,14 +657,14 @@ export const articles: Article[] = [
   {
     slug: "cadeau-noces-d-or-parents",
     group: "offrir",
-    title: "Cadeau de noces d'or pour ses parents : 8 idées",
+    title: "Cadeau de noces d’or pour ses parents : 8 idées",
     description:
-      "Quel cadeau offrir à ses parents pour leurs noces d'or ou de diamant ? 8 idées autour de leur histoire, à préparer en famille, et les questions à leur poser.",
+      "Quel cadeau offrir à ses parents pour leurs noces d’or ou de diamant ? 8 idées autour de leur histoire, à préparer en famille, et les questions à leur poser.",
     datePublished: "2026-12-23",
     image: "/present_to_offer.jpg",
     imageAlt: "Une femme aux cheveux gris et deux enfants se tiennent la main sur un chemin",
     intro:
-      "Pour des noces d'or, le cadeau qui touche le plus est souvent celui qui raconte le couple : un album commenté, des lettres de leurs enfants, un retour sur les lieux de leur rencontre ou le livre de leur histoire. Voici huit idées à préparer à plusieurs, pour 50 ans de mariage comme pour 60.",
+      "Pour des noces d’or, le cadeau qui touche le plus est souvent celui qui raconte le couple : un album commenté, des lettres de leurs enfants, un retour sur les lieux de leur rencontre ou le livre de leur histoire. Voici huit idées à préparer à plusieurs, pour 50 ans de mariage comme pour 60.",
     content: (
       <>
         <h2>Huit idées qui parlent d’eux</h2>
@@ -715,25 +715,25 @@ export const articles: Article[] = [
         </p>
       </>
     ),
-    callToAction: "Racontez-moi l'histoire de vos parents.",
+    callToAction: "Racontez-moi l’histoire de vos parents.",
     related: [
       { href: "/offrir-une-biographie", label: "Offrir une biographie à ses parents" },
       { href: "/conseils/cadeau-grands-parents", label: "10 idées de cadeaux pour ses grands-parents" },
-      { href: "/conseils/ecrire-l-histoire-de-sa-famille", label: "Écrire l'histoire de sa famille" },
+      { href: "/conseils/ecrire-l-histoire-de-sa-famille", label: "Écrire l’histoire de sa famille" },
       { href: "/conseils/imprimer-sa-biographie", label: "Imprimer sa biographie" },
     ],
   },
   {
     slug: "ecrire-l-histoire-de-sa-famille",
     group: "ecrire",
-    title: "Écrire l'histoire de sa famille : la méthode",
+    title: "Écrire l’histoire de sa famille : la méthode",
     description:
-      "Écrire son histoire familiale pas à pas : choisir une branche, interroger les anciens, retrouver les documents, bâtir un plan et faire un livre que l'on lira.",
+      "Écrire son histoire familiale pas à pas : choisir une branche, interroger les anciens, retrouver les documents, bâtir un plan et faire un livre que l’on lira.",
     datePublished: "2026-12-23",
     image: "/to_not_forget.jpg",
     imageAlt: "Lettres et souvenirs de famille",
     intro:
-      "Pour écrire l'histoire de sa famille, commencez par interroger les plus âgés, car eux seuls savent ce qui n'est écrit nulle part. Choisissez ensuite une branche ou une période, rassemblez photos et papiers, puis racontez les gens plutôt que d'aligner les dates.",
+      "Pour écrire l’histoire de sa famille, commencez par interroger les plus âgés, car eux seuls savent ce qui n’est écrit nulle part. Choisissez ensuite une branche ou une période, rassemblez photos et papiers, puis racontez les gens plutôt que d’aligner les dates.",
     content: (
       <>
         <h2>Choisir une branche, une époque ou une maison</h2>
@@ -797,7 +797,7 @@ export const articles: Article[] = [
       { href: "/pourquoi-ecrire-ses-memoires", label: "Pourquoi écrire ses mémoires" },
       { href: "/exemple-biographie-familiale", label: "Exemples de biographies familiales" },
       { href: "/conseils/questions-a-poser-a-ses-grands-parents", label: "Questions à poser à ses grands-parents" },
-      { href: "/tarif-biographe", label: "Le tarif d'un écrivain biographe" },
+      { href: "/tarif-biographe", label: "Le tarif d’un écrivain biographe" },
     ],
   },
 ];

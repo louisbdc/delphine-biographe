@@ -17,7 +17,7 @@ export default function BiographyExcerpts() {
               Quelques extraits de biographies
             </h2>
             <p className="text-lg text-navy-light">
-              Cliquez sur un extrait pour l&apos;ouvrir comme un livre.
+              Cliquez sur un extrait pour l’ouvrir comme un livre.
             </p>
             <p className="mt-4 text-lg">
               <a href="/exemple-biographie-familiale" className="link">
@@ -32,7 +32,7 @@ export default function BiographyExcerpts() {
                 key={excerpt.id}
                 type="button"
                 onClick={() => setActiveId(excerpt.id)}
-                aria-label={`Ouvrir l'extrait : ${excerpt.title}`}
+                aria-label={`Ouvrir l’extrait : ${excerpt.title}`}
                 className="bg-white p-8 rounded-card shadow-card flex flex-col text-left group cursor-pointer"
               >
                 <h3 className="h3 mb-3">
@@ -42,7 +42,7 @@ export default function BiographyExcerpts() {
                   {excerpt.teaser}
                 </p>
                 <span className="self-start text-navy-light font-semibold flex items-center gap-2 group-hover:gap-3 transition-all">
-                  Ouvrir l&apos;extrait
+                  Ouvrir l’extrait
                 </span>
               </button>
             ))}

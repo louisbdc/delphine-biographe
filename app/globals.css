@@ -49,6 +49,15 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
   border-radius: 6px;
 }
 
+/* Mouvements réduits si le système de la personne le demande (défilement doux, transitions). */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
 /* Les ancres ne se cachent pas sous l'en-tête collant */
 [id] { scroll-margin-top: 96px; }
 

@@ -7,12 +7,12 @@ import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import RelatedLinks from "@/components/RelatedLinks";
 
 export const metadata: Metadata = {
-  title: { absolute: "Delphine de Lapeyrière : parcours d'une biographe familiale" },
-  description: "Découvrez mon parcours de femme de marin à biographe familiale. Une passion pour l'écoute et l'écriture au service de votre histoire.",
+  title: { absolute: "Delphine de Lapeyrière : parcours d’une biographe familiale" },
+  description: "Découvrez mon parcours de femme de marin à biographe familiale. Une passion pour l’écoute et l’écriture au service de votre histoire.",
   alternates: { canonical: "/qui-suis-je" },
   openGraph: {
     title: "Qui suis-je ? Le parcours de Delphine, biographe familiale",
-    description: "Femme de marin devenue biographe familiale après une formation chez Anne-Sylvie Pinel. Mon parcours, ma passion pour l'écoute et l'écriture.",
+    description: "Femme de marin devenue biographe familiale après une formation chez Anne-Sylvie Pinel. Mon parcours, ma passion pour l’écoute et l’écriture.",
     url: "/qui-suis-je",
     type: "article",
     images: [{ url: "/Delphine.jpg", width: 1280, height: 1085, alt: "Portrait de Delphine de Lapeyrière" }],
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Qui suis-je ? Le parcours de Delphine, biographe",
-    description: "Femme de marin devenue biographe familiale. Mon parcours, ma passion pour l'écoute et l'écriture.",
+    description: "Femme de marin devenue biographe familiale. Mon parcours, ma passion pour l’écoute et l’écriture.",
     images: ["/Delphine.jpg"],
   },
 };
@@ -97,13 +97,13 @@ export default function QuiSuisJe() {
               <Marker />
               <h3 className="h3">Le bibliobus et le journal secret</h3>
               <p>
-                Dès que j&apos;ai su lire, j&apos;ai dévoré tout ce qui me tombait sous la main, à une vitesse folle
+                Dès que j’ai su lire, j’ai dévoré tout ce qui me tombait sous la main, à une vitesse folle
                 paraît-il. Mes parents avaient du mal à suivre et moi je suivais le bibliobus dans tous ses déplacements
                 dans mon quartier.
               </p>
               <p>
-                En même temps, j&apos;ai commencé à écrire mon journal secret. Tous les soirs, consciencieusement, j&apos;y
-                consignais ma journée, mes joies, mes états d&apos;âme et aussi le menu de la cantine&nbsp;! Plus tard, il y
+                En même temps, j’ai commencé à écrire mon journal secret. Tous les soirs, consciencieusement, j’y
+                consignais ma journée, mes joies, mes états d’âme et aussi le menu de la cantine&nbsp;! Plus tard, il y
                 a eu des lettres, des poèmes, des nouvelles, un roman même&nbsp;!
               </p>
             </li>
@@ -111,14 +111,14 @@ export default function QuiSuisJe() {
               <Marker />
               <h3 className="h3">Un recueil pour mes grands-parents</h3>
               <p>
-                J&apos;avais une dizaine d&apos;années à la mort de mon arrière-grand-mère. Mon arrière-grand-père nous avait
-                demandé d&apos;écrire les souvenirs que nous avions d&apos;elle. J&apos;avais aimé cet exercice et il
-                m&apos;avait marquée.
+                J’avais une dizaine d’années à la mort de mon arrière-grand-mère. Mon arrière-grand-père nous avait
+                demandé d’écrire les souvenirs que nous avions d’elle. J’avais aimé cet exercice et il
+                m’avait marquée.
               </p>
               <p>
-                Quelques années après, à la mort de mes grands-parents cette fois-ci, j&apos;ai voulu leur dédier un recueil,
+                Quelques années après, à la mort de mes grands-parents cette fois-ci, j’ai voulu leur dédier un recueil,
                 pour transmettre à mes enfants ce passé qui nous avait construits. Mon seul regret est de ne pas les avoir
-                questionnés plus. Ils n&apos;étaient plus là pour me répondre…
+                questionnés plus. Ils n’étaient plus là pour me répondre…
               </p>
             </li>
             <li className="relative space-y-4">
@@ -128,24 +128,24 @@ export default function QuiSuisJe() {
                 Ma vie ne ressemble pas à un grand lac aux eaux calmes.
               </blockquote>
               <p>
-                Après des études d&apos;histoire et de communication, j&apos;ai eu une vie remplie de déménagements,
-                d&apos;enfants, de voyages, de rencontres, d&apos;adieux et de retrouvailles. Nous avons eu la chance
-                d&apos;habiter à Tahiti, en Belgique, en Russie et en Afrique du Sud. J&apos;ai été aussi tour à tour
+                Après des études d’histoire et de communication, j’ai eu une vie remplie de déménagements,
+                d’enfants, de voyages, de rencontres, d’adieux et de retrouvailles. Nous avons eu la chance
+                d’habiter à Tahiti, en Belgique, en Russie et en Afrique du Sud. J’ai été aussi tour à tour
                 toulonnaise, parisienne, crozonnaise et havraise.
               </p>
               <p>
-                J&apos;ai le grand bonheur d&apos;avoir un mari merveilleux, six enfants et une belle-fille en or et depuis
-                quelque temps, un trésor de petite-fille. Cette vie trépidante laisse peu de place à l&apos;écriture d&apos;un
-                grand roman&nbsp;! Mais ma plume m&apos;a souvent démangée.
+                J’ai le grand bonheur d’avoir un mari merveilleux, six enfants et une belle-fille en or et depuis
+                quelque temps, un trésor de petite-fille. Cette vie trépidante laisse peu de place à l’écriture d’un
+                grand roman&nbsp;! Mais ma plume m’a souvent démangée.
               </p>
             </li>
             <li className="relative space-y-4">
               <Marker />
               <h3 className="h3">La Plume Académie</h3>
               <p>
-                Avant de proposer mes services à un cercle plus élargi que la famille, j&apos;ai suivi la formation{" "}
+                Avant de proposer mes services à un cercle plus élargi que la famille, j’ai suivi la formation{" "}
                 <a href="https://plume-academie.com/" target="_blank" rel="noopener noreferrer" className="link">Plume Académie</a>{" "}
-                d&apos;Anne-Sylvie Pinel, biographe depuis de nombreuses années. J&apos;y ai appris une méthodologie, les
+                d’Anne-Sylvie Pinel, biographe depuis de nombreuses années. J’y ai appris une méthodologie, les
                 différentes manières de conduire un entretien, toutes les facettes de ce métier si passionnant&nbsp;!
               </p>
             </li>
@@ -155,8 +155,8 @@ export default function QuiSuisJe() {
 
       <BiographyExcerpts />
 
-      <CallToAction title="Et vous, qu'aimeriez-vous raconter ?">
-        Quelques mots au téléphone suffisent pour commencer. Nous nous retrouvons ensuite autour d&apos;un café ou en visio, et vous voyez si le courant passe.
+      <CallToAction title="Et vous, qu’aimeriez-vous raconter ?">
+        Quelques mots au téléphone suffisent pour commencer. Nous nous retrouvons ensuite autour d’un café ou en visio, et vous voyez si le courant passe.
       </CallToAction>
 
       <RelatedLinks
@@ -166,7 +166,7 @@ export default function QuiSuisJe() {
           { href: "/exemple-biographie-familiale", label: "Exemples de biographies familiales" },
           { href: "/biographe-paris", label: "Biographe à Paris et dans les Hauts-de-Seine" },
           { href: "/pourquoi-ecrire-ses-memoires", label: "Pourquoi écrire ses mémoires" },
-          { href: "/tarif-biographe", label: "Le tarif d'un écrivain biographe" },
+          { href: "/tarif-biographe", label: "Le tarif d’un écrivain biographe" },
         ]}
       />
     </>
