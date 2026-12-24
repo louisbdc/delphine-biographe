@@ -1,4 +1,5 @@
 import ProcessDiagram from "@/components/ProcessDiagram";
+import { otherTestimonials } from "@/lib/data";
 
 
 export function Steps() {
@@ -56,20 +57,7 @@ export function Pricing() {
   );
 }
 
-const REVIEWS = [
-  {
-    text: "J'ai dévoré votre livre. Votre écriture est si fluide et vous rendez les situations extrêmement vivantes.",
-    author: "V., sœur du biographé",
-  },
-  {
-    text: "Chaque soir, j'ai hâte de retrouver mon gros livre dans ma chambre. Vous avez vraiment un don exceptionnel pour faire ressurgir les souvenirs.",
-    author: "M.D., belle-sœur du biographé",
-  },
-  {
-    text: "Ce fut un véritable honneur de partager avec vous les chapitres de mon parcours.",
-    author: "I.D.",
-  },
-];
+const REVIEWS = otherTestimonials.filter((testimonial) => testimonial.excerpt);
 
 export function Reviews() {
   return (
@@ -83,7 +71,7 @@ export function Reviews() {
             // Deux avis suffisent sur téléphone ; tous sont sur /avis.
             <figure key={review.author} className={index > 1 ? "hidden md:block" : undefined}>
               <blockquote className="font-serif text-[22px] leading-normal text-cream">
-                «&nbsp;{review.text}&nbsp;»
+                «&nbsp;{review.excerpt}&nbsp;»
               </blockquote>
               <figcaption className="mt-4 text-[17px]">{review.author}</figcaption>
             </figure>

@@ -26,31 +26,6 @@ export const metadata: Metadata = {
 
 const FAQ_ITEMS: FaqItem[] = [
   {
-    question: "Combien coûte une séance avec une biographe ?",
-    answer:
-      "440 €. Une séance compte 8 heures au tarif de 55 € de l'heure : 1 heure d'entretien et 7 heures d'écriture et de structuration.",
-  },
-  {
-    question: "Quel budget prévoir pour une biographie complète ?",
-    answer:
-      "Comptez 6 600 € à 8 800 €, soit 15 à 20 séances. Un récit ciblé sur une période précise revient à environ 4 400 € (une dizaine de séances).",
-  },
-  {
-    question: "L'impression est-elle comprise dans le tarif ?",
-    answer:
-      "Non. L'impression est réglée directement à l'imprimeur à la fin du projet : environ 17 € par livre de 90 pages et 22 € par livre de 460 pages, selon le nombre de pages, de photos et la qualité du papier.",
-  },
-  {
-    question: "Comment se règlent les séances ?",
-    answer:
-      "Séance par séance : chaque séance est réglée à l'avance. Vous ne payez que ce qui est réalisé, et vous pouvez arrêter quand vous le souhaitez.",
-  },
-  {
-    question: "Les déplacements sont-ils en plus ?",
-    answer:
-      "Je suis basée dans les Yvelines et je me déplace dans toute la France. En dehors de la région parisienne, les frais de transport et éventuellement d'hébergement sont à votre charge ; nous pouvons alterner avec des séances en visio pour les réduire.",
-  },
-  {
     question: "Quel est le tarif d'un écrivain privé ?",
     answer:
       "Écrivain privé, écrivain biographe ou biographe familial désignent le même métier : écrire le livre de votre vie à partir de vos souvenirs. Mon tarif est de 55 € de l'heure, soit 440 € par séance de 8 heures. Selon les professionnels, le prix est calculé à l'heure, à la page ou au forfait : pour comparer, regardez toujours ce que comprend le prix (entretiens, écriture, relectures, mise en page, impression).",
@@ -77,18 +52,19 @@ const FAQ_ITEMS: FaqItem[] = [
   },
 ];
 
-const HOURLY_RATE = 55;
 const HOURS_PER_SESSION = 8;
-const SESSION_PRICE = HOURLY_RATE * HOURS_PER_SESSION;
 
-const PRICE_ROWS = [
-  { sessions: 5, project: "Un épisode ou un souvenir précis" },
-  { sessions: 10, project: "Récit ciblé sur une période de vie" },
-  { sessions: 15, project: "Biographie complète" },
-  { sessions: 20, project: "Biographie complète et détaillée" },
+const BUDGETS = [
+  { project: "Un épisode ou un souvenir précis", sessions: "5 séances", price: "2 200 €" },
+  { project: "Récit ciblé sur une période de vie", sessions: "une dizaine de séances", price: "≈ 4 400 €" },
+  { project: "Biographie complète, de la naissance à aujourd'hui", sessions: "15 à 20 séances", price: "6 600 € à 8 800 €" },
 ];
 
-const formatEuro = (value: number) => `${value.toLocaleString("fr-FR")} €`;
+const PRICING_MODES = [
+  { title: "À l'heure", text: "C'est mon choix : vous payez le temps réellement passé, séance par séance, sans engagement sur la durée totale." },
+  { title: "À la page", text: "Le prix suit la longueur du livre. Vérifiez ce qu'on appelle une « page » et si les entretiens sont comptés en plus." },
+  { title: "Au forfait", text: "Un prix fixé d'avance. Demandez combien d'entretiens et de relectures il comprend, et ce qui se passe s'il en faut davantage." },
+];
 
 const serviceSchema = {
   "@context": "https://schema.org",
@@ -144,263 +120,118 @@ export default function Combien() {
       />
       <Navigation />
 
-      {/* Hero Section : Portrait Élégant */}
       <section className="section-intro">
-
         <div className="wrap-read">
-          <div className="text-left">
-            <h1 className="h1 mb-6">
-              Combien coûte une biographie&nbsp;? Tarif d&apos;un écrivain biographe
-            </h1>
-            <p className="lead">
-              Il faut compter <strong>55 euros × 8 heures par séance</strong>, soit 440 €. Chaque séance est réglée en avance. Un récit ciblé revient à environ 4 400 €, une biographie complète à 6 600 € – 8 800 €, impression en plus.
+          <h1 className="h1 mb-6">Combien coûte une biographie&nbsp;? Tarif d&apos;un écrivain biographe</h1>
+          <p className="lead">
+            Il faut compter <strong>55 euros × 8 heures par séance</strong>. Chaque séance est réglée en avance.
+          </p>
+          <div className="mt-8">
+            <div aria-hidden="true" className="grid grid-cols-8 gap-1.5">
+              {Array.from({ length: HOURS_PER_SESSION }, (_, hour) => (
+                <span key={hour} className={`h-12 rounded-field md:h-14 ${hour === 0 ? "bg-navy" : "bg-navy/20"}`} />
+              ))}
+            </div>
+            <div className="mt-3 flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1">
+              <p>
+                <strong className="text-ink">1 h</strong> d&apos;entretien + <strong className="text-ink">7 h</strong>{" "}
+                d&apos;écriture
+              </p>
+              <p className="font-serif text-[1.9rem] leading-tight text-ink">440&nbsp;€ la séance</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="section">
+        <div className="wrap-read">
+          <h2 className="h2 mb-4">Quel budget prévoir au total&nbsp;?</h2>
+          <dl className="rounded-card bg-white px-6 py-2 shadow-card md:px-9">
+            {BUDGETS.map((budget) => (
+              <div key={budget.project} className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1 border-b border-line py-4 last:border-0">
+                <dt className="text-lg text-ink">
+                  {budget.project}
+                  <span className="block text-base text-navy-light">{budget.sessions}</span>
+                </dt>
+                <dd className="whitespace-nowrap text-2xl font-bold tabular-nums text-ink">{budget.price}</dd>
+              </div>
+            ))}
+          </dl>
+          <p className="mt-4 text-base">Estimations hors impression. TVA non applicable.</p>
+          <Link href="/contact" className="btn-primary mt-8">Prendre rendez-vous</Link>
+        </div>
+      </section>
+
+      <section className="section bg-cream-dark">
+        <div className="wrap-read space-y-8">
+          <h2 className="h2">Que comprend le prix d&apos;une biographie&nbsp;?</h2>
+          <p>
+            Tout est compris dans le tarif horaire&nbsp;: les entretiens, l&apos;écriture et les relectures avec vous. Seule
+            l&apos;impression est à part.
+          </p>
+          <div>
+            <h3 className="h3 mb-2">Pourquoi sept heures d&apos;écriture&nbsp;?</h3>
+            <p>
+              Un entretien ne donne pas un chapitre. Les souvenirs arrivent dans le désordre, se répètent, se complètent
+              d&apos;une séance à l&apos;autre. Je reprends mes notes, je construis le récit et je l&apos;écris en gardant
+              votre ton. Vous le relisez, je corrige. Jugez du résultat avec ces{" "}
+              <Link href="/exemple-biographie-familiale" className="link">exemples de biographies familiales</Link>.
+            </p>
+          </div>
+          <div>
+            <h3 className="h3 mb-2">Peut-on s&apos;arrêter en cours de route&nbsp;?</h3>
+            <p>
+              Oui, quand vous le souhaitez. Vous réglez au fur et à mesure, à chaque séance&nbsp;: vous maîtrisez votre
+              budget et la longueur de votre récit.
             </p>
           </div>
         </div>
       </section>
 
-      {/* Le concept du tarif unique : Focus sur la clarté */}
       <section className="section">
-        <div className="wrap">
-          <div className="grid lg:grid-cols-2 gap-16 items-center">
-
-            {/* Colonne Explicative */}
-            <div>
-              <div className="mb-6">
-                <h2 className="h2 mb-6">
-                  Tarif horaire du biographe&nbsp;: un fonctionnement simple, sans surprise
-                </h2>
-              </div>
-              <p className="text-lg text-navy-light mb-6 leading-relaxed">
-                Parce que chaque histoire est unique, il est difficile de fixer un prix global à l&apos;avance.{" "}
-                J&apos;ai donc opté pour une tarification à la séance. Cela vous offre une liberté totale :
-                vous maîtrisez votre budget et la longueur de votre récit.
-              </p>
-
-              <ul className="space-y-6 mt-8">
-                <li className="flex items-start">
-                  <div>
-                    <h3 className="h3">Travail facturé à la séance</h3>
-                    <p className="text-navy-light">Après 1h d&apos;entretien, il faut compter 7h de travail d&apos;écriture et de structuration (8 heures / séance).</p>
-                  </div>
-                </li>
-                <li className="flex items-start">
-                  <div>
-                    <h3 className="h3">Paiement échelonné</h3>
-                    <p className="text-navy-light">Vous ne réglez qu&apos;au fur et à mesure, à chaque séance. Vous pouvez arrêter quand vous le souhaitez.</p>
-                  </div>
-                </li>
-              </ul>
-            </div>
-
-            {/* La Carte Tarifaire (Design Ticket/Carte) */}
-            <div className="relative">
-              <div className="relative bg-white text-navy-light p-8 md:p-10 rounded-card shadow-card">
-                <h3 className="h3 mb-2">Le tarif horaire</h3>
-                <div className="my-6">
-                  <span className="text-6xl font-medium font-serif text-ink tabular-nums">55&nbsp;€ / heure</span>
-                </div>
-
-                <p className="text-lg mb-6">Pour mémoire</p>
-                <ul className="space-y-3 mb-6">
-                  <li className="flex items-center gap-3">
-                    <span>Une séance = 8h (1h d&apos;entretien + 7h de travail)</span>
-                  </li>
-                  <li className="flex items-center gap-3">
-                    <span>Paiement échelonné au fil des entretiens</span>
-                  </li>
-                </ul>
-                <p className="text-base text-navy-light">
-                  *Chaque séance doit être réglée en avance.
-                </p>
-              </div>
-            </div>
-
+        <div className="wrap-read space-y-8">
+          <h2 className="h2">Ce qui fait varier le devis</h2>
+          <div>
+            <h3 className="h3 mb-2">Le nombre d&apos;entretiens</h3>
+            <p>C&apos;est ce qui compte le plus. Si votre budget est limité, vous pouvez raconter une seule période de votre vie.</p>
           </div>
-        </div>
-      </section>
-
-      {/* Section Scénarios : Aider à se projeter (Nouveau) */}
-      <section className="section">
-        <div className="wrap">
-          <div className="mb-10">
-            <h2 className="h2 mb-6">Quel budget prévoir au total ?</h2>
-            <p className="text-navy-light text-lg">Voici deux exemples fréquents pour vous aider à estimer votre projet.</p>
-          </div>
-
-          <div className="grid md:grid-cols-2 gap-8 items-stretch">
-            {/* Scénario 1 */}
-            <Link
-              href="/contact"
-              className="group relative bg-white p-8 rounded-card shadow-card flex flex-col h-full focus:outline-none focus-visible:ring-2 focus-visible:ring-navy focus-visible:ring-offset-2"
-            >
-              <h3 className="h3 mb-4">Le récit ciblé</h3>
-              <p className="text-navy-light mb-6 min-h-[3rem]">
-                Idéal pour raconter une période précise (enfance, guerre, rencontre) ou un événement marquant.
-              </p>
-              <div className="flex items-baseline gap-2 mb-2">
-                <span className="text-3xl font-bold text-ink">~ 4 400 €</span>
-              </div>
-              <p className="text-base text-navy-light mb-2">Estimé sur 10 séances</p>
-
-              <div className="mt-auto pt-5">
-                <span className="inline-flex items-center justify-center gap-2 w-full px-6 py-3 rounded-full bg-navy text-white font-semibold group-hover:bg-navy-dark transition-colors">
-                  Me contacter
-                </span>
-              </div>
-            </Link>
-
-            {/* Scénario 2 */}
-            <Link
-              href="/contact"
-              className="group relative bg-white p-8 rounded-card shadow-card flex flex-col h-full focus:outline-none focus-visible:ring-2 focus-visible:ring-navy focus-visible:ring-offset-2"
-            >
-              <h3 className="h3 mb-4">La biographie complète</h3>
-              <p className="text-navy-light mb-6 min-h-[3rem]">
-                Le livre de toute une vie, de votre naissance à aujourd&apos;hui.
-              </p>
-              <div className="flex items-baseline gap-2 mb-2">
-                <span className="text-3xl font-bold text-ink">~ 6 600 € à 8 800 €</span>
-              </div>
-              <p className="text-base text-navy-light mb-2">Estimé entre 15 et 20 séances</p>
-
-              <div className="mt-auto pt-5">
-                <span className="inline-flex items-center justify-center gap-2 w-full px-6 py-3 rounded-full bg-navy text-white font-semibold group-hover:bg-navy-dark transition-colors">
-                  Me contacter
-                </span>
-              </div>
-            </Link>
-          </div>
-        </div>
-      </section>
-
-      {/* Grille de prix par nombre de séances */}
-      <section className="section">
-        <div className="wrap-read">
-          <div className="mb-10">
-            <h2 className="h2 mb-6">Prix d&apos;une biographie selon le nombre de séances</h2>
-            <p className="text-navy-light text-lg">
-              Chaque séance compte 8 heures à 55 €&nbsp;: 1 heure d&apos;entretien et 7 heures d&apos;écriture. Le prix total dépend donc simplement du nombre d&apos;entretiens.
+          <div>
+            <h3 className="h3 mb-2">L&apos;impression des livres</h3>
+            <p>
+              Vous la réglez directement à l&apos;imprimeur, à la fin&nbsp;: environ 17 € par livre de 90 pages et 22 € par
+              livre de 460 pages, selon les photos et la qualité du papier. En savoir plus&nbsp;:{" "}
+              <Link href="/conseils/imprimer-sa-biographie" className="link">imprimer sa biographie</Link>.
             </p>
           </div>
-          <div className="overflow-x-auto rounded-card border border-line shadow-card">
-            <table className="w-full text-left text-ink">
-              <caption className="sr-only">Tarif de la biographie selon le nombre de séances, hors impression</caption>
-              <thead className="bg-cream-dark text-ink">
-                <tr>
-                  <th scope="col" className="px-3 sm:px-6 py-4 font-serif">Séances</th>
-                  <th scope="col" className="px-3 sm:px-6 py-4 font-serif">Type de projet</th>
-                  <th scope="col" className="px-3 sm:px-6 py-4 font-serif text-right">Prix<span className="hidden sm:inline"> (hors impression)</span></th>
-                </tr>
-              </thead>
-              <tbody className="divide-y divide-line bg-cream/40">
-                {PRICE_ROWS.map((row) => (
-                  <tr key={row.sessions}>
-                    <td className="px-3 sm:px-6 py-4 font-semibold whitespace-nowrap">{row.sessions} séances</td>
-                    <td className="px-3 sm:px-6 py-4 text-navy-light">{row.project}</td>
-                    <td className="px-3 sm:px-6 py-4 text-right font-bold whitespace-nowrap tabular-nums">{formatEuro(row.sessions * SESSION_PRICE)}</td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
+          <div>
+            <h3 className="h3 mb-2">Les déplacements</h3>
+            <p>
+              Aucun supplément en région parisienne&nbsp;: je suis{" "}
+              <Link href="/biographe-versailles-yvelines" className="link">biographe à Versailles et dans les Yvelines</Link>, et
+              aussi <Link href="/biographe-paris" className="link">à Paris et dans les Hauts-de-Seine</Link>. Ailleurs en
+              France, le transport et éventuellement l&apos;hébergement sont à votre charge. Alterner avec des séances en
+              visio réduit ces frais.
+            </p>
           </div>
-          <p className="text-base text-navy-light mt-4">TVA non applicable. Impression et déplacements hors région parisienne en plus.</p>
         </div>
       </section>
 
       <section className="section">
-        <div className="wrap-read space-y-5 text-lg text-navy-light leading-relaxed">
-          <h2 className="h2 mb-6">
-            Ce que vous payez&nbsp;: une heure d&apos;écoute, sept heures d&apos;écriture
-          </h2>
-          <p>
-            Un entretien ne donne pas un chapitre. Les souvenirs arrivent dans le désordre, se répètent, se complètent
-            d&apos;une séance à l&apos;autre. Après chaque rencontre, je reprends mes notes, je vérifie un nom ou une date sur
-            l&apos;enregistrement, je construis le récit et je l&apos;écris en gardant votre ton. Vous le relisez, je corrige.
-          </p>
-          <p>
-            Si votre budget est limité, vous pouvez choisir de raconter une seule période. Vous pouvez juger du résultat avec ces{" "}
-            <Link href="/exemple-biographie-familiale" className="link">exemples de biographies familiales</Link>.
-          </p>
-        </div>
-      </section>
-
-      {/* Comparer les tarifs des biographes */}
-      <section className="section">
-        <div className="wrap-read">
-          <h2 className="h2 mb-6">Tarifs des écrivains biographes&nbsp;: comment comparer&nbsp;?</h2>
-          <div className="grid md:grid-cols-3 gap-6">
-            <div className="bg-white p-6 rounded-card shadow-card">
-              <h3 className="h3 mb-3">À l&apos;heure</h3>
-              <p className="text-navy-light leading-relaxed">C&apos;est mon choix&nbsp;: vous payez le temps réellement passé, séance par séance, sans engagement sur la durée totale.</p>
-            </div>
-            <div className="bg-white p-6 rounded-card shadow-card">
-              <h3 className="h3 mb-3">À la page</h3>
-              <p className="text-navy-light leading-relaxed">Le prix suit la longueur du livre. Vérifiez ce qu&apos;on appelle une «&nbsp;page&nbsp;» et si les entretiens sont comptés en plus.</p>
-            </div>
-            <div className="bg-white p-6 rounded-card shadow-card">
-              <h3 className="h3 mb-3">Au forfait</h3>
-              <p className="text-navy-light leading-relaxed">Un prix fixé d&apos;avance. Demandez combien d&apos;entretiens et de relectures il comprend, et ce qui se passe s&apos;il en faut davantage.</p>
-            </div>
+        <div className="wrap">
+          <h2 className="h2 mb-8">Tarifs des écrivains biographes&nbsp;: comment comparer&nbsp;?</h2>
+          <div className="grid gap-6 md:grid-cols-3 md:gap-10">
+            {PRICING_MODES.map((mode) => (
+              <div key={mode.title}>
+                <h3 className="h3 mb-2">{mode.title}</h3>
+                <p>{mode.text}</p>
+              </div>
+            ))}
           </div>
-          <p className="text-lg text-navy-light leading-relaxed mt-10">
-            Quel que soit le mode de calcul, comparez ce que comprend le prix d&apos;une biographie&nbsp;: le nombre d&apos;entretiens, l&apos;écriture, les relectures avec vous, la mise en page et l&apos;impression. Chez moi, tout est compris dans le tarif horaire, sauf l&apos;impression, réglée directement à l&apos;imprimeur.
-          </p>
-          <p className="text-lg text-navy-light leading-relaxed mt-4">
+          <p className="mt-8 max-w-[720px]">
             Le prix ne fait pas tout&nbsp;: voici{" "}
             <Link href="/conseils/choisir-son-biographe" className="link">comment choisir son biographe</Link>, et ce qui distingue un{" "}
             <Link href="/conseils/biographe-prete-plume-ecrivain-public" className="link">biographe d&apos;un écrivain public ou d&apos;un prête-plume</Link>.
           </p>
-        </div>
-      </section>
-
-      {/* Les Frais Annexes : Présentation sous forme de grille propre */}
-      <section className="section">
-        <div className="wrap">
-          <div className="mb-10">
-            <h2 className="h2 mb-6">Les coûts annexes à prévoir</h2>
-          </div>
-
-          <div className="grid md:grid-cols-2 gap-12">
-            {/* Impression */}
-            <div className="flex gap-6">
-              <div>
-                <h3 className="h3 mb-3">L&apos;impression des livres</h3>
-                <p className="text-navy-light leading-relaxed mb-4">
-                  Ce coût est réglé directement à l&apos;imprimeur à la fin du projet. Le prix dépend du nombre de pages, de photos et de la qualité du papier. En savoir plus&nbsp;:{" "}
-                  <Link href="/conseils/imprimer-sa-biographie" className="link">imprimer sa biographie</Link>.
-                </p>
-                <div className="bg-cream-dark p-5 rounded-card">
-                  <p className="text-base font-bold text-ink mb-2">Exemples de tarifs unitaires :</p>
-                  <ul className="text-base text-navy-light space-y-2">
-                    <li className="flex justify-between">
-                      <span>Livre court (90 pages)</span>
-                      <span className="font-semibold text-ink">~ 17 € / livre</span>
-                    </li>
-                    <li className="flex justify-between border-t border-line pt-2">
-                      <span>Grand livre (460 pages)</span>
-                      <span className="font-semibold text-ink">~ 22 € / livre</span>
-                    </li>
-                  </ul>
-                </div>
-              </div>
-            </div>
-
-            {/* Transport */}
-            <div className="flex gap-6">
-              <div>
-                <h3 className="h3 mb-3">Déplacements</h3>
-                <p className="text-navy-light leading-relaxed mb-4">
-                  Je suis <Link href="/biographe-versailles-yvelines" className="link">biographe à Versailles et dans les Yvelines</Link>,
-                  mais aussi <Link href="/biographe-paris" className="link">à Paris et dans les Hauts-de-Seine</Link>, et je me
-                  déplace dans toute la France.
-                </p>
-                <p className="text-navy-light leading-relaxed">
-                  Si vous résidez en dehors de la région parisienne, les frais de transport (train/voiture) et éventuellement d&apos;hébergement seront à votre charge. Nous pouvons aussi alterner avec des séances en visio pour réduire ces coûts.
-                </p>
-              </div>
-            </div>
-          </div>
         </div>
       </section>
 

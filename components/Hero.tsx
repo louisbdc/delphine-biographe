@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { featuredTestimonial } from "@/lib/data";
 
 export default function Hero() {
   return (
@@ -29,10 +30,9 @@ export default function Hero() {
           <p className="mt-3 text-navy-light">À Versailles, à Paris ou en visio.</p>
           <figure className="mt-5 md:mt-8">
             <blockquote className="font-serif text-[1.25rem] leading-snug text-ink md:text-[1.4rem]">
-              «&nbsp;Delphine a réussi la grande performance de me faire parler […], moi qui ai la réputation
-              d&apos;être un taiseux.&nbsp;»
+              «&nbsp;{featuredTestimonial.excerpt}&nbsp;»
             </blockquote>
-            <figcaption className="mt-1 text-navy-light">A.M.</figcaption>
+            <figcaption className="mt-1 text-navy-light">{featuredTestimonial.author}</figcaption>
           </figure>
         </div>
       </div>
