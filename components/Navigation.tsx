@@ -2,7 +2,8 @@
 
 import Image from 'next/image';
 import Link from 'next/link';
-import { useState } from 'react';
+import { usePathname } from 'next/navigation';
+import { useEffect, useRef, useState } from 'react';
 
 const MENU_ITEMS = [
   { href: '/faire-ecrire-sa-biographie', label: 'Les étapes', desktop: true },
@@ -17,41 +18,65 @@ const MENU_ITEMS = [
 
 export default function Navigation() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
+  const menuButton = useRef<HTMLButtonElement>(null);
+  const pathname = usePathname();
   const closeMenu = () => setIsMenuOpen(false);
+  // Un article de /conseils/… appartient à la rubrique sans être la page du lien : « true » et non « page ».
+  const current = (href: string) => (pathname === href ? 'page' : pathname.startsWith(`${href}/`) ? true : undefined);
+
+  useEffect(() => {
+    if (!isMenuOpen) return;
+    const onKeyDown = (event: KeyboardEvent) => {
+      if (event.key !== 'Escape') return;
+      setIsMenuOpen(false);
+      menuButton.current?.focus();
+    };
+    document.addEventListener('keydown', onKeyDown);
+    return () => document.removeEventListener('keydown', onKeyDown);
+  }, [isMenuOpen]);
 
   return (
     <nav className="sticky top-0 z-50 bg-cream shadow-[0_1px_2px_rgb(34_48_63/0.04),0_4px_12px_rgb(34_48_63/0.04)]">
-      <div className="wrap flex h-[76px] items-center justify-between gap-6">
-        <Link href="/" className="flex items-center gap-3 md:gap-4" onClick={closeMenu}>
-          <Image src="/logo-delphine.png" alt="" width={392} height={259} sizes="92px" priority className="h-12 w-auto md:h-[60px]" />
-          <span className="font-serif text-[17px] font-semibold leading-tight text-ink md:text-[22px]">
-            Delphine de Lapeyrière
-            <span className="hidden font-sans text-sm font-normal text-navy-light md:block">Biographe familiale</span>
+      <div className="wrap flex h-[76px] items-center justify-between gap-4">
+        <Link href="/" className="flex items-center gap-3 lg:shrink-0" onClick={closeMenu}>
+          <Image src="/logo-delphine.png" alt="" width={392} height={259} sizes="92px" priority className="h-12 w-auto md:h-[60px] lg:h-[50px] xl:h-[60px]" />
+          <span className="font-serif text-[17px] font-semibold leading-tight text-ink md:text-[22px] lg:text-[17px] xl:text-[20px]">
+            Delphine de <span className="lg:block">Lapeyrière</span>
           </span>
         </Link>
 
-        <ul className="hidden items-center gap-7 text-[17px] text-ink xl:flex">
+        <ul className="hidden items-center gap-[14px] whitespace-nowrap text-[16px] text-ink lg:flex xl:gap-[22px] xl:text-[17px]">
           {MENU_ITEMS.filter((item) => item.desktop).map((item) => (
             <li key={item.href}>
-              <a href={item.href} className="underline-offset-[6px] hover:underline">
+              <a
+                href={item.href}
+                aria-current={current(item.href)}
+                className="inline-flex min-h-[44px] items-center decoration-2 underline-offset-[6px] hover:underline aria-[current]:font-semibold aria-[current]:underline"
+              >
                 {item.label}
               </a>
             </li>
           ))}
         </ul>
 
-        <a
-          href="tel:+33619426686"
-          className="hidden min-h-11 items-center whitespace-nowrap text-lg font-bold text-ink xl:inline-flex"
-        >
-          06 19 42 66 86
-        </a>
+        <div className="hidden shrink-0 items-center gap-[14px] whitespace-nowrap text-[16px] font-bold lg:flex xl:gap-5 xl:text-[17px]">
+          <a href="tel:+33619426686" className="inline-flex min-h-[44px] items-center text-ink">
+            06 19 42 66 86
+          </a>
+          <Link
+            href="/contact"
+            className="inline-flex min-h-[44px] items-center rounded-full bg-navy px-[16px] text-white transition-colors hover:bg-navy-dark xl:px-5"
+          >
+            Prendre rendez-vous
+          </Link>
+        </div>
 
-        <div className="relative xl:hidden">
+        <div className="relative lg:hidden">
           <button
+            ref={menuButton}
             type="button"
             onClick={() => setIsMenuOpen(!isMenuOpen)}
-            className="min-h-11 rounded-full bg-cream-dark px-5 text-[17px] font-semibold text-ink"
+            className="min-h-[44px] rounded-full bg-cream-dark px-5 text-[17px] font-semibold text-ink"
             aria-expanded={isMenuOpen}
             aria-controls="menu-mobile"
           >
@@ -67,7 +92,8 @@ export default function Navigation() {
                   <a
                     href={item.href}
                     onClick={closeMenu}
-                    className="block rounded-card px-4 py-3 text-lg text-ink hover:bg-cream-dark"
+                    aria-current={current(item.href)}
+                    className="block rounded-card px-4 py-3 text-lg text-ink hover:bg-cream-dark aria-[current]:font-bold"
                   >
                     {item.label}
                   </a>

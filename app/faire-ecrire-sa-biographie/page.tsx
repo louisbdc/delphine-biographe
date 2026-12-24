@@ -2,6 +2,7 @@ import Navigation from "@/components/Navigation";
 import ProcessDiagram from "@/components/ProcessDiagram";
 import Timeline, { type TimelineItem } from "@/components/Timeline";
 import { Metadata } from "next";
+import CallToAction from "@/components/CallToAction";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import FaqSection, { type FaqItem } from "@/components/FaqSection";
 import RelatedLinks from "@/components/RelatedLinks";
@@ -139,24 +140,11 @@ export default function Comment() {
 
       <FaqSection title="Questions fréquentes" items={FAQ_ITEMS} />
 
-      {/* Call to Action */}
-      <section className="section bg-cream-dark text-navy-light">
-        <div className="wrap-read">
-          <h2 className="h2 mb-6">
-            Commençons par un appel
-          </h2>
-          <p className="text-xl mb-8">
-            Vous me parlez de votre projet, je réponds à vos questions. Vous décidez ensuite, sans engagement.
-          </p>
-          <a
-            href="/contact"
-            className="btn-primary"
-          >
-            Me contacter
-          </a>
-        </div>
-      </section>
-          <RelatedLinks
+      <CallToAction title="Commençons par un appel">
+        Vous me parlez de votre projet, je réponds à vos questions. Si vous souhaitez vous lancer, nous fixons la date du premier entretien.
+      </CallToAction>
+
+      <RelatedLinks
         links={[
           { href: "/tarif-biographe", label: "Le tarif d'un écrivain biographe" },
           { href: "/avis", label: "Les avis de celles et ceux que j'ai accompagnés" },

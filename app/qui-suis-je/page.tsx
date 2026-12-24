@@ -2,6 +2,7 @@ import Navigation from "@/components/Navigation";
 import Image from "next/image";
 import { Metadata } from "next";
 import BiographyExcerpts from "@/components/BiographyExcerpts";
+import CallToAction from "@/components/CallToAction";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import RelatedLinks from "@/components/RelatedLinks";
 
@@ -23,6 +24,11 @@ export const metadata: Metadata = {
     images: ["/Delphine.jpg"],
   },
 };
+
+// Point de la frise, centré sur le filet de gauche.
+function Marker() {
+  return <span aria-hidden="true" className="absolute -left-[37px] top-1.5 h-4 w-4 rounded-full bg-navy md:-left-[53px]" />;
+}
 
 export default function QuiSuisJe() {
   return (
@@ -52,12 +58,11 @@ export default function QuiSuisJe() {
       <section className="section-intro">
 
         <div className="wrap">
-          <div className="grid md:grid-cols-12 gap-12 items-center">
+          <div className="grid md:grid-cols-12 gap-8 md:gap-12 items-center">
             {/* Colonne Texte (7 cols) */}
             <div className="md:col-span-7 order-2 md:order-1">
               <h1 className="h1 mb-6">
-                Qui suis-je&nbsp;?{" "}
-                <span className="block mt-3 text-3xl md:text-4xl leading-tight">Delphine de Lapeyrière, biographe familiale</span>
+                Qui suis-je&nbsp;? Le parcours de Delphine de Lapeyrière
               </h1>
               <p className="lead">
                 Écrivain{" "}
@@ -68,7 +73,7 @@ export default function QuiSuisJe() {
 
             {/* Colonne Image (5 cols) - Style Album photo unifié */}
             <div className="md:col-span-5 order-1 md:order-2 relative">
-              <div className="relative z-10 h-[500px] w-full rounded-card overflow-hidden shadow-card">
+              <div className="relative z-10 h-[300px] w-full md:h-[500px] rounded-card overflow-hidden shadow-card">
                 <Image
                   src="/Delphine.jpg"
                   alt="Delphine de Lapeyrière - Biographe familiale"
@@ -84,139 +89,77 @@ export default function QuiSuisJe() {
         </div>
       </section>
 
-      {/* Chapitre 1 : Dévoreuse de livres (Fond Blanc) */}
       <section className="section">
-        <div className="wrap">
-          <div className="flex flex-col md:flex-row gap-16 items-start">
-
-            {/* Colonne Visuelle "Chapitre" */}
-            <div className="md:w-1/3 flex flex-col items-start text-left md:sticky md:top-32">
-              <h2 className="h2 mb-6">Dévoreuse de livres</h2>
-            </div>
-
-            {/* Colonne Récit */}
-            <div className="md:w-2/3 space-y-8 text-lg text-navy-light leading-relaxed">
+        <div className="wrap-read">
+          <h2 className="h2 mb-10">Des livres, des escales et des souvenirs à écrire</h2>
+          <ol className="space-y-12 border-l-2 border-line pl-7 md:pl-10">
+            <li className="relative space-y-4">
+              <Marker />
+              <h3 className="h3">Le bibliobus et le journal secret</h3>
               <p>
-                Dès que j&apos;ai su lire, j&apos;ai dévoré tout ce qui me tombait sous la main, à une vitesse folle paraît-il. Mes parents avaient du mal à suivre et moi je suivais le bibliobus dans tous ses déplacements dans mon quartier.
-              </p>
-
-              <div className="text-ink">
-                <p className="mb-4">
-                  En même temps que la lecture, j&apos;ai commencé à écrire, mon journal secret. Je me revois dans notre maison familiale, j&apos;avais aménagé un petit coin tranquille dans lequel j&apos;avais installé mon bureau. Tous les soirs, consciencieusement j&apos;y consignais ma journée, mes joies, mes états d&apos;âme et aussi le menu de la cantine !
-                </p>
-              </div>
-
-              <div>
-                <p>
-                  Plus tard, j&apos;ai écrit des lettres, des poèmes exprimant mon mal-être, racontant mes chagrins d&apos;amour ou mes révoltes, des nouvelles, un roman même ! Au fil de la vie, mes écrits se sont plus tournés vers les autres. En plus des lettres, à mon mari, mes enfants et ceux que j&apos;aime, je me suis mise à écrire des biographies.
-                </p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Chapitre 2 : Femme de marin (Fond Navy Inversé pour le contraste ou Crème foncé) */}
-      <section className="section bg-cream-dark text-navy-light">
-        {/* <div className="absolute inset-0 opacity-5 bg-[url('/background.png')] bg-cover bg-center mix-blend-overlay overflow-hidden"></div> */}
-
-        <div className="wrap">
-          <div className="flex flex-col md:flex-row-reverse gap-16 items-start">
-
-            {/* Colonne Visuelle "Chapitre" */}
-            <div className="md:w-1/3 flex flex-col items-start text-left md:sticky md:top-32">
-              <h2 className="h2 mb-6">Femme de marin</h2>
-            </div>
-
-            {/* Colonne Récit */}
-            <div className="md:w-2/3 space-y-8 text-lg leading-relaxed">
-              <p>
-                Après des études d&apos;histoire et de communication, j&apos;ai eu une vie de femme de marin remplie de déménagements, d&apos;enfants, de voyages, de destinations exotiques, de rencontres, d&apos;adieux et de retrouvailles.
-              </p>
-
-              <p className="text-xl text-ink font-serif">
-                J&apos;ai le grand bonheur d&apos;avoir un mari merveilleux, six enfants et une belle-fille en or et depuis quelque temps, un trésor de petite-fille.
-              </p>
-
-              <p>
-                Ma vie ne ressemble pas à un grand lac aux eaux calmes. Je n&apos;ai pas suivi mon mari sur toutes les mers du globe mais j&apos;ai vécu quelques tempêtes, de belles accalmies et de magnifiques escales. Nous avons eu la chance d&apos;habiter à Tahiti, en Belgique, en Russie et en Afrique du Sud. J&apos;ai été aussi tour à tour toulonnaise, parisienne, crozonnaise et havraise.
-              </p>
-
-              <div className="bg-white p-8 rounded-card">
-                <p>
-                  Une vie trépidante au cours de laquelle il faut sans cesse se réadapter et qui laisse peu de place à la routine, encore moins à l&apos;écriture d&apos;un grand roman ! Cependant l&apos;écriture ne m&apos;a finalement jamais complètement abandonnée, j&apos;ai toujours éprouvé le besoin de coucher des mots sur le papier et sans écrire de grands romans, ma plume m&apos;a souvent démangée.
-                </p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Chapitre 3 : Plume d'un recueil unique (Fond Crème) */}
-      <section className="section">
-        <div className="wrap">
-          <div className="flex flex-col md:flex-row gap-16 items-start">
-
-            {/* Colonne Visuelle "Chapitre" */}
-            <div className="md:w-1/3 flex flex-col items-start text-left md:sticky md:top-32">
-              <h2 className="h2 mb-6">
-                Plume d&apos;un recueil unique<br />
-                <span className="text-lg font-sans font-normal text-navy-light block mt-2">pour des personnes uniques</span>
-              </h2>
-            </div>
-
-            {/* Colonne Récit */}
-            <div className="md:w-2/3 space-y-8 text-lg text-navy-light leading-relaxed">
-              <p>
-                Quand j&apos;y repense, cette aventure a même démarré lorsque j&apos;avais une dizaine d&apos;années, à la mort de mon arrière-grand-mère. Mon arrière-grand-père nous avait demandé d&apos;écrire les souvenirs que nous avions d&apos;elle. J&apos;avais aimé cet exercice et il m&apos;avait marquée.
+                Dès que j&apos;ai su lire, j&apos;ai dévoré tout ce qui me tombait sous la main, à une vitesse folle
+                paraît-il. Mes parents avaient du mal à suivre et moi je suivais le bibliobus dans tous ses déplacements
+                dans mon quartier.
               </p>
               <p>
-                Quelques années après, à la mort de mes grands-parents cette fois-ci, j&apos;ai voulu leur dédier un recueil, pour garder une trace de leur vie si riche, pour transmettre à mes enfants ce passé qui nous avait construits et qui nous permettait de regarder l&apos;avenir en étant fiers de nos racines.
+                En même temps, j&apos;ai commencé à écrire mon journal secret. Tous les soirs, consciencieusement, j&apos;y
+                consignais ma journée, mes joies, mes états d&apos;âme et aussi le menu de la cantine&nbsp;! Plus tard, il y
+                a eu des lettres, des poèmes, des nouvelles, un roman même&nbsp;!
               </p>
-
-              <div className="flex gap-4 bg-white p-6 rounded-card shadow-card">
-                <p className="text-ink">
-                  Mon seul regret est de ne pas les avoir questionnés plus sur certains événements, certaines décisions qu&apos;ils avaient pu prendre. Ils n&apos;étaient plus là pour me répondre…
-                </p>
-              </div>
-
-              {/* Bloc Formation / Crédibilité */}
-              <div className="mt-12">
-                <div className="flex flex-col md:flex-row gap-6 items-center bg-cream-dark p-8 rounded-card">
-                  <div>
-                    <h3 className="h3 mb-2">Une formation reconnue</h3>
-                    <p className="text-base">
-                      Avant de me lancer et de proposer mes services à un cercle plus élargi que la famille, j&apos;ai suivi la formation <a href="https://plume-academie.com/" target="_blank" rel="noopener noreferrer" className="underline hover:text-navy">Plume Académie</a>{" "}
-                      d&apos;Anne-Sylvie Pinel. Biographe renommée depuis de nombreuses années, sa formation est de grande qualité. J&apos;y ai appris une méthodologie, les différentes manières de conduire un entretien, toutes les facettes de ce métier si passionnant !
-                    </p>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
+            </li>
+            <li className="relative space-y-4">
+              <Marker />
+              <h3 className="h3">Un recueil pour mes grands-parents</h3>
+              <p>
+                J&apos;avais une dizaine d&apos;années à la mort de mon arrière-grand-mère. Mon arrière-grand-père nous avait
+                demandé d&apos;écrire les souvenirs que nous avions d&apos;elle. J&apos;avais aimé cet exercice et il
+                m&apos;avait marquée.
+              </p>
+              <p>
+                Quelques années après, à la mort de mes grands-parents cette fois-ci, j&apos;ai voulu leur dédier un recueil,
+                pour transmettre à mes enfants ce passé qui nous avait construits. Mon seul regret est de ne pas les avoir
+                questionnés plus. Ils n&apos;étaient plus là pour me répondre…
+              </p>
+            </li>
+            <li className="relative space-y-4">
+              <Marker />
+              <h3 className="h3">Une vie de femme de marin</h3>
+              <blockquote className="font-serif text-[1.5rem] leading-snug text-ink md:text-[1.9rem]">
+                Ma vie ne ressemble pas à un grand lac aux eaux calmes.
+              </blockquote>
+              <p>
+                Après des études d&apos;histoire et de communication, j&apos;ai eu une vie remplie de déménagements,
+                d&apos;enfants, de voyages, de rencontres, d&apos;adieux et de retrouvailles. Nous avons eu la chance
+                d&apos;habiter à Tahiti, en Belgique, en Russie et en Afrique du Sud. J&apos;ai été aussi tour à tour
+                toulonnaise, parisienne, crozonnaise et havraise.
+              </p>
+              <p>
+                J&apos;ai le grand bonheur d&apos;avoir un mari merveilleux, six enfants et une belle-fille en or et depuis
+                quelque temps, un trésor de petite-fille. Cette vie trépidante laisse peu de place à l&apos;écriture d&apos;un
+                grand roman&nbsp;! Mais ma plume m&apos;a souvent démangée.
+              </p>
+            </li>
+            <li className="relative space-y-4">
+              <Marker />
+              <h3 className="h3">La Plume Académie</h3>
+              <p>
+                Avant de proposer mes services à un cercle plus élargi que la famille, j&apos;ai suivi la formation{" "}
+                <a href="https://plume-academie.com/" target="_blank" rel="noopener noreferrer" className="link">Plume Académie</a>{" "}
+                d&apos;Anne-Sylvie Pinel, biographe depuis de nombreuses années. J&apos;y ai appris une méthodologie, les
+                différentes manières de conduire un entretien, toutes les facettes de ce métier si passionnant&nbsp;!
+              </p>
+            </li>
+          </ol>
         </div>
       </section>
 
       <BiographyExcerpts />
 
-      {/* CTA Final */}
-      <section className="section">
-        <div className="wrap-read">
-          <h2 className="h2 mb-6">
-            Et vous, qu&apos;aimeriez-vous raconter&nbsp;?
-          </h2>
-          <p className="text-xl text-navy-light mb-10 leading-relaxed">
-            Appelez-moi ou écrivez-moi&nbsp;: nous faisons connaissance, sans engagement.
-          </p>
-          <a
-            href="/contact"
-            className="btn-primary"
-          >
-            Me contacter
-          </a>
-        </div>
-      </section>
-          <RelatedLinks
+      <CallToAction title="Et vous, qu'aimeriez-vous raconter ?">
+        Quelques mots au téléphone suffisent pour commencer. Nous nous retrouvons ensuite autour d&apos;un café ou en visio, et vous voyez si le courant passe.
+      </CallToAction>
+
+      <RelatedLinks
         links={[
           { href: "/faire-ecrire-sa-biographie", label: "Comment faire écrire sa biographie" },
           { href: "/avis", label: "Les avis sur mon travail de biographe" },

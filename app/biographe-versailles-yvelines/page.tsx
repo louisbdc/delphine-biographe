@@ -1,5 +1,6 @@
 import Navigation from "@/components/Navigation";
 import { Metadata } from "next";
+import CallToAction from "@/components/CallToAction";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import FaqSection, { type FaqItem } from "@/components/FaqSection";
 import RelatedLinks from "@/components/RelatedLinks";
@@ -115,19 +116,9 @@ export default function BiographeVersaillesYvelines() {
 
       <FaqSection title="Questions fréquentes" items={FAQ_ITEMS} />
 
-      <section className="section bg-cream-dark">
-        <div className="wrap-read">
-          <h2 className="h2 mb-6">Parlons de votre projet</h2>
-          <p className="text-xl text-navy-light mb-8">
-            Appelez-moi au{" "}
-            <a href="tel:+33619426686" className="text-ink font-semibold underline underline-offset-4 hover:text-navy-dark whitespace-nowrap">
-              06 19 42 66 86
-            </a>{" "}
-            ou écrivez-moi pour fixer un premier rendez-vous.
-          </p>
-          <a href="/contact" className="btn-primary">Prendre rendez-vous</a>
-        </div>
-      </section>
+      <CallToAction title="Parlons de votre projet">
+        Après votre appel, nous choisissons un jour pour nous rencontrer, à Versailles ou ailleurs dans les Yvelines.
+      </CallToAction>
 
       <RelatedLinks
         links={[

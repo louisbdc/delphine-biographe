@@ -109,7 +109,7 @@ export default async function ArticlePage({ params }: Props) {
             <div className={PROSE}>{article.content}</div>
 
             <div className="mt-16 p-8 bg-cream-dark rounded-card">
-              <p className="h3 mb-6">Envie de transmettre votre histoire ?</p>
+              <p className="h3 mb-6">{article.callToAction}</p>
               <Link
                 href="/contact"
                 className="btn-primary"
