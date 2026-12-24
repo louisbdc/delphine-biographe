@@ -97,7 +97,7 @@ export default async function ArticlePage({ params }: Props) {
               Par <Link href="/qui-suis-je" className="link">Delphine de Lapeyrière</Link>, biographe familiale ·{" "}
               {updated ? "mis à jour le" : "publié le"}{" "}
               <time dateTime={updated ?? article.datePublished}>{formatDate(updated ?? article.datePublished)}</time>{" "}
-              · <Link href="/conseils" className="link">Tous les conseils</Link>
+              · <Link href="/conseils" className="link whitespace-nowrap">Tous les conseils</Link>
             </p>
             <Image
               src={article.image}

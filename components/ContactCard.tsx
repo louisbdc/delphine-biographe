@@ -58,7 +58,7 @@ export default function ContactCard({ className = "", title = "Prendre rendez-vo
   };
 
   return (
-    <div className={`grid items-start gap-10 md:grid-cols-[1.05fr_1fr] md:gap-[72px] ${className}`}>
+    <div className={`grid items-start gap-10 lg:grid-cols-[1.05fr_1fr] lg:gap-[72px] ${className}`}>
       <div>
         <Heading className="mb-6 h2">{title}</Heading>
         <p className="mb-4">

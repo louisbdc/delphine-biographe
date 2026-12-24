@@ -15,7 +15,7 @@ export default function MentionsLegales() {
       <div className="section-intro">
         <div className="wrap-read">
           <h1 className="h1 mb-8">
-            Mentions Légales
+            Mentions légales
           </h1>
 
           <div className="bg-white rounded-card shadow-card p-8 md:p-12 space-y-8 text-base-lg">
@@ -45,7 +45,7 @@ export default function MentionsLegales() {
                   <strong>Email :</strong>{" "}
                   <a
                     href="mailto:delphine.biographe@gmail.com"
-                    className="text-navy-dark hover:text-ink transition-colors underline-offset-4 hover:underline"
+                    className="link"
                   >
                     delphine.biographe@gmail.com
                   </a>
@@ -109,7 +109,7 @@ export default function MentionsLegales() {
                 suivante&nbsp;:{" "}
                 <a
                   href="mailto:delphine.biographe@gmail.com"
-                  className="text-navy-dark hover:text-ink transition-colors underline-offset-4 hover:underline"
+                  className="link"
                 >
                   delphine.biographe@gmail.com
                 </a>
@@ -169,7 +169,7 @@ export default function MentionsLegales() {
                 nous contacter à l’adresse&nbsp;:{" "}
                 <a
                   href="mailto:delphine.biographe@gmail.com"
-                  className="text-navy-dark hover:text-ink transition-colors underline-offset-4 hover:underline"
+                  className="link"
                 >
                   delphine.biographe@gmail.com
                 </a>

@@ -35,7 +35,7 @@ const FAQ_ITEMS: FaqItem[] = [
   {
     question: "Combien coûte une biographie offerte ?",
     answer:
-      "Mon tarif est de 55 € de l’heure, réglé séance par séance : environ 4 400 € pour un récit ciblé, 6 600 € à 8 800 € pour une biographie complète, hors impression.",
+      "Mon tarif est de 55 € de l’heure, réglé séance par séance : environ 4 400 € pour un récit ciblé, 6 600 € à 8 800 € pour une biographie complète, hors impression.",
   },
   {
     question: "Mon parent pourra-t-il relire son livre ?",
@@ -45,7 +45,7 @@ const FAQ_ITEMS: FaqItem[] = [
   {
     question: "Peut-on offrir un exemplaire à chaque membre de la famille ?",
     answer:
-      "Oui. À la fin, vous commandez à l’imprimeur le nombre d’exemplaires que vous souhaitez, pour environ 17 € à 22 € par livre selon le nombre de pages.",
+      "Oui. À la fin, vous commandez à l’imprimeur le nombre d’exemplaires que vous souhaitez, pour environ 17 € à 22 € par livre selon le nombre de pages.",
   },
 ];
 

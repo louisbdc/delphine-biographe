@@ -73,7 +73,7 @@ export default function QuiSuisJe() {
 
             {/* Colonne Image (5 cols) - Style Album photo unifié */}
             <div className="md:col-span-5 order-1 md:order-2 relative">
-              <div className="relative z-10 h-[300px] w-full md:h-[500px] rounded-card overflow-hidden shadow-card">
+              <div className="relative z-10 h-[300px] w-full max-md:max-h-[45vh] md:h-[500px] rounded-card overflow-hidden shadow-card">
                 <Image
                   src="/Delphine.jpg"
                   alt="Delphine de Lapeyrière - Biographe familiale"

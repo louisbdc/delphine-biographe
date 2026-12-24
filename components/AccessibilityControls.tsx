@@ -73,7 +73,7 @@ export default function AccessibilityControls() {
       <button
         onClick={decreaseText}
         className="hover:text-white font-bold min-w-[44px] min-h-[44px] inline-flex items-center justify-center rounded transition-colors"
-        aria-label="Diminuer la taille du texte"
+        aria-label="A- : diminuer la taille du texte"
         title="Réduire le texte"
       >
         A-
@@ -81,7 +81,7 @@ export default function AccessibilityControls() {
       <button
         onClick={resetText}
         className="hover:text-white font-bold min-w-[44px] min-h-[44px] inline-flex items-center justify-center rounded transition-colors"
-        aria-label="Taille du texte par défaut"
+        aria-label="A : taille du texte par défaut"
         title="Taille par défaut"
       >
         A
@@ -89,7 +89,7 @@ export default function AccessibilityControls() {
       <button
         onClick={increaseText}
         className="hover:text-white font-bold min-w-[44px] min-h-[44px] inline-flex items-center justify-center rounded transition-colors"
-        aria-label="Augmenter la taille du texte"
+        aria-label="A+ : augmenter la taille du texte"
         title="Agrandir le texte"
       >
         A+

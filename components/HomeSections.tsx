@@ -19,10 +19,10 @@ export function Steps() {
 }
 
 const PRICES = [
-  { label: "Une séance (8 h)", detail: null, price: "440 €" },
-  { label: "Récit ciblé", detail: "une dizaine de séances", price: "≈ 4 400 €" },
-  { label: "Biographie complète", detail: "15 à 20 séances", price: "6 600 – 8 800 €" },
-  { label: "Impression", detail: "par livre, selon les pages", price: "17 – 22 €" },
+  { label: "Une séance (8 h)", detail: null, price: "440 €" },
+  { label: "Récit ciblé", detail: "une dizaine de séances", price: "≈ 4 400 €" },
+  { label: "Biographie complète", detail: "15 à 20 séances", price: "6 600 – 8 800 €" },
+  { label: "Impression", detail: "par livre, selon les pages", price: "17 – 22 €" },
 ];
 
 export function Pricing() {

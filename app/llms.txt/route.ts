@@ -19,10 +19,10 @@ const CONTENT = `# Delphine de Lapeyrière, biographe familiale
 - E-mail : delphine.biographe@gmail.com
 
 ## Tarif
-- 55 € de l’heure. Une séance = 1 h d’entretien + 7 h d’écriture, soit 440 €, réglée en avance.
-- Récit ciblé sur une période : une dizaine de séances, environ 4 400 €.
-- Biographie complète : 15 à 20 séances, 6 600 € à 8 800 €.
-- En plus : l’impression (environ 17 € à 22 € par livre) et les déplacements hors région parisienne.
+- 55 € de l’heure. Une séance = 1 h d’entretien + 7 h d’écriture, soit 440 €, réglée en avance.
+- Récit ciblé sur une période : une dizaine de séances, environ 4 400 €.
+- Biographie complète : 15 à 20 séances, 6 600 € à 8 800 €.
+- En plus : l’impression (environ 17 € à 22 € par livre) et les déplacements hors région parisienne.
 - Le premier contact est gratuit et sans engagement.
 
 ## Pages
