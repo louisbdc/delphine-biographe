@@ -46,7 +46,7 @@ export const discours: Article[] = [
 
         <h2>Garder ces textes</h2>
         <p>Rassemblez les hommages lus ce jour-là, les lettres reçues, quelques photos. Plus tard, quand la peine le permettra, ils formeront le noyau d’un recueil. J’ai moi-même dédié un recueil à mes grands-parents, pour garder une trace de leur vie. La méthode pour <Link href="/conseils/ecrire-l-histoire-de-sa-famille" className={link}>écrire l’histoire de sa famille</Link> pourra vous guider.</p>
-        <p>Pour une fête plutôt qu’un adieu, la trame du <Link href="/conseils/discours-anniversaire-80-ans" className={link}>discours d’anniversaire</Link> ou celle du <Link href="/conseils/discours-depart-retraite" className={link}>départ à la retraite</Link> conviendra mieux.</p>
+        <p>Pour une fête plutôt qu’un adieu, la trame du <Link href="/conseils/discours-anniversaire-80-ans" className={link}>discours d’anniversaire</Link> ou celle du <Link href="/conseils/discours-depart-retraite" className={link}>discours de départ à la retraite</Link> conviendra mieux.</p>
       </>
     ),
     callToAction: "Quelques pages d’hommage peuvent devenir un livre de mémoire.",
@@ -149,7 +149,7 @@ export const discours: Article[] = [
 
         <h2>Préparer la matière</h2>
         <p>Une semaine avant, posez quelques <Link href="/conseils/questions-a-poser-a-ses-grands-parents" className={link}>questions</Link> à la personne fêtée, sous un prétexte quelconque. Vous récolterez bien plus que le nécessaire. Gardez tout&nbsp;: c’est peut-être le début d’un <Link href="/conseils/cadeau-80-ans" className={link}>cadeau pour ses 80 ans</Link> d’une autre ampleur.</p>
-        <p>D’autres occasions ont leur trame&nbsp;: le <Link href="/conseils/discours-depart-retraite" className={link}>départ à la retraite</Link> et l’<Link href="/conseils/eloge-funebre" className={link}>éloge funèbre</Link>.</p>
+        <p>D’autres occasions ont leur trame&nbsp;: le <Link href="/conseils/discours-depart-retraite" className={link}>discours de départ à la retraite</Link> et l’<Link href="/conseils/eloge-funebre" className={link}>éloge funèbre</Link>.</p>
       </>
     ),
     callToAction: "Le discours fait sourire un soir, le livre reste.",
