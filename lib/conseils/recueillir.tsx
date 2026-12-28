@@ -407,7 +407,7 @@ export const recueillir: Article[] = [
     ),
     callToAction: "Quelle histoire de votre famille ne doit pas se perdre ?",
     related: [
-      { href: "/pourquoi-ecrire-ses-memoires", label: "Pourquoi écrire ses mémoires" },
+      { href: "/pourquoi-ecrire-ses-memoires", label: "Transmettre son histoire : quatre bonnes raisons d’écrire" },
       { href: "/conseils/lettre-a-ses-enfants", label: "Écrire une lettre à ses enfants" },
       { href: "/conseils/recettes-de-famille-livre", label: "Faire un livre de recettes de famille" },
       { href: "/conseils/ecrire-l-histoire-de-sa-famille", label: "Écrire l’histoire de sa famille" },
@@ -549,7 +549,7 @@ export const recueillir: Article[] = [
       { href: "/conseils/transmission-familiale", label: "La transmission familiale" },
       { href: "/conseils/capsule-temporelle-famille", label: "Préparer une capsule temporelle" },
       { href: "/conseils/ecrire-un-temoignage", label: "Écrire un témoignage" },
-      { href: "/pourquoi-ecrire-ses-memoires", label: "Pourquoi écrire ses mémoires" },
+      { href: "/pourquoi-ecrire-ses-memoires", label: "Transmettre son histoire : quatre bonnes raisons d’écrire" },
     ],
   },
   {
