@@ -29,7 +29,7 @@ const FAQ_ITEMS: FaqItem[] = [
   {
     question: "Quel est le tarif d’un écrivain privé ?",
     answer:
-      "Écrivain privé, écrivain biographe ou biographe familial désignent le même métier : écrire le livre de votre vie à partir de vos souvenirs. Mon tarif est de 55 € de l’heure, soit 440 € par séance de 8 heures. Selon les professionnels, le prix est calculé à l’heure, à la page ou au forfait : pour comparer, regardez toujours ce que comprend le prix (entretiens, écriture, relectures, mise en page, impression).",
+      "Écrivain privé, biographe privé, écrivain biographe ou biographe familial désignent le même métier : écrire le livre de votre vie à partir de vos souvenirs. Mon tarif est de 55 € de l’heure, soit 440 € par séance de 8 heures. Selon les professionnels, le prix est calculé à l’heure, à la page ou au forfait : pour comparer, regardez toujours ce que comprend le prix (entretiens, écriture, relectures, mise en page, impression).",
   },
   {
     question: "Pourquoi un tarif à la séance plutôt qu’un forfait ?",

@@ -387,7 +387,7 @@ const firstArticles: Article[] = [
     ),
     callToAction: "Vous avez les souvenirs, mais vous préférez les raconter ?",
     related: [
-      { href: "/pourquoi-ecrire-ses-memoires", label: "Pourquoi écrire ses mémoires" },
+      { href: "/pourquoi-ecrire-ses-memoires", label: "Transmettre son histoire : quatre bonnes raisons d’écrire" },
       { href: "/conseils/ecrire-l-histoire-de-sa-famille", label: "Écrire l’histoire de sa famille" },
       { href: "/conseils/biographie-autobiographie-memoires", label: "Biographie, autobiographie, mémoires : la différence" },
       { href: "/conseils/imprimer-sa-biographie", label: "Imprimer sa biographie" },

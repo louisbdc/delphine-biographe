@@ -10,7 +10,7 @@ Sources : Search Console (90 j, déc. 2026), Google Keyword Planner (France, vol
 | `/pourquoi-ecrire-ses-memoires` | écrire ses mémoires (210) | raconter sa vie (70), transmettre son histoire |
 | `/offrir-une-biographie` | offrir une biographie (10) | bon cadeau biographie. Cadeau grands-parents : voir l'article |
 | `/faire-ecrire-sa-biographie` | faire écrire sa biographie (40) | biographe à domicile |
-| `/tarif-biographe` | tarif écrivain biographe (GSC : 1re requête) | tarif biographe (30), prix d'une biographie, combien coûte une biographie, tarif écrivain privé, écrivain public tarif (50) |
+| `/tarif-biographe` | tarif écrivain biographe (GSC : 1re requête) | tarif biographe (30), prix d'une biographie, combien coûte une biographie, tarif écrivain privé, biographe privé, écrivain public tarif (50) |
 | `/biographe-versailles-yvelines` | biographe Versailles, biographe Yvelines (volume non mesurable, demande locale) | villes des Yvelines |
 | `/biographe-paris` | biographe Paris (210) | Hauts-de-Seine, 92 |
 | `/exemple-biographie-familiale` | exemple de biographie (140), exemple biographie (50) | extrait de biographie, exemple de biographie familiale |
