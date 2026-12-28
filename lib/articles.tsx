@@ -310,7 +310,7 @@ const firstArticles: Article[] = [
     featured: true,
     title: "Comment écrire ses mémoires ou un livre sur sa vie ?",
     description:
-      "Écrire un livre sur sa vie : par où commencer, quel plan suivre, comment trouver le ton et mener le récit à son terme. La méthode pas à pas d’une biographe familiale.",
+      "Écrire un livre sur sa vie : par où commencer, quel plan suivre, comment trouver le ton et mener le récit à son terme. La méthode d’une biographe familiale.",
     datePublished: "2026-12-16",
     dateModified: "2026-12-24",
     image: "/to_not_forget.jpg",
@@ -719,7 +719,7 @@ const firstArticles: Article[] = [
     group: "offrir",
     title: "Cadeau de noces d’or pour ses parents : 8 idées",
     description:
-      "Quel cadeau offrir à ses parents pour leurs noces d’or ? 8 idées pour 50 ans de mariage, autour de leur histoire, à préparer en famille, et les questions à leur poser.",
+      "Quel cadeau offrir à ses parents pour leurs noces d’or ? 8 idées pour 50 ans de mariage, autour de leur histoire, et les questions à leur poser.",
     datePublished: "2026-12-23",
     image: "/present_to_offer.jpg",
     imageAlt: "Une femme aux cheveux gris et deux enfants se tiennent la main sur un chemin",

@@ -8,7 +8,7 @@ const MIN_INBOUND = 3;
 // Pages liées mais volontairement hors du sitemap.
 const UNLISTED = ["/mentions-legales"];
 // Au-delà, Google coupe le texte dans ses résultats.
-const LENGTHS = { title: [20, 65], description: [70, 170] };
+const LENGTHS = { title: [20, 65], description: [70, 165] };
 
 const sitemap = readFileSync(`${OUT}/sitemap.xml.body`, "utf8");
 const paths = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(([, url]) => url.replace(BASE, "") || "/");
