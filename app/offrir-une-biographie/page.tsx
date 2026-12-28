@@ -10,7 +10,7 @@ import RelatedLinks from "@/components/RelatedLinks";
 
 export const metadata: Metadata = {
   title: { absolute: "Offrir une biographie à ses parents ou grands-parents" },
-  description: "Offrir le livre de leur vie à ses parents ou grands-parents : des entretiens chez eux, un récit qu’ils relisent chapitre par chapitre, un livre pour toute la famille.",
+  description: "Offrir le livre de leur vie à ses parents ou grands-parents : des entretiens chez eux, un récit relu chapitre par chapitre, un livre pour toute la famille.",
   alternates: { canonical: "/offrir-une-biographie" },
   openGraph: {
     title: "Offrir une biographie à ses parents ou grands-parents",

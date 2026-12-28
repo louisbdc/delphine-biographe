@@ -306,7 +306,7 @@ export const recueillir: Article[] = [
         <p>Une période vide est une information. Elle peut signaler des années heureuses, dont il n’y a rien à dire, ou au contraire un silence. Ne forcez pas la réponse, notez la question.</p>
 
         <h2>À offrir ou à garder</h2>
-        <p>Recopiée au propre et illustrée de photos, la frise fait un beau cadeau de <Link href="/conseils/cadeau-depart-retraite" className={link}>départ à la retraite</Link> ou d’anniversaire. Elle sert aussi de support à la conversation&nbsp;: c’est autour d’elle que se posent le mieux les <Link href="/conseils/questions-a-poser-a-ses-grands-parents" className={link}>questions aux grands-parents</Link>.</p>
+        <p>Recopiée au propre et illustrée de photos, la frise fait un beau <Link href="/conseils/cadeau-depart-retraite" className={link}>cadeau de départ à la retraite</Link> ou d’anniversaire. Elle sert aussi de support à la conversation&nbsp;: c’est autour d’elle que se posent le mieux les <Link href="/conseils/questions-a-poser-a-ses-grands-parents" className={link}>questions aux grands-parents</Link>.</p>
         <p>Les blancs se comblent parfois dans les papiers&nbsp;: reprenez vos <Link href="/conseils/archives-familiales" className={link}>archives familiales</Link>, un <Link href="/conseils/livre-genealogique" className={link}>livre généalogique</Link> commencé par un cousin, ou les traces d’un <Link href="/conseils/retrouver-parcours-militaire" className={link}>parcours militaire</Link>.</p>
       </>
     ),
