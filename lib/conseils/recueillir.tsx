@@ -535,7 +535,7 @@ export const recueillir: Article[] = [
         <p>Résistez aux généralités sur les filles et les garçons. Écrivez à cette personne-là&nbsp;: sa manière d’entrer dans une pièce, sa colère de ses huit ans, ce qu’elle ou il vous a appris. Une lettre pour un mariage, une naissance ou un départ gagne à parler peu de l’événement et beaucoup de celui qui le vit.</p>
 
         <h2>Lettre à sa mère ou à son père</h2>
-        <p>Le remerciement y a sa place, la nuance aussi. Vous pouvez dire votre gratitude sans prétendre que tout fut simple. Si votre parent n’est plus là, la lettre garde son sens&nbsp;: beaucoup trouvent un apaisement à l’écrire, sans autre destinataire qu’eux-mêmes. Pour une cérémonie, voyez plutôt comment <Link href="/conseils/eloge-funebre" className={link}>écrire un éloge funèbre</Link>.</p>
+        <p>Le remerciement y a sa place, la nuance aussi. Vous pouvez dire votre gratitude sans prétendre que tout fut simple. Si votre parent n’est plus là, la lettre garde son sens&nbsp;: beaucoup trouvent un apaisement à l’écrire, sans autre destinataire qu’eux-mêmes. Vous trouverez des exemples dans l’article <Link href="/conseils/lettre-a-ma-mere-a-mon-pere" className={link}>lettre à ma mère, à mon père</Link>. Pour une cérémonie, voyez plutôt comment <Link href="/conseils/eloge-funebre" className={link}>écrire un éloge funèbre</Link>.</p>
 
         <h2>Les maladresses à éviter</h2>
         <p>La liste de recommandations, le reproche glissé entre deux compliments, la comparaison avec un frère ou une sœur. Laissez reposer la lettre une nuit, puis relisez-la en vous mettant à la place de celui qui l’ouvrira seul, un soir.</p>
@@ -603,6 +603,71 @@ export const recueillir: Article[] = [
       { href: "/conseils/cadeau-personne-agee", label: "Cadeau pour une personne âgée" },
       { href: "/conseils/enregistrer-retranscrire-entretien", label: "Retranscrire un entretien audio" },
       { href: "/conseils/questions-a-poser-a-ses-grands-parents", label: "Questions à poser à ses grands-parents" },
+    ],
+  },
+  {
+    slug: "lettre-a-ma-mere-a-mon-pere",
+    group: "recueillir",
+    title: "Lettre à ma mère, à mon père : 5 exemples pour l’écrire",
+    description:
+      "Écrire une lettre à sa mère ou à son père, pour un anniversaire, pour dire merci, pour renouer ou après un décès : cinq exemples et une trame simple.",
+    datePublished: "2026-12-31",
+    intro:
+      "Pour écrire à sa mère ou à son père, commencez par un souvenir que vous seul pouvez raconter. Dites ensuite ce que vous en gardez, puis ce que vous souhaitez pour la suite. Voici cinq lettres courtes, à adapter à votre histoire.",
+    content: (
+      <>
+        <h2>Lettre à ma mère, pour dire merci</h2>
+        <blockquote>
+          <p>Maman, je viens de recoudre un bouton, et j’ai tiré la langue comme toi. J’ai ri tout haut, dans ma cuisine. Je ne t’ai jamais remerciée pour les choses minuscules&nbsp;: les cahiers recouverts, les trajets sous la pluie, les soupes que je n’aimais pas. Alors voilà. Merci pour tout ce que j’ai mis si longtemps à voir.</p>
+        </blockquote>
+
+        <h2>Lettre à mon père, pour son anniversaire</h2>
+        <blockquote>
+          <p>Papa, tu vas dire qu’il ne fallait rien t’offrir. C’est donc une lettre. Je voulais te raconter le jour où tu m’as laissé conduire dans le champ. Tu avais très peur, et tu regardais par la fenêtre en sifflotant. C’est ce jour-là que j’ai compris ce qu’est la confiance. Bon anniversaire. Raconte-moi, toi, ton premier volant.</p>
+        </blockquote>
+
+        <h2>Lettre à ma mère, pour renouer</h2>
+        <blockquote>
+          <p>Maman, cela fait longtemps. Je ne reviens pas sur ce qui s’est dit&nbsp;; nous avons chacune et chacun notre version. Je t’écris parce que j’ai entendu ta chanson à la radio et que je n’ai pas éteint. Si tu le veux, je t’appelle dimanche. Si tu préfères écrire, j’attendrai.</p>
+        </blockquote>
+
+        <h2>Lettre à mon père, que je n’ai jamais su lui dire</h2>
+        <blockquote>
+          <p>Papa, chez nous, ces choses-là ne se disaient pas. Je les écris. J’ai été fier de toi bien plus souvent que tu ne l’as cru. Je t’ai vu perdre ton travail et te lever quand même. Je t’ai vu demander pardon à maman. J’essaie de faire comme toi.</p>
+        </blockquote>
+
+        <h2>Lettre à ma mère décédée</h2>
+        <blockquote>
+          <p>Maman, je t’écris sans adresse. Les enfants vont bien. L’aînée a ton menton et ton caractère. J’ai gardé ton manteau&nbsp;; je ne le porte pas, je le salue. Je voulais te dire que nous avons ri hier, tous ensemble, pour la première fois. J’ai pensé que tu aimerais le savoir.</p>
+        </blockquote>
+        <p>Pour un texte destiné à être lu devant d’autres, voyez l’<Link href="/conseils/texte-hommage-mere" className={link}>hommage à sa mère</Link> ou l’<Link href="/conseils/texte-hommage-pere" className={link}>hommage à son père</Link>.</p>
+
+        <h2>La trame, en quatre temps</h2>
+        <ol>
+          <li><strong>L’occasion</strong>&nbsp;: pourquoi écrivez-vous aujourd’hui&nbsp;?</li>
+          <li><strong>Le souvenir</strong>&nbsp;: une scène, une seule.</li>
+          <li><strong>Ce qu’il vous a laissé</strong>&nbsp;: un geste, une force, une question.</li>
+          <li><strong>L’ouverture</strong>&nbsp;: une invitation, un vœu ou une question à laquelle répondre.</li>
+        </ol>
+
+        <h2>Ce qu’il vaut mieux éviter</h2>
+        <ul>
+          <li>Le reproche caché dans un compliment.</li>
+          <li>Les formules toutes faites, que votre parent ne reconnaîtrait pas.</li>
+          <li>La lettre écrite sous le coup de la colère. Attendez une nuit.</li>
+        </ul>
+
+        <h2>Et s’il ou elle répondait&nbsp;?</h2>
+        <p>Terminez par une question simple&nbsp;: «&nbsp;Comment était ta chambre d’enfant&nbsp;?&nbsp;» Beaucoup de parents répondent plus volontiers par écrit que de vive voix. Vous trouverez d’autres idées dans les <Link href="/conseils/questions-a-poser-a-ses-grands-parents" className={link}>questions à poser à ses parents et grands-parents</Link>. Et si vous écrivez dans l’autre sens, voici la <Link href="/conseils/lettre-a-ses-enfants" className={link}>lettre à ses enfants</Link>.</p>
+      </>
+    ),
+    callToAction: "Une réponse à votre lettre ? Ce pourrait être le premier chapitre.",
+    related: [
+      { href: "/conseils/lettre-a-ses-enfants", label: "Écrire une lettre à ses enfants" },
+      { href: "/conseils/questions-a-poser-a-ses-grands-parents", label: "Questions à poser à ses grands-parents" },
+      { href: "/conseils/cadeau-fete-des-meres", label: "Cadeau de fête des mères" },
+      { href: "/conseils/cadeau-fete-des-peres", label: "Cadeau de fête des pères" },
+      { href: "/offrir-une-biographie", label: "Offrir une biographie à ses parents" },
     ],
   },
 ];

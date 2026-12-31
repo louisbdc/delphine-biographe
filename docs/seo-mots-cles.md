@@ -1,7 +1,7 @@
 # Carte des mots-clés — un mot-clé principal par page
 
 Règle : une requête = une seule page. Avant de créer une page ou un article, vérifier ici que son mot-clé n'est pas déjà pris.
-Sources : Search Console (90 j, déc. 2026), Google Keyword Planner (France, volumes mensuels moyens, déc. 2025 – nov. 2026), Google Trends.
+Sources : Search Console (90 j, déc. 2026), Google Keyword Planner (France, volumes mensuels moyens, déc. 2025 – nov. 2026), Google Trends, BotSEO (31/12/2026).
 
 | Page | Mot-clé principal (volume/mois) | Variantes autorisées sur la page |
 |---|---|---|
@@ -49,7 +49,7 @@ Sources : Search Console (90 j, déc. 2026), Google Keyword Planner (France, vol
 | `/conseils/transmission-familiale` | transmission intergénérationnelle (170) | transmission familiale (90), mémoire familiale (70), transmettre ses souvenirs (GSC) |
 | `/conseils/recettes-de-famille-livre` | recette de famille livre (20) | livre de recettes de famille |
 | `/conseils/retrouver-parcours-militaire` | retrouver parcours militaire (non mesuré, suggestion Google) | parcours militaire de mon grand-père |
-| `/conseils/lettre-a-ses-enfants` | lettre à mon fils (210) | lettre à ma mère (170), à mon père (90), à ma fille |
+| `/conseils/lettre-a-ses-enfants` | lettre à mon fils (210) | lettre à ma fille |
 | `/conseils/atelier-reminiscence` | atelier mémoire EHPAD (210) | atelier réminiscence (110) |
 | `/conseils/cadeau-grand-mere` | cadeau mamie (6 600), cadeau grand-mère (5 400) | cadeau original grand-mère (140) |
 | `/conseils/cadeau-grand-pere` | cadeau grand-père (2 400) | cadeau papi (880) |
@@ -62,7 +62,17 @@ Sources : Search Console (90 j, déc. 2026), Google Keyword Planner (France, vol
 | `/conseils/cadeau-fete-des-peres` | cadeau fête des pères original (2 400) | — |
 | `/conseils/cadeau-parents-qui-ont-tout` | cadeau pour ses parents (260) | cadeau commun parents (170), parents qui ont tout (10) |
 | `/conseils/cadeau-noel-grands-parents` | cadeau Noël grands-parents (480) | idée cadeau Noël grands-parents (320) |
-| `/conseils/eloge-funebre` | éloge funèbre (720) | texte hommage grand-mère (50), grand-père (10) |
+| `/conseils/eloge-funebre` | éloge funèbre (720) | discours d’enterrement. Les textes par lien de parenté ont leur page |
+| `/conseils/texte-hommage-personne-decedee` | texte court pour rendre hommage à une personne décédée (4 400) | texte pour rendre hommage à quelqu’un (390) |
+| `/conseils/texte-hommage-pere` | texte hommage à mon père décédé (720) | hommage à mon papa (170) |
+| `/conseils/texte-hommage-mere` | texte hommage à ma mère décédée (480) | texte hommage maman décédée (170) |
+| `/conseils/texte-hommage-grand-mere` | texte hommage à ma grand-mère décédée (390) | grand-père (70) |
+| `/conseils/texte-hommage-frere-soeur` | texte hommage à ma sœur décédée (390) | frère (210) |
+| `/conseils/texte-hommage-mari-femme` | texte hommage à mon mari décédé (320) | épouse |
+| `/conseils/texte-hommage-oncle-tante` | texte hommage à ma tante décédée (480) | ami (140), oncle, belle-mère, beau-père (110 chacun) |
+| `/conseils/biographe-definition` | biographe définition (880) | qu’est-ce qu’un biographe (40) |
+| `/conseils/ecrire-sa-biographie-gratuitement` | écrire sa biographie gratuitement (70) | logiciel gratuit pour écrire un livre (320) |
+| `/conseils/lettre-a-ma-mere-a-mon-pere` | lettre à ma mère (170) | lettre à mon père (90), lettre à ma mère décédée (40) |
 | `/conseils/discours-depart-retraite` | discours départ retraite (590) | — |
 | `/conseils/discours-anniversaire-80-ans` | discours 80 ans (non mesuré, suggestion Google) | discours noces d'or (30) |
 | `/conseils/mise-en-page-livre` | mise en page livre (320) | — |
