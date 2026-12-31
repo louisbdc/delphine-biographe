@@ -11,6 +11,8 @@ export const biographe: Article[] = [
     description:
       "Un écrivain privé écrit pour un particulier : récit de vie, mémoires, livre de famille. Ce qu’il fait, ce qu’il coûte et les questions à lui poser.",
     datePublished: "2026-12-31",
+    image: "/Delphine.jpg",
+    imageAlt: "Delphine de Lapeyrière, carnet en main, pendant un entretien",
     intro:
       "Un écrivain privé écrit pour un particulier, et non pour un éditeur. Il recueille vos souvenirs au cours d’entretiens, puis en fait un livre destiné à vos proches. Les mots biographe privé, biographe familial et écrivain biographe désignent le même métier.",
     content: (
@@ -64,12 +66,14 @@ export const biographe: Article[] = [
     description:
       "Qu’est-ce qu’un biographe ? Définition simple, ce qu’il fait au quotidien, et la différence entre biographe familial, hospitalier et biographe d’auteur.",
     datePublished: "2026-12-31",
+    image: "/entretien.jpg",
+    imageAlt: "Delphine, carnet sur les genoux, écoute un homme près d’une cheminée",
     intro:
       "Un biographe est une personne qui écrit le récit de la vie d’une autre. Il peut raconter un personnage historique, à partir d’archives, ou un particulier, à partir de ses souvenirs. Au féminin, le mot ne change pas : un biographe, une biographe.",
     content: (
       <>
         <h2>D’où vient le mot biographe&nbsp;?</h2>
-        <p>Il est formé de deux mots grecs&nbsp;: bios, la vie, et graphein, écrire. Le biographe écrit donc la vie. L’autobiographe, lui, écrit la sienne. Les autres nuances sont expliquées dans <Link href="/conseils/biographie-autobiographie-memoires" className={link}>biographie, autobiographie, mémoires</Link>.</p>
+        <p>Il est formé de deux mots grecs&nbsp;: bios, la vie, et graphein, écrire, comme le rappelle <a href="https://www.cnrtl.fr/etymologie/biographe" className={link}>le portail lexical du CNRS</a>. Le biographe écrit donc la vie. L’autobiographe, lui, écrit la sienne. Les autres nuances sont expliquées dans <Link href="/conseils/biographie-autobiographie-memoires" className={link}>biographie, autobiographie, mémoires</Link>.</p>
 
         <h2>Les trois grands types de biographes</h2>
         <ul>

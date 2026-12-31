@@ -11,6 +11,8 @@ export const livre: Article[] = [
     description:
       "Réussir la mise en page d’un livre de souvenirs : format, marges, police, interligne, titres, photos et vérifications avant d’envoyer le fichier à l’imprimeur.",
     datePublished: "2026-12-24",
+    image: "/writing_job.jpg",
+    imageAlt: "Des mains sur le clavier d’un ordinateur portable, un texte à l’écran",
     intro:
       "Une bonne mise en page de livre se fait oublier. Choisissez un format courant, une police à empattements de 11 à 12 points, un interligne aéré et des marges généreuses du côté de la reliure. Commencez chaque chapitre en haut de page, et vérifiez toujours un exemplaire d’essai.",
     content: (

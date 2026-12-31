@@ -14,13 +14,13 @@ import { recueillir } from "@/lib/conseils/recueillir";
 // Règle : aucun chiffre ni anecdote qui ne figure pas déjà sur le site ou n'ait été validé par Delphine.
 export type ArticleGroup = "ecrire" | "recueillir" | "offrir" | "discours" | "biographe";
 
-// Rubriques, dans l'ordre de la page /conseils. shareImage sert aux articles sans photo.
-export const ARTICLE_GROUPS: { id: ArticleGroup; title: string; shareImage: string }[] = [
-  { id: "ecrire", title: "Écrire sa vie", shareImage: "/partage/pourquoi-ecrire-ses-memoires.jpg" },
-  { id: "recueillir", title: "Recueillir et transmettre les souvenirs", shareImage: "/partage/conseils.jpg" },
-  { id: "offrir", title: "Offrir un cadeau qui a du sens", shareImage: "/partage/offrir-une-biographie.jpg" },
-  { id: "discours", title: "Discours et hommages", shareImage: "/partage/conseils.jpg" },
-  { id: "biographe", title: "Choisir un biographe et préparer le livre", shareImage: "/partage/faire-ecrire-sa-biographie.jpg" },
+// Rubriques, dans l'ordre de la page /conseils.
+export const ARTICLE_GROUPS: { id: ArticleGroup; title: string }[] = [
+  { id: "ecrire", title: "Écrire sa vie" },
+  { id: "recueillir", title: "Recueillir et transmettre les souvenirs" },
+  { id: "offrir", title: "Offrir un cadeau qui a du sens" },
+  { id: "discours", title: "Discours et hommages" },
+  { id: "biographe", title: "Choisir un biographe et préparer le livre" },
 ];
 
 export interface Article {

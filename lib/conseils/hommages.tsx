@@ -13,6 +13,8 @@ export const hommages: Article[] = [
     description:
       "Douze textes courts pour rendre hommage à une personne décédée : à lire, à écrire sur une carte ou à adapter, avec une méthode pour trouver ses propres mots.",
     datePublished: "2026-12-31",
+    image: "/sea.jpg",
+    imageAlt: "Le mot « souvenirs » tracé dans le sable, au bord de l’eau",
     intro:
       "Un texte d’hommage court tient en trois à six phrases : un souvenir précis, ce que la personne vous a donné, un adieu. Voici douze textes à adapter. Changez un détail, un prénom, un lieu, et ils deviendront les vôtres.",
     content: (
@@ -79,7 +81,7 @@ export const hommages: Article[] = [
           <li><Link href="/conseils/texte-hommage-mari-femme" className={link}>Un hommage à son mari ou à sa femme</Link></li>
           <li><Link href="/conseils/texte-hommage-oncle-tante" className={link}>Un hommage à un oncle ou à une tante</Link></li>
         </ul>
-        <p>Pour un texte plus long, la structure de l’<Link href="/conseils/eloge-funebre" className={link}>éloge funèbre</Link> vous guidera pas à pas.</p>
+        <p>Pour un texte plus long, la structure de l’<Link href="/conseils/eloge-funebre" className={link}>éloge funèbre</Link> vous guidera pas à pas. Les démarches à accomplir sont réunies dans la fiche officielle <a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F16507" className={link}>Un proche est décédé</a>.</p>
       </>
     ),
     callToAction: "Et si ses souvenirs méritaient davantage que quelques lignes ?",
@@ -227,6 +229,8 @@ export const hommages: Article[] = [
     description:
       "Des textes d’hommage à une grand-mère ou à un grand-père décédé, à lire seul ou entre cousins, et des idées pour garder vivante la mémoire de vos aînés.",
     datePublished: "2026-12-31",
+    image: "/present_to_offer.jpg",
+    imageAlt: "Une femme aux cheveux gris et deux enfants se tiennent la main sur un chemin",
     intro:
       "Pour rendre hommage à une grand-mère ou à un grand-père, parlez de sa maison : une odeur, un fauteuil, un rituel. Tous les petits-enfants s’y retrouveront. Voici des textes à lire seul ou à plusieurs voix.",
     content: (

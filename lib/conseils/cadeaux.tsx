@@ -11,6 +11,8 @@ export const cadeaux: Article[] = [
     description:
       "Quel cadeau offrir à sa grand-mère quand elle dit n’avoir besoin de rien ? Neuf idées de cadeaux pour mamie, du plus simple au plus durable, et comment choisir.",
     datePublished: "2026-12-24",
+    image: "/present_to_offer.jpg",
+    imageAlt: "Une femme aux cheveux gris et deux enfants se tiennent la main sur un chemin",
     intro:
       "Le cadeau qui touche une grand-mère est rarement un objet de plus : c’est du temps, une attention ou la preuve que son histoire compte. Une photo légendée, un repas préparé à partir de ses recettes, une lettre ou le livre de ses souvenirs lui parleront davantage qu’un bibelot.",
     content: (
@@ -104,6 +106,8 @@ export const cadeaux: Article[] = [
     description:
       "Cadeau de fête des grands-mères : des idées à préparer en une heure, un week-end ou un mois, pour le premier dimanche de mars, avec ou sans budget.",
     datePublished: "2026-12-24",
+    image: "/present_to_offer.jpg",
+    imageAlt: "Une femme aux cheveux gris et deux enfants se tiennent la main sur un chemin",
     intro:
       "En France, la fête des grands-mères tombe le premier dimanche de mars. Le cadeau le plus juste dépend surtout du temps dont vous disposez : une lettre se prépare en une heure, un album en un week-end, un livre de souvenirs en plusieurs mois.",
     content: (

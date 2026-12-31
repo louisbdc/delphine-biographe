@@ -39,7 +39,7 @@ export default function Navigation() {
     <nav className="sticky top-0 z-50 bg-cream shadow-[0_1px_2px_rgb(34_48_63/0.04),0_4px_12px_rgb(34_48_63/0.04)]">
       <div className="wrap flex h-[76px] items-center justify-between gap-4">
         <Link href="/" className="flex items-center gap-3 lg:shrink-0" onClick={closeMenu}>
-          <Image src="/logo-delphine.png" alt="" width={392} height={259} sizes="92px" priority className="h-12 w-auto md:h-[60px] lg:h-[50px] xl:h-[60px]" />
+          <Image src="/logo-delphine.png" alt="Logo à la plume" width={392} height={259} sizes="92px" priority className="h-12 w-auto md:h-[60px] lg:h-[50px] xl:h-[60px]" />
           <span className="font-serif text-[17px] font-semibold leading-tight text-ink md:text-[22px] lg:text-[17px] xl:text-[20px]">
             Delphine de <span className="lg:block">Lapeyrière</span>
           </span>

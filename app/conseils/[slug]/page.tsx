@@ -14,8 +14,8 @@ interface Props {
   params: Promise<{ slug: string }>;
 }
 
-const shareImageOf = (article: Article): string =>
-  article.image ?? ARTICLE_GROUPS.find(({ id }) => id === article.group)?.shareImage ?? "/partage/conseils.jpg";
+const shareImageOf = ({ slug }: Article): string => `/partage/conseils/${slug}`;
+const sectionOf = ({ group }: Article): string | undefined => ARTICLE_GROUPS.find(({ id }) => id === group)?.title;
 
 export const dynamicParams = false;
 
@@ -30,15 +30,17 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title: { absolute: article.title },
     description: article.description,
-    alternates: { canonical: url },
+    alternates: { canonical: url, types: { "application/rss+xml": "/conseils/flux.xml" } },
     openGraph: {
       title: article.title,
       description: article.description,
       url,
       type: "article",
       publishedTime: article.datePublished,
+      modifiedTime: article.dateModified ?? article.datePublished,
+      section: sectionOf(article),
       authors: ["Delphine de Lapeyrière"],
-      images: [{ url: shareImageOf(article), alt: article.imageAlt ?? article.title }],
+      images: [{ url: shareImageOf(article), width: 1200, height: 630, type: "image/png", alt: article.title }],
     },
     twitter: {
       card: "summary_large_image",
@@ -71,12 +73,14 @@ export default async function ArticlePage({ params }: Props) {
     "@id": `${url}#article`,
     headline: article.title,
     description: article.description,
-    image: `${SITE_URL}${shareImageOf(article)}`,
+    image: [...(article.image ? [article.image] : []), shareImageOf(article)].map((path) => `${SITE_URL}${path}`),
+    articleSection: sectionOf(article),
+    isPartOf: { "@id": `${SITE_URL}/conseils#collection` },
     datePublished: article.datePublished,
     dateModified: article.dateModified ?? article.datePublished,
     inLanguage: "fr-FR",
     mainEntityOfPage: url,
-    author: { "@id": `${SITE_URL}/#person` },
+    author: { "@type": "Person", "@id": `${SITE_URL}/#person`, name: "Delphine de Lapeyrière", url: `${SITE_URL}/qui-suis-je` },
     publisher: { "@id": `${SITE_URL}/#business` },
   };
 

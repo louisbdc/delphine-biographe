@@ -113,6 +113,6 @@ export const ROUTES: SiteRoute[] = [
     summary: "Articles pour écrire et transmettre son histoire",
     priority: 0.6,
     changeFrequency: "weekly",
-    lastModified: "2026-12-24",
+    lastModified: "2026-12-31",
   },
 ];
