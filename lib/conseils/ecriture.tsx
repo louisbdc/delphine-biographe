@@ -50,6 +50,7 @@ export const ecriture: Article[] = [
     ),
     callToAction: "Racontez-moi la première scène, je vous dirai où commence le livre.",
     related: [
+      { href: "/conseils/raconter-son-histoire-personnelle", label: "Raconter son histoire personnelle : 5 exemples" },
       { href: "/conseils/comment-ecrire-ses-memoires", label: "Comment écrire ses mémoires" },
       { href: "/conseils/plan-livre-de-vie", label: "Le plan d’une autobiographie" },
       { href: "/conseils/titre-autobiographie", label: "Trouver le titre d’une autobiographie" },
@@ -204,6 +205,7 @@ export const ecriture: Article[] = [
     ),
     callToAction: "Quel est votre plus ancien souvenir ?",
     related: [
+      { href: "/conseils/raconter-son-histoire-personnelle", label: "Raconter son histoire personnelle : 5 exemples" },
       { href: "/conseils/comment-ecrire-ses-memoires", label: "Comment écrire ses mémoires" },
       { href: "/conseils/commencer-une-autobiographie", label: "Comment commencer une autobiographie" },
       { href: "/conseils/plan-livre-de-vie", label: "Le plan d’une autobiographie" },
@@ -448,6 +450,7 @@ export const ecriture: Article[] = [
     ),
     callToAction: "Quelle période de votre vie aimeriez-vous raconter ?",
     related: [
+      { href: "/conseils/raconter-son-histoire-personnelle", label: "Raconter son histoire personnelle : 5 exemples" },
       { href: "/faire-ecrire-sa-biographie", label: "Faire écrire sa biographie, étape par étape" },
       { href: "/exemple-biographie-familiale", label: "Exemples de biographies familiales" },
       { href: "/conseils/enregistrer-retranscrire-entretien", label: "Retranscrire un entretien audio" },
@@ -498,6 +501,71 @@ export const ecriture: Article[] = [
       { href: "/conseils/ecrire-l-histoire-de-sa-famille", label: "Écrire l’histoire de sa famille" },
       { href: "/conseils/autoedition-ou-tirage-prive", label: "Autoédition ou tirage privé" },
       { href: "/conseils/recit-de-vie", label: "Le récit de vie, définition et méthode" },
+    ],
+  },
+  {
+    slug: "raconter-son-histoire-personnelle",
+    group: "ecrire",
+    title: "Raconter son histoire personnelle : 5 exemples pour débuter",
+    description:
+      "Comment raconter son histoire de vie sans se perdre : cinq courts exemples de textes, ce qui les rend vivants et une trame simple pour écrire le vôtre.",
+    datePublished: "2026-12-31",
+    intro:
+      "Pour raconter son histoire personnelle, partez d’une scène précise plutôt que de votre date de naissance : un lieu, une personne, un geste. Dites ensuite ce que ce moment a changé. Une page suffit pour commencer ; les autres scènes viendront s’y accrocher.",
+    content: (
+      <>
+        <p>Les cinq textes qui suivent ont été écrits pour cet article. Ils ne racontent la vie de personne&nbsp;: ils montrent cinq façons d’entrer dans la sienne.</p>
+
+        <h2>Exemple 1&nbsp;: partir d’un lieu</h2>
+        <blockquote>«&nbsp;La cuisine de ma grand-mère n’avait qu’une fenêtre. L’hiver, la buée la recouvrait et nous y dessinions des bateaux. C’est là que j’ai appris à lire, entre la toile cirée et le poêle, avec le journal de la veille.&nbsp;»</blockquote>
+        <p>Trois détails suffisent&nbsp;: la buée, la toile cirée, le journal. Le lecteur voit la pièce avant de connaître l’auteur.</p>
+
+        <h2>Exemple 2&nbsp;: partir d’un objet</h2>
+        <blockquote>«&nbsp;Mon père ne portait sa montre que le dimanche. Le jour où il me l’a donnée, un mardi, j’ai compris qu’il était malade.&nbsp;»</blockquote>
+        <p>L’objet dit ce que la phrase tait. Une photo, un outil ou une lettre peuvent jouer ce rôle.</p>
+
+        <h2>Exemple 3&nbsp;: partir d’un tournant</h2>
+        <blockquote>«&nbsp;J’avais vingt-trois ans, une valise et l’adresse d’une cousine que je n’avais jamais vue. Quand le train s’est arrêté, j’ai failli ne pas descendre.&nbsp;»</blockquote>
+        <p>Le récit commence au moment où tout peut encore basculer. L’avant se racontera ensuite.</p>
+
+        <h2>Exemple 4&nbsp;: partir d’une personne</h2>
+        <blockquote>«&nbsp;Madame Morel corrigeait nos cahiers à l’encre violette. En marge du mien, elle a écrit un jour&nbsp;: “Continuez.” J’ai continué.&nbsp;»</blockquote>
+        <p>Parler d’un autre est souvent la manière la plus simple de parler de soi.</p>
+
+        <h2>Exemple 5&nbsp;: s’adresser à quelqu’un</h2>
+        <blockquote>«&nbsp;Tu m’as demandé pourquoi nous n’étions jamais retournés là-bas. Je t’ai répondu que c’était loin. Ce n’était pas la vraie raison.&nbsp;»</blockquote>
+        <p>Ce ton convient à un récit destiné à ses enfants. Il ressemble à une <Link href="/conseils/lettre-a-ses-enfants" className={link}>lettre à ses enfants</Link>, en plus long.</p>
+
+        <h2>Une trame pour écrire le vôtre</h2>
+        <ol>
+          <li><strong>La scène.</strong> Où êtes-vous&nbsp;? Qui est là&nbsp;? Que voyez-vous&nbsp;?</li>
+          <li><strong>Le contexte.</strong> Deux phrases, pas davantage&nbsp;: l’âge, l’année, la situation.</li>
+          <li><strong>Ce qui arrive.</strong> Un fait, une parole, une décision.</li>
+          <li><strong>Ce que vous avez ressenti.</strong> Avec vos mots de l’époque, si vous les retrouvez.</li>
+          <li><strong>Ce qui a changé.</strong> Sans morale&nbsp;: le lecteur conclura lui-même.</li>
+        </ol>
+
+        <h2>Les pièges les plus fréquents</h2>
+        <ul>
+          <li>Vouloir tout dire dès la première page.</li>
+          <li>Énumérer des dates sans raconter de scène.</li>
+          <li>Se justifier, ou s’excuser d’écrire.</li>
+          <li>Corriger chaque phrase avant d’avoir fini la page.</li>
+        </ul>
+
+        <h2>De la page au livre</h2>
+        <p>Écrivez une dizaine de scènes, dans le désordre. Posez-les sur une <Link href="/conseils/frise-chronologique-de-vie" className={link}>frise de votre vie</Link>, puis choisissez un <Link href="/conseils/plan-livre-de-vie" className={link}>plan</Link>. La méthode complète est décrite dans <Link href="/conseils/comment-ecrire-ses-memoires" className={link}>comment écrire ses mémoires</Link>.</p>
+        <p>Vous préférez parler plutôt qu’écrire&nbsp;? C’est tout l’objet de mon métier de <Link href="/" className={link}>biographe familiale</Link>&nbsp;: vous racontez, j’écris, vous relisez. Trois <Link href="/exemple-biographie-familiale" className={link}>extraits de biographies</Link>, bien réels ceux-là, vous montreront le résultat.</p>
+      </>
+    ),
+    callToAction: "Une scène vous revient ? Racontez-la-moi.",
+    related: [
+      { href: "/exemple-biographie-familiale", label: "Exemples de biographies familiales" },
+      { href: "/conseils/comment-ecrire-ses-memoires", label: "Comment écrire ses mémoires" },
+      { href: "/conseils/commencer-une-autobiographie", label: "Comment commencer une autobiographie" },
+      { href: "/conseils/ecrire-souvenirs-d-enfance", label: "Écrire ses souvenirs d’enfance" },
+      { href: "/conseils/recit-de-vie", label: "Le récit de vie, définition et méthode" },
+      { href: "/faire-ecrire-sa-biographie", label: "Faire écrire sa biographie, étape par étape" },
     ],
   },
 ];

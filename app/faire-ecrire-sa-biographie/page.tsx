@@ -94,6 +94,7 @@ const FAQ_ITEMS: FaqItem[] = [
     question: "Les entretiens peuvent-ils se faire en visio ?",
     answer:
       "Oui. Un entretien se passe généralement chez vous, dans un café si vous préférez, ou en visio. Je privilégie la rencontre chez vous ; si vous habitez loin de Paris, nous pouvons alterner avec des séances en visio.",
+    link: { href: "/biographe-a-distance", label: "Travailler avec une biographe à distance" },
   },
   {
     question: "Ce que je raconte reste-t-il confidentiel ?",
@@ -162,6 +163,7 @@ export default function Comment() {
           { href: "/exemple-biographie-familiale", label: "Exemples de biographies familiales" },
           { href: "/biographe-versailles-yvelines", label: "Biographe à Versailles et dans les Yvelines" },
           { href: "/biographe-paris", label: "Biographe à Paris et dans les Hauts-de-Seine" },
+          { href: "/biographe-a-distance", label: "Biographe à distance, partout en France" },
         ]}
       />
       <ArticleList group="biographe" />

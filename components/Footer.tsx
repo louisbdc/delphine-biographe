@@ -33,6 +33,10 @@ export default function Footer() {
             <a href="/biographe-paris" className={linkClass}>
               à Paris et dans les Hauts-de-Seine
             </a>
+            , ou{" "}
+            <a href="/biographe-a-distance" className={linkClass}>
+              à distance, en visio
+            </a>
           </p>
           <p className="mt-6 text-[17px]">
             <a href="tel:+33619426686" className={linkClass}>06 19 42 66 86</a>

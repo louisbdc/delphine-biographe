@@ -117,6 +117,7 @@ export default function BiographeParis() {
       <RelatedLinks
         links={[
           { href: "/avis", label: "Avis sur mon travail de biographe" },
+          { href: "/biographe-a-distance", label: "Biographe à distance, en visio" },
           { href: "/conseils/combien-de-temps-ecrire-une-biographie", label: "Combien de temps pour écrire une biographie" },
           { href: "/conseils/biographe-prete-plume-ecrivain-public", label: "Biographe, prête-plume ou écrivain public" },
           { href: "/pourquoi-ecrire-ses-memoires", label: "Pourquoi écrire ses mémoires" },

@@ -32,7 +32,8 @@
       "/conseils/tenir-un-journal-intime",
       "/conseils/ecrire-un-recit-de-voyage",
       "/conseils/recit-de-vie",
-      "/conseils/parler-de-ses-proches-dans-un-livre"
+      "/conseils/parler-de-ses-proches-dans-un-livre",
+      "/conseils/raconter-son-histoire-personnelle"
     ]
   },
   "offrir": {
@@ -62,7 +63,9 @@
       "/conseils/choisir-son-biographe",
       "/conseils/mise-en-page-livre",
       "/conseils/autoedition-ou-tirage-prive",
-      "/conseils/relier-un-livre"
+      "/conseils/relier-un-livre",
+      "/conseils/ecrivain-prive",
+      "/biographe-a-distance"
     ]
   },
   "discours": {
