@@ -1,24 +1,29 @@
 import type { Metadata } from "next";
-import { Newsreader, Source_Sans_3 } from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
 import Footer from "@/components/Footer";
 import MobileCallBar from "@/components/MobileCallBar";
 import { Analytics } from "@vercel/analytics/react";
 import { siteGraph } from "@/lib/schema";
 
-const serif = Newsreader({
-  subsets: ["latin"],
-  weight: ["400", "500", "600"],
-  style: ["normal", "italic"],
+// Newsreader et Source Sans 3 (licence OFL), alphabet latin, fichiers variables. Hébergées ici :
+// next/font/google les téléchargeait à chaque build, et une panne chez Google bloquait la mise en ligne.
+const serif = localFont({
+  src: [
+    { path: "./fonts/newsreader.woff2", weight: "400 600", style: "normal" },
+    { path: "./fonts/newsreader-italic.woff2", weight: "400 600", style: "italic" },
+  ],
   variable: "--font-serif",
   display: "swap",
+  adjustFontFallback: "Times New Roman",
 });
 
-const sans = Source_Sans_3({
-  subsets: ["latin"],
-  weight: ["400", "600", "700"],
+const sans = localFont({
+  src: "./fonts/source-sans-3.woff2",
+  weight: "400 700",
   variable: "--font-sans",
   display: "swap",
+  adjustFontFallback: "Arial",
 });
 
 export const metadata: Metadata = {
