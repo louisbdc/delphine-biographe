@@ -568,4 +568,59 @@ export const ecriture: Article[] = [
       { href: "/faire-ecrire-sa-biographie", label: "Faire écrire sa biographie, étape par étape" },
     ],
   },
+  {
+    slug: "ecrire-sa-biographie-gratuitement",
+    group: "ecrire",
+    title: "Écrire sa biographie gratuitement : outils et méthode",
+    description:
+      "Écrire sa biographie gratuitement, c’est possible : logiciels gratuits, dictée vocale, carnet, organisation et relecture. Ce qui ne coûte rien et ce qui se paie.",
+    datePublished: "2026-12-31",
+    intro:
+      "Oui, il est possible d’écrire sa biographie gratuitement. Un cahier ou un logiciel de traitement de texte gratuit suffit. Ce qu’il faut surtout, c’est une habitude : une heure par semaine, une scène à la fois. Seule l’impression des livres reste payante.",
+    content: (
+      <>
+        <h2>Quel logiciel gratuit pour écrire un livre sur sa vie&nbsp;?</h2>
+        <ul>
+          <li><strong>LibreOffice Writer</strong>&nbsp;: gratuit, complet, il fonctionne sans connexion à internet.</li>
+          <li><strong>Google Docs</strong>&nbsp;: gratuit avec un compte Google, il enregistre tout seul et permet à un proche de relire à distance.</li>
+          <li><strong>L’application de notes de votre téléphone</strong>&nbsp;: idéale pour saisir un souvenir dès qu’il passe.</li>
+          <li><strong>Un cahier</strong>&nbsp;: il ne tombe jamais en panne et garde votre écriture.</li>
+        </ul>
+        <p>Choisissez l’outil que vous connaissez déjà. Aucun logiciel n’écrira à votre place ce que vous avez vécu.</p>
+
+        <h2>Vous préférez parler&nbsp;? Dictez</h2>
+        <p>Les téléphones récents proposent une dictée vocale&nbsp;: vous parlez, le texte s’affiche. Il faudra corriger la ponctuation et les noms propres. Vous pouvez aussi vous enregistrer, puis <Link href="/conseils/enregistrer-retranscrire-entretien" className={link}>retranscrire l’enregistrement</Link>.</p>
+
+        <h2>Et l’intelligence artificielle&nbsp;?</h2>
+        <p>Elle peut corriger l’orthographe ou proposer un plan. Soyez prudent sur deux points. Elle invente parfois des détails, ce qui est fâcheux dans un récit vrai. Elle lisse aussi le style, et vos petits-enfants chercheront votre voix. Évitez enfin de lui confier des secrets de famille.</p>
+
+        <h2>Une méthode en cinq étapes</h2>
+        <ol>
+          <li>Notez vingt souvenirs, une ligne chacun.</li>
+          <li>Classez-les sur une <Link href="/conseils/frise-chronologique-de-vie" className={link}>frise chronologique</Link>.</li>
+          <li>Écrivez une scène par semaine, sans vous relire.</li>
+          <li>Assemblez le tout selon un <Link href="/conseils/plan-livre-de-vie" className={link}>plan</Link>.</li>
+          <li>Faites relire à une personne de confiance, puis corrigez.</li>
+        </ol>
+        <p>La démarche entière est décrite dans <Link href="/conseils/comment-ecrire-ses-memoires" className={link}>comment écrire ses mémoires</Link>.</p>
+
+        <h2>Où trouver de l’aide sans payer&nbsp;?</h2>
+        <p>Certaines médiathèques et associations proposent des ateliers d’écriture gratuits ou peu coûteux&nbsp;: renseignez-vous à la mairie. Les archives départementales mettent en ligne de nombreux documents pour vérifier un nom ou une date. Un proche attentif reste le meilleur des premiers lecteurs.</p>
+
+        <h2>Ce qui se paie</h2>
+        <p>L’impression, d’abord&nbsp;: comptez environ 17&nbsp;€ par livre de 90 pages, selon les photos et le papier. Les détails sont dans <Link href="/conseils/imprimer-sa-biographie" className={link}>imprimer sa biographie</Link>. La correction ou la mise en page, ensuite, si vous les confiez à quelqu’un.</p>
+
+        <h2>Quand se faire accompagner&nbsp;?</h2>
+        <p>Si le projet dort dans un tiroir depuis des années, le manque n’est peut-être pas l’outil. Beaucoup racontent très bien et n’aiment pas écrire. C’est là qu’une biographe est utile. Vous pouvez comparer les deux voies dans <Link href="/conseils/ecrire-sa-biographie" className={link}>écrire sa biographie seul ou avec un biographe</Link>, et consulter le <Link href="/tarif-biographe" className={link}>tarif d’un écrivain biographe</Link>.</p>
+      </>
+    ),
+    callToAction: "Le premier échange avec moi est gratuit, lui aussi.",
+    related: [
+      { href: "/conseils/comment-ecrire-ses-memoires", label: "Comment écrire ses mémoires" },
+      { href: "/conseils/raconter-son-histoire-personnelle", label: "Raconter son histoire personnelle : 5 exemples" },
+      { href: "/conseils/plan-livre-de-vie", label: "Le plan d’une autobiographie" },
+      { href: "/conseils/enregistrer-retranscrire-entretien", label: "Retranscrire un entretien audio" },
+      { href: "/conseils/imprimer-sa-biographie", label: "Imprimer sa biographie" },
+    ],
+  },
 ];

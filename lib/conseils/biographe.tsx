@@ -57,4 +57,57 @@ export const biographe: Article[] = [
       { href: "/biographe-a-distance", label: "Biographe à distance, en visio" },
     ],
   },
+  {
+    slug: "biographe-definition",
+    group: "biographe",
+    title: "Biographe : définition, métier et différents types",
+    description:
+      "Qu’est-ce qu’un biographe ? Définition simple, ce qu’il fait au quotidien, et la différence entre biographe familial, hospitalier et biographe d’auteur.",
+    datePublished: "2026-12-31",
+    intro:
+      "Un biographe est une personne qui écrit le récit de la vie d’une autre. Il peut raconter un personnage historique, à partir d’archives, ou un particulier, à partir de ses souvenirs. Au féminin, le mot ne change pas : un biographe, une biographe.",
+    content: (
+      <>
+        <h2>D’où vient le mot biographe&nbsp;?</h2>
+        <p>Il est formé de deux mots grecs&nbsp;: bios, la vie, et graphein, écrire. Le biographe écrit donc la vie. L’autobiographe, lui, écrit la sienne. Les autres nuances sont expliquées dans <Link href="/conseils/biographie-autobiographie-memoires" className={link}>biographie, autobiographie, mémoires</Link>.</p>
+
+        <h2>Les trois grands types de biographes</h2>
+        <ul>
+          <li><strong>Le biographe d’auteur</strong> étudie une personnalité, souvent disparue. Il travaille sur des archives, des lettres et des témoignages, et publie en librairie.</li>
+          <li><strong>Le biographe familial</strong>, aussi appelé écrivain biographe ou <Link href="/conseils/ecrivain-prive" className={link}>écrivain privé</Link>, écrit pour des particuliers. Il recueille leurs souvenirs et en fait un livre pour leurs proches.</li>
+          <li><strong>Le biographe hospitalier</strong> intervient dans un établissement de soins, auprès de personnes gravement malades. Il travaille avec les soignants, et le livre est offert au patient ou à ses proches.</li>
+        </ul>
+        <p>Je suis <Link href="/" className={link}>biographe familiale</Link>. Pour une démarche à l’hôpital, adressez-vous à l’équipe soignante, qui saura vous dire si un tel accompagnement existe dans le service.</p>
+
+        <h2>Que fait une biographe familiale au quotidien&nbsp;?</h2>
+        <ol>
+          <li><strong>Elle écoute.</strong> Un entretien dure une heure, chez la personne le plus souvent.</li>
+          <li><strong>Elle écrit.</strong> Chaque heure d’entretien me demande sept heures d’écriture.</li>
+          <li><strong>Elle fait relire.</strong> La personne corrige, retire ou ajoute ce qu’elle souhaite.</li>
+          <li><strong>Elle prépare le livre</strong>, jusqu’à l’envoi à l’imprimeur.</li>
+        </ol>
+        <p>Le détail de chaque moment se trouve dans <Link href="/faire-ecrire-sa-biographie" className={link}>les étapes pour faire écrire sa biographie</Link>.</p>
+
+        <h2>Quelles qualités faut-il à un biographe&nbsp;?</h2>
+        <p>L’écoute d’abord, et la discrétion. Il faut savoir se taire au bon moment et poser la question simple qui rouvre une porte. Vient ensuite la plume, assez souple pour prendre la voix d’un autre. Un bon biographe se reconnaît à ceci&nbsp;: le lecteur entend la personne racontée, et non lui.</p>
+
+        <h2>Biographe ou écrivain&nbsp;?</h2>
+        <p>Un écrivain invente ou compose selon son désir. Un biographe se met au service d’une vie réelle. Il choisit l’ordre, le rythme et les mots, jamais les faits. Le prête-plume et l’écrivain public exercent encore d’autres métiers, décrits dans <Link href="/conseils/biographe-prete-plume-ecrivain-public" className={link}>prête-plume, écrivain public ou biographe</Link>.</p>
+
+        <h2>Qui fait appel à un biographe&nbsp;?</h2>
+        <p>Des parents qui veulent transmettre, des enfants qui souhaitent <Link href="/offrir-une-biographie" className={link}>offrir une biographie</Link>, des personnes qui ont traversé une épreuve. Il n’est pas nécessaire d’avoir eu une vie extraordinaire. Il suffit d’avoir quelqu’un à qui la raconter.</p>
+
+        <h2>Combien coûte un biographe&nbsp;?</h2>
+        <p>Le prix dépend du nombre d’entretiens et de la façon de facturer. Mon tarif est de 55&nbsp;€ de l’heure. Vous trouverez des budgets complets sur la page du <Link href="/tarif-biographe" className={link}>tarif d’un écrivain biographe</Link>.</p>
+      </>
+    ),
+    callToAction: "Vous connaissez désormais le métier. Parlons de votre histoire.",
+    related: [
+      { href: "/", label: "Delphine de Lapeyrière, biographe familiale" },
+      { href: "/conseils/ecrivain-prive", label: "Écrivain privé : métier, prix et choix" },
+      { href: "/conseils/choisir-son-biographe", label: "Trouver et choisir son biographe" },
+      { href: "/tarif-biographe", label: "Le tarif d’un écrivain biographe" },
+      { href: "/qui-suis-je", label: "Le parcours de Delphine de Lapeyrière" },
+    ],
+  },
 ];

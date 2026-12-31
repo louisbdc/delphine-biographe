@@ -51,7 +51,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 // Styles du corps d'article : le contenu vient de lib/articles.tsx en JSX brut.
 const PROSE =
-  "space-y-6 text-lg leading-[1.65] [&_h2]:pt-6 [&_h2]:font-serif [&_h2]:text-[1.7rem] [&_h2]:font-medium [&_h2]:leading-tight [&_h2]:text-ink [&_ul]:list-disc [&_ol]:list-decimal [&_ul]:pl-6 [&_ol]:pl-6 [&_li]:mb-2 [&_strong]:text-ink";
+  "space-y-6 text-lg leading-[1.65] [&_h2]:pt-6 [&_h2]:font-serif [&_h2]:text-[1.7rem] [&_h2]:font-medium [&_h2]:leading-tight [&_h2]:text-ink [&_ul]:list-disc [&_ol]:list-decimal [&_ul]:pl-6 [&_ol]:pl-6 [&_li]:mb-2 [&_strong]:text-ink [&_blockquote]:space-y-3 [&_blockquote]:rounded-card [&_blockquote]:bg-cream-dark [&_blockquote]:px-6 [&_blockquote]:py-5 [&_blockquote]:text-ink";
 
 // Au-delà de ce nombre de H2, l'article affiche un sommaire.
 const MAX_HEADINGS_WITHOUT_SUMMARY = 5;

@@ -33,7 +33,7 @@ export const discours: Article[] = [
           <li>Pour une mère&nbsp;: «&nbsp;Maman, tu nous as appris à partir en sachant que la porte restait ouverte.&nbsp;»</li>
           <li>Pour un père&nbsp;: «&nbsp;Il se taisait beaucoup, et nous l’entendions très bien.&nbsp;»</li>
         </ul>
-        <p>Adaptez-les ou, mieux, cherchez la phrase que vous seul pouvez dire.</p>
+        <p>Adaptez-les ou, mieux, cherchez la phrase que vous seul pouvez dire. D’autres exemples vous attendent dans les <Link href="/conseils/texte-hommage-personne-decedee" className={link}>textes courts pour rendre hommage</Link>, notamment pour <Link href="/conseils/texte-hommage-mere" className={link}>une mère</Link> ou <Link href="/conseils/texte-hommage-pere" className={link}>un père</Link>.</p>
 
         <h2>Quand la relation fut difficile</h2>
         <p>Vous n’avez ni à mentir ni à régler des comptes. Une formule sobre suffit&nbsp;: «&nbsp;Il n’était pas un homme facile. Il était notre père.&nbsp;» L’assemblée comprendra.</p>

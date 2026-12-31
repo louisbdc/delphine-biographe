@@ -5,6 +5,7 @@ import { biographe } from "@/lib/conseils/biographe";
 import { cadeaux } from "@/lib/conseils/cadeaux";
 import { discours } from "@/lib/conseils/discours";
 import { ecriture } from "@/lib/conseils/ecriture";
+import { hommages } from "@/lib/conseils/hommages";
 import { livre } from "@/lib/conseils/livre";
 import { recueillir } from "@/lib/conseils/recueillir";
 
@@ -236,6 +237,7 @@ const firstArticles: Article[] = [
     ),
     callToAction: "Vous racontez, j’écris : en parler ne vous engage à rien.",
     related: [
+      { href: "/conseils/ecrire-sa-biographie-gratuitement", label: "Écrire sa biographie gratuitement" },
       { href: "/faire-ecrire-sa-biographie", label: "Faire écrire sa biographie, étape par étape" },
       { href: "/tarif-biographe", label: "Le tarif d’un écrivain biographe" },
       { href: "/conseils/choisir-son-biographe", label: "Comment choisir son biographe" },
@@ -311,7 +313,7 @@ const firstArticles: Article[] = [
     featured: true,
     title: "Comment écrire ses mémoires ou un livre sur sa vie ?",
     description:
-      "Écrire un livre sur sa vie : par où commencer, quel plan suivre, comment trouver le ton et mener le récit à son terme. La méthode d’une biographe familiale.",
+      "Écrire un livre sur sa vie ou sur son histoire : par où commencer, quel plan suivre, comment trouver le ton et aller au bout. La méthode d’une biographe familiale.",
     datePublished: "2026-12-16",
     dateModified: "2026-12-24",
     image: "/to_not_forget.jpg",
@@ -388,6 +390,7 @@ const firstArticles: Article[] = [
     ),
     callToAction: "Vous avez les souvenirs, mais vous préférez les raconter ?",
     related: [
+      { href: "/conseils/ecrire-sa-biographie-gratuitement", label: "Écrire sa biographie gratuitement : outils et méthode" },
       { href: "/pourquoi-ecrire-ses-memoires", label: "Transmettre son histoire : quatre bonnes raisons d’écrire" },
       { href: "/conseils/ecrire-l-histoire-de-sa-famille", label: "Écrire l’histoire de sa famille" },
       { href: "/conseils/biographie-autobiographie-memoires", label: "Biographie, autobiographie, mémoires : la différence" },
@@ -538,6 +541,7 @@ const firstArticles: Article[] = [
     ),
     callToAction: "Quel récit vous ressemble ? Cherchons-le ensemble.",
     related: [
+      { href: "/conseils/biographe-definition", label: "Biographe : définition et métier" },
       { href: "/exemple-biographie-familiale", label: "Exemples de biographies familiales" },
       { href: "/conseils/comment-ecrire-ses-memoires", label: "Comment écrire ses mémoires" },
       { href: "/conseils/ecrire-l-histoire-de-sa-famille", label: "Écrire l’histoire de sa famille" },
@@ -726,6 +730,7 @@ const firstArticles: Article[] = [
     ),
     callToAction: "Posez-moi vos questions, de vive voix.",
     related: [
+      { href: "/conseils/biographe-definition", label: "Qu’est-ce qu’un biographe ?" },
       { href: "/exemple-biographie-familiale", label: "Exemples de biographies familiales" },
       { href: "/avis", label: "Avis sur mon travail de biographe" },
       { href: "/conseils/biographe-prete-plume-ecrivain-public", label: "Biographe, prête-plume ou écrivain public" },
@@ -889,7 +894,7 @@ const firstArticles: Article[] = [
   },
 ];
 
-export const articles: Article[] = [...firstArticles, ...biographe, ...ecriture, ...recueillir, ...cadeaux, ...discours, ...livre];
+export const articles: Article[] = [...firstArticles, ...biographe, ...ecriture, ...recueillir, ...cadeaux, ...discours, ...hommages, ...livre];
 
 export function getArticle(slug: string): Article | undefined {
   return articles.find((article) => article.slug === slug);

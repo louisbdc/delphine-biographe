@@ -15,7 +15,8 @@
       "/conseils/recettes-de-famille-livre",
       "/conseils/retrouver-parcours-militaire",
       "/conseils/lettre-a-ses-enfants",
-      "/conseils/atelier-reminiscence"
+      "/conseils/atelier-reminiscence",
+      "/conseils/lettre-a-ma-mere-a-mon-pere"
     ]
   },
   "ecrire": {
@@ -33,7 +34,8 @@
       "/conseils/ecrire-un-recit-de-voyage",
       "/conseils/recit-de-vie",
       "/conseils/parler-de-ses-proches-dans-un-livre",
-      "/conseils/raconter-son-histoire-personnelle"
+      "/conseils/raconter-son-histoire-personnelle",
+      "/conseils/ecrire-sa-biographie-gratuitement"
     ]
   },
   "offrir": {
@@ -65,14 +67,26 @@
       "/conseils/autoedition-ou-tirage-prive",
       "/conseils/relier-un-livre",
       "/conseils/ecrivain-prive",
-      "/biographe-a-distance"
+      "/biographe-a-distance",
+      "/conseils/biographe-definition"
     ]
   },
   "discours": {
     "mere": "/conseils/discours-anniversaire-80-ans",
     "filles": [
-      "/conseils/eloge-funebre",
       "/conseils/discours-depart-retraite"
+    ]
+  },
+  "hommages": {
+    "mere": "/conseils/texte-hommage-personne-decedee",
+    "filles": [
+      "/conseils/texte-hommage-pere",
+      "/conseils/texte-hommage-mere",
+      "/conseils/texte-hommage-grand-mere",
+      "/conseils/texte-hommage-frere-soeur",
+      "/conseils/texte-hommage-mari-femme",
+      "/conseils/texte-hommage-oncle-tante",
+      "/conseils/eloge-funebre"
     ]
   }
 }
