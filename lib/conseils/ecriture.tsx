@@ -409,10 +409,11 @@ export const ecriture: Article[] = [
   {
     slug: "recit-de-vie",
     group: "ecrire",
-    title: "Récit de vie : définition, exemples et méthode",
+    title: "Récit de vie : définition, usages et étapes",
     description:
-      "Qu’est-ce qu’un récit de vie ? Définition, usages en sociologie, en formation et en famille, exemples de formes et étapes pour écrire le sien ou celui d’un proche.",
+      "Qu’est-ce qu’un récit de vie ? Définition, usages en sociologie, en formation et en famille, formes possibles et étapes pour recueillir celui d’un proche.",
     datePublished: "2026-12-24",
+    dateModified: "2026-12-31",
     image: "/entretien.jpg",
     imageAlt: "Delphine, carnet sur les genoux, écoute un homme près d’une cheminée",
     intro:
@@ -453,7 +454,7 @@ export const ecriture: Article[] = [
 
         <h2>Seul ou accompagné</h2>
         <p>Recueillir le récit d’un proche demande de la patience et une certaine distance. Un enfant devine parfois trop vite la fin de l’histoire. Une personne extérieure pose les questions naïves, qui sont souvent les bonnes. La page <Link href="/faire-ecrire-sa-biographie" className={link}>faire écrire sa biographie</Link> décrit cet accompagnement.</p>
-        <p>Pour écrire le vôtre sans aide, suivez la méthode pour <Link href="/conseils/comment-ecrire-ses-memoires" className={link}>écrire ses mémoires</Link> et choisissez un <Link href="/conseils/plan-livre-de-vie" className={link}>plan</Link>.</p>
+        <p>Vous cherchez des modèles pour vous lancer&nbsp;? Voici comment <Link href="/conseils/raconter-son-histoire-personnelle" className={link}>raconter son histoire de vie, avec cinq exemples</Link>. Pour écrire le vôtre sans aide, suivez la méthode pour <Link href="/conseils/comment-ecrire-ses-memoires" className={link}>écrire ses mémoires</Link> et choisissez un <Link href="/conseils/plan-livre-de-vie" className={link}>plan</Link>.</p>
       </>
     ),
     callToAction: "Quelle période de votre vie aimeriez-vous raconter ?",

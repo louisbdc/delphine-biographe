@@ -128,7 +128,7 @@ export default function BiographeADistance() {
         links={[
           { href: "/tarif-biographe", label: "Le tarif d’un écrivain biographe" },
           { href: "/avis", label: "Avis sur mon travail de biographe" },
-          { href: "/conseils/ecrivain-prive", label: "Écrivain privé : métier, prix et choix" },
+          { href: "/conseils/ecrivain-prive", label: "Écrivain privé : son métier et ses projets" },
           { href: "/conseils/choisir-son-biographe", label: "Trouver et choisir son biographe" },
         ]}
       />

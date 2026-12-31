@@ -40,7 +40,7 @@ export default function Home() {
         links={[
           { href: "/pourquoi-ecrire-ses-memoires", label: "Pourquoi écrire ses mémoires" },
           { href: "/conseils/biographe-definition", label: "Biographe : définition et métier" },
-          { href: "/conseils/ecrivain-prive", label: "Écrivain privé : métier, prix et choix" },
+          { href: "/conseils/ecrivain-prive", label: "Écrivain privé : son métier et ses projets" },
           { href: "/conseils/raconter-son-histoire-personnelle", label: "Raconter son histoire personnelle : exemples" },
           { href: "/biographe-a-distance", label: "Biographe à distance, en visio" },
           { href: "/conseils/ecrire-sa-biographie", label: "Écrire sa biographie seul ou avec un biographe" },

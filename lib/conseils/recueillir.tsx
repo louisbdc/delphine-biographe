@@ -517,12 +517,13 @@ export const recueillir: Article[] = [
     group: "recueillir",
     title: "Écrire une lettre à ses enfants : trame et exemples",
     description:
-      "Écrire une lettre à sa fille, à son fils, à sa mère ou à son père : par où commencer, quoi dire, trame en cinq temps et exemples de premières phrases.",
+      "Écrire une lettre à sa fille, à son fils ou à tous ses enfants : par où commencer, quoi dire, trame en cinq temps et exemples de premières phrases.",
     datePublished: "2026-12-24",
+    dateModified: "2026-12-31",
     image: "/hero.jpg",
     imageAlt: "Une main écrit au stylo plume",
     intro:
-      "Pour écrire une lettre à ses enfants, partez d’un souvenir précis, dites ce que vous avez aimé et appris auprès d’eux, puis terminez par un souhait plutôt que par un conseil. Une page sincère suffit. La même trame convient pour écrire à sa mère, à son père ou à un grand-parent.",
+      "Pour écrire une lettre à ses enfants, partez d’un souvenir précis, dites ce que vous avez aimé et appris auprès d’eux, puis terminez par un souhait plutôt que par un conseil. Une page sincère suffit.",
     content: (
       <>
         <h2>Une trame en cinq temps</h2>
@@ -539,15 +540,15 @@ export const recueillir: Article[] = [
           <li>«&nbsp;Tu dormais encore quand j’ai commencé cette lettre.&nbsp;»</li>
           <li>«&nbsp;Il y a une histoire que je ne t’ai jamais racontée.&nbsp;»</li>
           <li>«&nbsp;Je me souviens du jour où tu as refusé de me donner la main.&nbsp;»</li>
-          <li>«&nbsp;Maman, j’ai aujourd’hui l’âge que tu avais quand je suis né.&nbsp;»</li>
+          <li>«&nbsp;Tu as aujourd’hui l’âge que j’avais quand tu es né.&nbsp;»</li>
         </ul>
         <p>Ces phrases ne sont pas des modèles à recopier, mais des portes. La vôtre viendra dès que vous aurez choisi le souvenir.</p>
 
         <h2>Lettre à sa fille, lettre à son fils</h2>
         <p>Résistez aux généralités sur les filles et les garçons. Écrivez à cette personne-là&nbsp;: sa manière d’entrer dans une pièce, sa colère de ses huit ans, ce qu’elle ou il vous a appris. Une lettre pour un mariage, une naissance ou un départ gagne à parler peu de l’événement et beaucoup de celui qui le vit.</p>
 
-        <h2>Lettre à sa mère ou à son père</h2>
-        <p>Le remerciement y a sa place, la nuance aussi. Vous pouvez dire votre gratitude sans prétendre que tout fut simple. Si votre parent n’est plus là, la lettre garde son sens&nbsp;: beaucoup trouvent un apaisement à l’écrire, sans autre destinataire qu’eux-mêmes. Vous trouverez des exemples dans l’article <Link href="/conseils/lettre-a-ma-mere-a-mon-pere" className={link}>lettre à ma mère, à mon père</Link>. Pour une cérémonie, voyez plutôt comment <Link href="/conseils/eloge-funebre" className={link}>écrire un éloge funèbre</Link>.</p>
+        <h2>Et dans l’autre sens&nbsp;?</h2>
+        <p>Vous souhaitez écrire à vos parents plutôt qu’à vos enfants&nbsp;? Le ton et les exemples diffèrent&nbsp;: ils sont réunis dans l’article <Link href="/conseils/lettre-a-ma-mere-a-mon-pere" className={link}>lettre à ma mère, à mon père</Link>. Pour une cérémonie, voyez plutôt comment <Link href="/conseils/eloge-funebre" className={link}>écrire un éloge funèbre</Link>.</p>
 
         <h2>Les maladresses à éviter</h2>
         <p>La liste de recommandations, le reproche glissé entre deux compliments, la comparaison avec un frère ou une sœur. Laissez reposer la lettre une nuit, puis relisez-la en vous mettant à la place de celui qui l’ouvrira seul, un soir.</p>

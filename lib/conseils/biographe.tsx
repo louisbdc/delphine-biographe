@@ -7,9 +7,9 @@ export const biographe: Article[] = [
   {
     slug: "ecrivain-prive",
     group: "biographe",
-    title: "Écrivain privé : son métier, son prix, comment le choisir",
+    title: "Écrivain privé : que fait-il, et pour quels projets ?",
     description:
-      "Un écrivain privé écrit pour un particulier : récit de vie, mémoires, livre de famille. Ce qu’il fait, ce qu’il coûte et les questions à lui poser.",
+      "Un écrivain privé écrit pour un particulier : récit de vie, mémoires, livre de famille. Ce qu’il fait et ce qui le distingue d’un prête-plume.",
     datePublished: "2026-12-31",
     image: "/Delphine.jpg",
     imageAlt: "Delphine de Lapeyrière, carnet en main, pendant un entretien",
@@ -32,9 +32,8 @@ export const biographe: Article[] = [
         <h2>Écrivain privé, écrivain public, prête-plume</h2>
         <p>L’écrivain public rédige surtout des lettres et des dossiers. Le prête-plume écrit un livre qui paraîtra sous le nom d’un autre, souvent chez un éditeur. L’écrivain privé, lui, travaille pour la famille. Le détail se trouve dans l’article sur les différences entre <Link href="/conseils/biographe-prete-plume-ecrivain-public" className={link}>prête-plume, écrivain public et biographe</Link>.</p>
 
-        <h2>Quel est le prix d’un écrivain privé&nbsp;?</h2>
-        <p>Il n’existe pas de barème officiel. Chacun facture à l’heure, à la page ou au forfait. Mon tarif est de 55&nbsp;€ de l’heure, soit 440&nbsp;€ la séance&nbsp;: une heure d’entretien et sept heures d’écriture. Une dizaine de séances suffit pour une période de vie, soit environ 4&nbsp;400&nbsp;€. Une vie entière en demande quinze à vingt.</p>
-        <p>Vous réglez séance par séance, et vous pouvez vous arrêter quand vous le souhaitez. Tous les chiffres sont sur la page du <Link href="/tarif-biographe" className={link}>tarif d’un écrivain privé ou biographe</Link>.</p>
+        <h2>Comment se règle son travail&nbsp;?</h2>
+        <p>Chacun a son usage&nbsp;: à l’heure, à la page ou au forfait. Avec moi, vous réglez séance par séance, et vous pouvez vous arrêter quand vous le souhaitez. Les montants et les budgets complets sont sur la page du <Link href="/tarif-biographe" className={link}>tarif d’un écrivain privé ou biographe</Link>.</p>
 
         <h2>Comment reconnaître celui qui vous convient&nbsp;?</h2>
         <ol>
@@ -101,14 +100,14 @@ export const biographe: Article[] = [
         <h2>Qui fait appel à un biographe&nbsp;?</h2>
         <p>Des parents qui veulent transmettre, des enfants qui souhaitent <Link href="/offrir-une-biographie" className={link}>offrir une biographie</Link>, des personnes qui ont traversé une épreuve. Il n’est pas nécessaire d’avoir eu une vie extraordinaire. Il suffit d’avoir quelqu’un à qui la raconter.</p>
 
-        <h2>Combien coûte un biographe&nbsp;?</h2>
-        <p>Le prix dépend du nombre d’entretiens et de la façon de facturer. Mon tarif est de 55&nbsp;€ de l’heure. Vous trouverez des budgets complets sur la page du <Link href="/tarif-biographe" className={link}>tarif d’un écrivain biographe</Link>.</p>
+        <h2>Comment travaille-t-il avec ses clients&nbsp;?</h2>
+        <p>Tout commence par une conversation, puis viennent les entretiens, à un rythme choisi ensemble. Pour le budget, consultez la page du <Link href="/tarif-biographe" className={link}>tarif d’un écrivain biographe</Link>.</p>
       </>
     ),
     callToAction: "Vous connaissez désormais le métier. Parlons de votre histoire.",
     related: [
       { href: "/", label: "Delphine de Lapeyrière, biographe familiale" },
-      { href: "/conseils/ecrivain-prive", label: "Écrivain privé : métier, prix et choix" },
+      { href: "/conseils/ecrivain-prive", label: "Écrivain privé : son métier et ses projets" },
       { href: "/conseils/choisir-son-biographe", label: "Trouver et choisir son biographe" },
       { href: "/tarif-biographe", label: "Le tarif d’un écrivain biographe" },
       { href: "/qui-suis-je", label: "Le parcours de Delphine de Lapeyrière" },

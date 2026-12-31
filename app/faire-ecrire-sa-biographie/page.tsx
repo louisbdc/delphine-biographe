@@ -68,7 +68,7 @@ const timelineSteps: TimelineItem[] = [
     ],
     image: "/hero.jpg",
     alt: "Main qui écrit au stylo plume",
-    link: { href: "/conseils/imprimer-sa-biographie", label: "Imprimer sa biographie : prix, format et exemplaires" },
+    link: { href: "/conseils/imprimer-sa-biographie", label: "Imprimer sa biographie : format, papier et exemplaires" },
   },
 ];
 
