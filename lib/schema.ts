@@ -52,7 +52,7 @@ export const siteGraph = {
       url: `${SITE_URL}/`,
       telephone: "+33619426686",
       email: "delphine.biographe@gmail.com",
-      priceRange: "€€",
+      priceRange: "55 € de l’heure",
       founder: { "@id": `${SITE_URL}/#person` },
       identifier: { "@type": "PropertyValue", propertyID: "SIREN", value: "831925516" },
       address: {

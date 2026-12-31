@@ -22,7 +22,7 @@ export default function Footer() {
     <footer className="mt-auto bg-ink pb-28 pt-14 text-[17px] text-[#C9D2DA] lg:pb-14">
       <div className="wrap grid gap-10 md:grid-cols-3">
         <div>
-          <Image src="/logo-delphine.png" alt="" width={392} height={259} sizes="121px" className="mb-5 hidden h-20 w-auto md:block brightness-0 invert" />
+          <Image src="/logo-delphine.png" alt="Logo à la plume" width={392} height={259} sizes="121px" className="mb-5 hidden h-20 w-auto md:block brightness-0 invert" />
           <p className="font-serif text-xl font-medium text-cream">Delphine de Lapeyrière</p>
           <p className="mt-2 text-[17px]">
             Biographe familiale à{" "}

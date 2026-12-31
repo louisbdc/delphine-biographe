@@ -11,6 +11,8 @@ export const ecriture: Article[] = [
     description:
       "Comment commencer une autobiographie ou un livre sur sa vie : six façons d’ouvrir le récit, des exemples de première phrase et les débuts à éviter.",
     datePublished: "2026-12-24",
+    image: "/hero.jpg",
+    imageAlt: "Une main écrit au stylo plume",
     intro:
       "Pour commencer une autobiographie, évitez « je suis né le » et ouvrez sur une scène : un lieu, un geste, une voix. Le lecteur s’attache à un moment avant de s’intéresser à une chronologie. Écrivez ce début sans le soigner, vous le choisirez vraiment une fois le livre terminé.",
     content: (
@@ -169,6 +171,8 @@ export const ecriture: Article[] = [
     description:
       "Comment écrire ses souvenirs d’enfance : réveiller la mémoire par les sens, choisir le point de vue, raconter une scène et accepter les incertitudes.",
     datePublished: "2026-12-24",
+    image: "/sea.jpg",
+    imageAlt: "Le mot « souvenirs » tracé dans le sable, au bord de l’eau",
     intro:
       "Pour écrire ses souvenirs d’enfance, commencez par les sens : une odeur, un bruit, la lumière d’une pièce. Un détail en ramène un autre. Racontez ensuite une seule scène à la fois, à hauteur d’enfant, et dites franchement ce dont vous n’êtes pas certain.",
     content: (
@@ -316,6 +320,8 @@ export const ecriture: Article[] = [
     description:
       "Commencer et tenir un journal intime adulte : quel carnet, quelle fréquence, quoi écrire les jours vides, et comment s’en servir un jour pour ses mémoires.",
     datePublished: "2026-12-24",
+    image: "/hero.jpg",
+    imageAlt: "Une main écrit au stylo plume",
     intro:
       "Pour tenir un journal intime à l’âge adulte, choisissez un carnet agréable, un moment fixe et une ambition modeste : trois lignes par jour suffisent. Datez chaque page, notez un fait, un détail, une pensée. La régularité compte davantage que la longueur, et les oublis n’ont aucune importance.",
     content: (
@@ -407,6 +413,8 @@ export const ecriture: Article[] = [
     description:
       "Qu’est-ce qu’un récit de vie ? Définition, usages en sociologie, en formation et en famille, exemples de formes et étapes pour écrire le sien ou celui d’un proche.",
     datePublished: "2026-12-24",
+    image: "/entretien.jpg",
+    imageAlt: "Delphine, carnet sur les genoux, écoute un homme près d’une cheminée",
     intro:
       "Un récit de vie est la narration, par une personne, de tout ou partie de son existence, le plus souvent recueillie au cours d’entretiens. Les sociologues s’en servent pour comprendre un milieu, les familles pour transmettre une mémoire. Il peut couvrir une vie entière ou une seule période.",
     content: (
@@ -575,13 +583,15 @@ export const ecriture: Article[] = [
     description:
       "Écrire sa biographie gratuitement, c’est possible : logiciels gratuits, dictée vocale, carnet, organisation et relecture. Ce qui ne coûte rien et ce qui se paie.",
     datePublished: "2026-12-31",
+    image: "/writing_job.jpg",
+    imageAlt: "Des mains sur le clavier d’un ordinateur portable, un texte à l’écran",
     intro:
       "Oui, il est possible d’écrire sa biographie gratuitement. Un cahier ou un logiciel de traitement de texte gratuit suffit. Ce qu’il faut surtout, c’est une habitude : une heure par semaine, une scène à la fois. Seule l’impression des livres reste payante.",
     content: (
       <>
         <h2>Quel logiciel gratuit pour écrire un livre sur sa vie&nbsp;?</h2>
         <ul>
-          <li><strong>LibreOffice Writer</strong>&nbsp;: gratuit, complet, il fonctionne sans connexion à internet.</li>
+          <li><strong><a href="https://fr.libreoffice.org/" className={link}>LibreOffice Writer</a></strong>&nbsp;: gratuit, complet, il fonctionne sans connexion à internet.</li>
           <li><strong>Google Docs</strong>&nbsp;: gratuit avec un compte Google, il enregistre tout seul et permet à un proche de relire à distance.</li>
           <li><strong>L’application de notes de votre téléphone</strong>&nbsp;: idéale pour saisir un souvenir dès qu’il passe.</li>
           <li><strong>Un cahier</strong>&nbsp;: il ne tombe jamais en panne et garde votre écriture.</li>
@@ -605,7 +615,7 @@ export const ecriture: Article[] = [
         <p>La démarche entière est décrite dans <Link href="/conseils/comment-ecrire-ses-memoires" className={link}>comment écrire ses mémoires</Link>.</p>
 
         <h2>Où trouver de l’aide sans payer&nbsp;?</h2>
-        <p>Certaines médiathèques et associations proposent des ateliers d’écriture gratuits ou peu coûteux&nbsp;: renseignez-vous à la mairie. Les archives départementales mettent en ligne de nombreux documents pour vérifier un nom ou une date. Un proche attentif reste le meilleur des premiers lecteurs.</p>
+        <p>Certaines médiathèques et associations proposent des ateliers d’écriture gratuits ou peu coûteux&nbsp;: renseignez-vous à la mairie. Les archives départementales mettent en ligne de nombreux documents pour vérifier un nom ou une date, et le portail <a href="https://francearchives.gouv.fr/" className={link}>FranceArchives</a> aide à les trouver. Un proche attentif reste le meilleur des premiers lecteurs.</p>
 
         <h2>Ce qui se paie</h2>
         <p>L’impression, d’abord&nbsp;: comptez environ 17&nbsp;€ par livre de 90 pages, selon les photos et le papier. Les détails sont dans <Link href="/conseils/imprimer-sa-biographie" className={link}>imprimer sa biographie</Link>. La correction ou la mise en page, ensuite, si vous les confiez à quelqu’un.</p>

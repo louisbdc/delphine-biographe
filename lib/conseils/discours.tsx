@@ -11,6 +11,8 @@ export const discours: Article[] = [
     description:
       "Comment écrire un éloge funèbre pour une mère, un père, un grand-parent : structure en quatre temps, exemples de phrases, durée et conseils pour le lire.",
     datePublished: "2026-12-24",
+    image: "/hero.jpg",
+    imageAlt: "Une main écrit au stylo plume",
     intro:
       "Pour écrire un éloge funèbre, choisissez deux ou trois souvenirs qui montrent qui était la personne, plutôt que de résumer sa vie. Dites votre lien avec elle, racontez ces scènes, remerciez, puis dites au revoir. Trois à cinq minutes de lecture suffisent, soit une à deux pages.",
     content: (
@@ -42,7 +44,7 @@ export const discours: Article[] = [
         <p>Imprimez en gros caractères, avec des lignes espacées. Marquez les respirations. Lisez deux fois à voix haute la veille. Le jour venu, prenez votre temps, buvez une gorgée d’eau, et confiez une copie à quelqu’un qui pourra poursuivre si l’émotion l’emporte. Pleurer n’est pas échouer.</p>
 
         <h2>Selon la cérémonie</h2>
-        <p>Dans un lieu de culte, voyez avec l’officiant le moment et la durée. Au crématorium ou au cimetière, le temps est parfois compté&nbsp;: demandez-le aux pompes funèbres.</p>
+        <p>Dans un lieu de culte, voyez avec l’officiant le moment et la durée. Au crématorium ou au cimetière, le temps est parfois compté&nbsp;: demandez-le aux pompes funèbres. Pour les démarches qui entourent ces journées, la fiche officielle <a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F16507" className={link}>Un proche est décédé</a> vous guidera.</p>
 
         <h2>Garder ces textes</h2>
         <p>Rassemblez les hommages lus ce jour-là, les lettres reçues, quelques photos. Plus tard, quand la peine le permettra, ils formeront le noyau d’un recueil. J’ai moi-même dédié un recueil à mes grands-parents, pour garder une trace de leur vie. La méthode pour <Link href="/conseils/ecrire-l-histoire-de-sa-famille" className={link}>écrire l’histoire de sa famille</Link> pourra vous guider.</p>

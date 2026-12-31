@@ -54,6 +54,8 @@ export const recueillir: Article[] = [
     description:
       "Enregistrer un proche puis retranscrire l’entretien audio en texte : matériel, réglages, transcription automatique, relecture et mise en forme du récit.",
     datePublished: "2026-12-24",
+    image: "/writing_job.jpg",
+    imageAlt: "Des mains sur le clavier d’un ordinateur portable, un texte à l’écran",
     intro:
       "Pour retranscrire un entretien, enregistrez dans une pièce calme, faites une première transcription automatique ou manuelle, puis relisez-la en écoutant la voix. La transcription brute garde tout ; le récit, lui, demande ensuite de couper, d’ordonner et de ponctuer sans trahir la personne.",
     content: (
@@ -233,6 +235,8 @@ export const recueillir: Article[] = [
     description:
       "Comment classer et conserver ses archives familiales : lettres, photos, livrets, actes. Température, pochettes, numérisation et ce qu’il ne faut jamais faire.",
     datePublished: "2026-12-24",
+    image: "/to_not_forget.jpg",
+    imageAlt: "Lettres et actes anciens écrits à la plume",
     intro:
       "Pour conserver des archives familiales, rangez-les à plat, dans une pièce habitée, à l’abri de la lumière, dans des pochettes de papier neutre et non de plastique. Classez par personne ou par branche, puis dressez une liste simple : sans elle, vos héritiers ne sauront pas ce qu’ils tiennent.",
     content: (
@@ -325,6 +329,8 @@ export const recueillir: Article[] = [
     description:
       "Transformer un arbre généalogique en livre : contenu, plan par branche, notices de personnes, sources, photos et impression pour toute la famille.",
     datePublished: "2026-12-24",
+    image: "/to_not_forget.jpg",
+    imageAlt: "Lettres et actes anciens écrits à la plume",
     intro:
       "Un livre généalogique présente un arbre et donne vie à ceux qui le composent. Limitez-vous à une branche ou à quatre générations, consacrez une notice à chaque couple, ajoutez photos et documents, et séparez toujours ce qui est prouvé de ce que la famille raconte.",
     content: (
@@ -373,6 +379,8 @@ export const recueillir: Article[] = [
       "Transmettre ses souvenirs et la mémoire familiale : récits, gestes, objets, valeurs. Quatre façons simples de commencer, à table, par lettre ou par un livre.",
     datePublished: "2026-12-24",
     dateModified: "2026-12-31",
+    image: "/present_to_offer.jpg",
+    imageAlt: "Une femme aux cheveux gris et deux enfants se tiennent la main sur un chemin",
     intro:
       "La transmission familiale ne se limite pas aux biens : elle passe par des récits, des gestes, des mots et des valeurs. Ce qui n’est ni raconté ni écrit disparaît souvent en deux générations. Commencer est simple : une histoire à table, une recette expliquée, une lettre, un livre.",
     content: (
@@ -469,6 +477,8 @@ export const recueillir: Article[] = [
     description:
       "Comment retrouver le parcours militaire d’un grand-père ou d’un père : registres matricules, Mémoire des hommes, archives de Pau, et comment en faire un récit.",
     datePublished: "2026-12-24",
+    image: "/to_not_forget.jpg",
+    imageAlt: "Lettres et actes anciens écrits à la plume",
     intro:
       "Pour retrouver le parcours militaire d’un grand-père, réunissez d’abord les papiers de famille, puis cherchez sa fiche matricule aux archives du département où il a été recensé. Pour les périodes récentes, la demande s’adresse au centre des archives du personnel militaire, à Pau.",
     content: (
@@ -509,6 +519,8 @@ export const recueillir: Article[] = [
     description:
       "Écrire une lettre à sa fille, à son fils, à sa mère ou à son père : par où commencer, quoi dire, trame en cinq temps et exemples de premières phrases.",
     datePublished: "2026-12-24",
+    image: "/hero.jpg",
+    imageAlt: "Une main écrit au stylo plume",
     intro:
       "Pour écrire une lettre à ses enfants, partez d’un souvenir précis, dites ce que vous avez aimé et appris auprès d’eux, puis terminez par un souhait plutôt que par un conseil. Une page sincère suffit. La même trame convient pour écrire à sa mère, à son père ou à un grand-parent.",
     content: (
@@ -612,6 +624,8 @@ export const recueillir: Article[] = [
     description:
       "Écrire une lettre à sa mère ou à son père, pour un anniversaire, pour dire merci, pour renouer ou après un décès : cinq exemples et une trame simple.",
     datePublished: "2026-12-31",
+    image: "/to_not_forget.jpg",
+    imageAlt: "Lettres et actes anciens écrits à la plume",
     intro:
       "Pour écrire à sa mère ou à son père, commencez par un souvenir que vous seul pouvez raconter. Dites ensuite ce que vous en gardez, puis ce que vous souhaitez pour la suite. Voici cinq lettres courtes, à adapter à votre histoire.",
     content: (

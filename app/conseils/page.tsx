@@ -4,12 +4,13 @@ import Navigation from "@/components/Navigation";
 import CallToAction from "@/components/CallToAction";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import { ARTICLE_GROUPS, articles } from "@/lib/articles";
+import { SITE_URL } from "@/lib/schema";
 
 export const metadata: Metadata = {
   title: { absolute: "Conseils pour écrire et transmettre son histoire" },
   description:
     "Conseils d’une biographe familiale pour recueillir les souvenirs de ses proches, écrire sa biographie et transmettre son histoire.",
-  alternates: { canonical: "/conseils" },
+  alternates: { canonical: "/conseils", types: { "application/rss+xml": "/conseils/flux.xml" } },
   openGraph: {
     title: "Conseils pour écrire et transmettre son histoire",
     description: "Recueillir les souvenirs de ses proches, écrire sa biographie, transmettre son histoire.",
@@ -19,9 +20,31 @@ export const metadata: Metadata = {
   },
 };
 
+const collection = {
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "@id": `${SITE_URL}/conseils#collection`,
+  url: `${SITE_URL}/conseils`,
+  name: "Conseils pour écrire et transmettre son histoire",
+  inLanguage: "fr-FR",
+  isPartOf: { "@id": `${SITE_URL}/#website` },
+  author: { "@id": `${SITE_URL}/#person` },
+  mainEntity: {
+    "@type": "ItemList",
+    numberOfItems: articles.length,
+    itemListElement: articles.map(({ slug, title }, index) => ({
+      "@type": "ListItem",
+      position: index + 1,
+      name: title,
+      url: `${SITE_URL}/conseils/${slug}`,
+    })),
+  },
+};
+
 export default function Conseils() {
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(collection) }} />
       <BreadcrumbSchema
         items={[
           { name: "Accueil", url: "/" },
