@@ -260,7 +260,7 @@ export default function Combien() {
           { href: "/offrir-une-biographie", label: "Offrir une biographie à ses parents" },
           { href: "/conseils/combien-de-temps-ecrire-une-biographie", label: "Combien de temps pour écrire une biographie" },
           { href: "/conseils/ecrire-sa-biographie", label: "Écrire sa biographie seul ou avec un biographe" },
-          { href: "/conseils/ecrivain-prive", label: "Écrivain privé : métier, prix et choix" },
+          { href: "/conseils/ecrivain-prive", label: "Écrivain privé : son métier et ses projets" },
           { href: "/avis", label: "Avis sur mon travail de biographe" },
         ]}
       />

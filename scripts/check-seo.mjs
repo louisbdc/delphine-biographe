@@ -122,6 +122,23 @@ for (const path of paths) {
   if (!llms.includes(`](${BASE}${path})`)) errors.push(`${path} : absente de llms.txt`);
 }
 
+// Cannibalisation : chaque page a sa ligne dans la carte des mots-clés, et aucun mot-clé n'y figure deux fois.
+const owners = new Map();
+const mapped = new Set();
+for (const [, path, main, variants] of readFileSync("docs/seo-mots-cles.md", "utf8").matchAll(/^\| `(\/[^`]*)` \|(.*?)\|(.*?)\|$/gm)) {
+  mapped.add(path);
+  // Les consignes (« **Pas** de ville… ») suivent un point : seul ce qui précède est une liste de mots-clés.
+  const keywords = `${main},${variants.split(/\. |\*\*/)[0]}`.replace(/\([^)]*\)/g, "").split(",");
+  for (const raw of keywords) {
+    const keyword = raw.trim().toLowerCase().replace(/’/g, "'");
+    if (!keyword || keyword === "—") continue;
+    const owner = owners.get(keyword);
+    if (owner && owner !== path) errors.push(`${path} : mot-clé « ${keyword} » déjà réservé par ${owner}`);
+    owners.set(keyword, path);
+  }
+}
+for (const path of paths) if (!mapped.has(path)) errors.push(`${path} : absente de docs/seo-mots-cles.md`);
+
 for (const [path, sources] of inbound) {
   console.log(`${String(sources.size).padStart(3)} pages mènent à ${path}`);
   if (path !== "/" && sources.size < MIN_INBOUND) errors.push(`${path} : ${sources.size} page(s) entrante(s), minimum ${MIN_INBOUND}`);

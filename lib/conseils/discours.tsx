@@ -9,8 +9,9 @@ export const discours: Article[] = [
     group: "discours",
     title: "Écrire un éloge funèbre : structure et exemples",
     description:
-      "Comment écrire un éloge funèbre pour une mère, un père, un grand-parent : structure en quatre temps, exemples de phrases, durée et conseils pour le lire.",
+      "Comment écrire un éloge funèbre : structure en quatre temps, exemples de phrases, durée, ton à adopter et conseils pour le lire sans s’effondrer.",
     datePublished: "2026-12-24",
+    dateModified: "2026-12-31",
     image: "/hero.jpg",
     imageAlt: "Une main écrit au stylo plume",
     intro:

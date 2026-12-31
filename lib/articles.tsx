@@ -253,8 +253,9 @@ const firstArticles: Article[] = [
     featured: true,
     title: "Cadeau pour ses grands-parents : 10 idées qui ont du sens",
     description:
-      "Un cadeau original pour des grands-parents qui ont déjà tout : 10 idées personnalisées autour de leurs souvenirs, de l’album photo à la biographie.",
+      "Un cadeau original pour vos grands-parents : 10 idées personnalisées autour de leurs souvenirs, de l’album photo à la biographie.",
     datePublished: "2026-12-16",
+    dateModified: "2026-12-31",
     image: "/present_to_offer.jpg",
     imageAlt: "Une femme aux cheveux gris et deux enfants se tiennent la main sur un chemin",
     intro:
@@ -486,9 +487,9 @@ const firstArticles: Article[] = [
     group: "ecrire",
     title: "Biographie, autobiographie, mémoires : quelle différence ?",
     description:
-      "Définition simple de la biographie, de l’autobiographie, des mémoires et du récit de vie, avec des exemples, et ce que l’on appelle une biographie familiale.",
+      "Définition simple de la biographie, de l’autobiographie et des mémoires, avec des exemples, et ce que l’on appelle une biographie familiale.",
     datePublished: "2026-12-16",
-    dateModified: "2026-12-24",
+    dateModified: "2026-12-31",
     image: "/hero.jpg",
     imageAlt: "Une main écrit au stylo plume",
     intro:
@@ -617,10 +618,11 @@ const firstArticles: Article[] = [
   {
     slug: "imprimer-sa-biographie",
     group: "biographe",
-    title: "Imprimer sa biographie : prix, format et nombre d’exemplaires",
+    title: "Imprimer sa biographie : format, papier et exemplaires",
     description:
-      "Comment imprimer sa biographie ou un livre de famille : bon à tirer, choix des photos, prix d’impression par livre et nombre d’exemplaires.",
+      "Comment imprimer sa biographie ou un livre de famille : bon à tirer, choix des photos et du papier, coût d’impression par livre, nombre d’exemplaires.",
     datePublished: "2026-12-17",
+    dateModified: "2026-12-31",
     image: "/present_to_offer.jpg",
     imageAlt: "Une femme aux cheveux gris et deux enfants se tiennent la main sur un chemin",
     intro:
@@ -673,7 +675,7 @@ const firstArticles: Article[] = [
     featured: true,
     title: "Trouver et choisir son biographe : 6 questions à poser",
     description:
-      "Où trouver un biographe et comment le choisir ? La rencontre, les extraits à lire, la relecture, ce que comprend le prix et les questions à poser.",
+      "Où trouver un biographe et comment le choisir ? La rencontre, les extraits à lire, la relecture, le contenu du devis et les questions à poser.",
     datePublished: "2026-12-17",
     dateModified: "2026-12-31",
     image: "/first_contact2.jpg",

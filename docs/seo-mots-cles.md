@@ -1,6 +1,7 @@
 # Carte des mots-clés — un mot-clé principal par page
 
 Règle : une requête = une seule page. Avant de créer une page ou un article, vérifier ici que son mot-clé n'est pas déjà pris.
+`npm run check:seo` échoue si deux pages réservent le même mot-clé, ou si une page du sitemap n'est pas dans ce tableau.
 Sources : Search Console (90 j, déc. 2026), Google Keyword Planner (France, volumes mensuels moyens, déc. 2025 – nov. 2026), Google Trends, BotSEO (31/12/2026).
 
 | Page | Mot-clé principal (volume/mois) | Variantes autorisées sur la page |
@@ -10,22 +11,22 @@ Sources : Search Console (90 j, déc. 2026), Google Keyword Planner (France, vol
 | `/pourquoi-ecrire-ses-memoires` | écrire ses mémoires (210) | raconter sa vie (70), transmettre son histoire |
 | `/offrir-une-biographie` | offrir une biographie (10) | bon cadeau biographie. Cadeau grands-parents : voir l'article |
 | `/faire-ecrire-sa-biographie` | faire écrire sa biographie (40) | biographe à domicile |
-| `/tarif-biographe` | tarif écrivain biographe (GSC : 1re requête) | tarif biographe (30), prix d'une biographie, combien coûte une biographie, tarif écrivain privé, biographe privé, écrivain public tarif (50) |
+| `/tarif-biographe` | tarif écrivain biographe (GSC : 1re requête) | tarif biographe (30), prix d'une biographie, combien coûte une biographie, tarif écrivain privé |
 | `/biographe-versailles-yvelines` | biographe Versailles, biographe Yvelines (volume non mesurable, demande locale) | villes des Yvelines |
 | `/biographe-paris` | biographe Paris (210) | Hauts-de-Seine, 92 |
 | `/biographe-a-distance` | biographe à distance, en visio (non mesuré) | faire écrire sa biographie + ville hors Île-de-France, biographe France. Remplace toute page par ville |
 | `/exemple-biographie-familiale` | exemple de biographie (140), exemple biographie (50) | extrait de biographie, exemple de biographie familiale |
 | `/avis` | avis biographe | témoignages |
 | `/contact` | (marque, navigation) | — |
-| `/conseils` | (hub des articles) | conseils écrire, transmettre son histoire |
+| `/conseils` | (hub des articles) | conseils pour écrire |
 | `/conseils/questions-a-poser-a-ses-grands-parents` | questions à poser à ses grands-parents (10) | questions à poser à ses parents (20) |
 | `/conseils/ecrire-sa-biographie` | écrire sa biographie (90) | seul ou avec un biographe. Répond à « lequel choisir », jamais à « comment écrire » |
 | `/conseils/cadeau-grands-parents` | cadeau grands-parents (2 900) | cadeau personnalisé grands-parents (210) |
 | `/conseils/comment-ecrire-ses-memoires` | comment écrire ses mémoires (40) | comment écrire un livre sur sa vie (110), écrire un livre sur sa vie (90), raconter sa vie dans un livre (70), écrire son autobiographie (50). Même intention : **ne pas** créer de page séparée |
-| `/conseils/biographe-prete-plume-ecrivain-public` | écrivain public (3 600) | prête-plume (210), écrivain fantôme (170), nègre littéraire (90), tarif prête-plume. **Pas** « biographe familiale » : c’est l’accueil |
-| `/conseils/ecrivain-prive` | écrivain privé (GSC) | biographe privé, biographe pour particulier. Le prix détaillé reste sur `/tarif-biographe` |
+| `/conseils/biographe-prete-plume-ecrivain-public` | écrivain public (3 600) | prête-plume (210), écrivain fantôme (170), nègre littéraire (90), tarif prête-plume, écrivain public tarif (50). **Pas** « biographe familiale » : c’est l’accueil |
+| `/conseils/ecrivain-prive` | écrivain privé (GSC) | biographe privé, biographe pour particulier. **Aucun prix** dans le titre, la description ni les H2 : c’est `/tarif-biographe` |
 | `/conseils/raconter-son-histoire-personnelle` | raconter son histoire personnelle, exemple (GSC) | raconter son histoire de vie, écrire son histoire de vie |
-| `/conseils/biographie-autobiographie-memoires` | biographie définition (880) | autobiographie (4 400, surtout scolaire), récit de vie, mémoires |
+| `/conseils/biographie-autobiographie-memoires` | biographie définition (880) | autobiographie (4 400, surtout scolaire), mémoires définition |
 | `/conseils/cadeau-noces-d-or-parents` | cadeau noces d'or (260), cadeau noces d'or parents (110) | — |
 | `/conseils/ecrire-l-histoire-de-sa-famille` | écrire son histoire familiale (30), écrire l'histoire de sa famille (10) | livre histoire de famille (110) |
 | `/conseils/recit-de-vie` | récit de vie (320) | récit de vie définition (30-40), récit de vie exemples (50) |
@@ -73,6 +74,9 @@ Sources : Search Console (90 j, déc. 2026), Google Keyword Planner (France, vol
 | `/conseils/biographe-definition` | biographe définition (880) | qu’est-ce qu’un biographe (40) |
 | `/conseils/ecrire-sa-biographie-gratuitement` | écrire sa biographie gratuitement (70) | logiciel gratuit pour écrire un livre (320) |
 | `/conseils/lettre-a-ma-mere-a-mon-pere` | lettre à ma mère (170) | lettre à mon père (90), lettre à ma mère décédée (40) |
+| `/conseils/choisir-son-biographe` | trouver un biographe (GSC), comment choisir un biographe (GSC) | recherche biographe. **Aucun prix** dans le titre ni la description |
+| `/conseils/combien-de-temps-ecrire-une-biographie` | combien de temps pour écrire une biographie (non mesuré) | durée d'une biographie |
+| `/conseils/imprimer-sa-biographie` | imprimer sa biographie (non mesuré) | faire imprimer un livre de famille. Coût d'impression seulement, jamais le tarif de la biographe |
 | `/conseils/discours-depart-retraite` | discours départ retraite (590) | — |
 | `/conseils/discours-anniversaire-80-ans` | discours 80 ans (non mesuré, suggestion Google) | discours noces d'or (30) |
 | `/conseils/mise-en-page-livre` | mise en page livre (320) | — |
