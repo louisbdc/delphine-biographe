@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
 import ComparisonTable from "@/components/ComparisonTable";
+import { biographe } from "@/lib/conseils/biographe";
 import { cadeaux } from "@/lib/conseils/cadeaux";
 import { discours } from "@/lib/conseils/discours";
 import { ecriture } from "@/lib/conseils/ecriture";
@@ -400,11 +401,11 @@ const firstArticles: Article[] = [
   {
     slug: "biographe-prete-plume-ecrivain-public",
     group: "biographe",
-    title: "Biographe, prête-plume, écrivain public : les différences",
+    title: "Prête-plume, écrivain public ou biographe : que choisir ?",
     description:
-      "Biographe familial, prête-plume (écrivain fantôme) ou écrivain public : trois métiers de l’écriture pour les autres, et lequel choisir pour raconter sa vie.",
+      "Prête-plume ou écrivain fantôme, écrivain public, biographe : ce que fait chacun, comment se fixe son tarif et lequel choisir pour raconter sa vie.",
     datePublished: "2026-12-16",
-    dateModified: "2026-12-24",
+    dateModified: "2026-12-31",
     image: "/first_contact2.jpg",
     imageAlt: "Deux tasses et des biscuits sur une table basse",
     intro:
@@ -424,7 +425,7 @@ const firstArticles: Article[] = [
         <p>
           Il recueille vos souvenirs au cours d’entretiens, puis les met en forme en un récit fidèle à votre voix. Le livre
           est le vôtre&nbsp;: il est d’abord destiné à vos proches, imprimé en quelques exemplaires. Ce métier porte
-          aussi les noms d’écrivain biographe ou d’écrivain privé. C’est mon métier&nbsp;: je raconte la vie de mes clients pour qu’ils la
+          aussi les noms d’écrivain biographe ou d’<Link href="/conseils/ecrivain-prive" className={link}>écrivain privé</Link>. C’est mon métier de <Link href="/" className={link}>biographe familiale</Link>&nbsp;: je raconte la vie de mes clients pour qu’ils la
           transmettent à leurs enfants et petits-enfants.
         </p>
         <h2>Le prête-plume, ou écrivain fantôme</h2>
@@ -434,6 +435,18 @@ const firstArticles: Article[] = [
           l’ancien terme de nègre littéraire n’est plus employé aujourd’hui. Le livre vise souvent une publication en
           librairie, avec un éditeur.
         </p>
+        <h2>Quel est le tarif d’un prête-plume&nbsp;?</h2>
+        <p>
+          Aucun barème officiel n’existe. Le prix dépend de la longueur du livre, du temps d’entretien, des recherches à
+          mener et du délai. Le prête-plume travaille souvent au forfait ou à la page, parfois avec une part des droits
+          d’auteur. Avant de signer, demandez un contrat qui précise&nbsp;:
+        </p>
+        <ul>
+          <li>le nombre d’entretiens et de relectures compris&nbsp;;</li>
+          <li>le calendrier et les échéances de paiement&nbsp;;</li>
+          <li>la mention, ou non, de son nom dans le livre&nbsp;;</li>
+          <li>les droits sur le texte et la confidentialité.</li>
+        </ul>
         <h2>L’écrivain public</h2>
         <p>
           L’écrivain public aide à rédiger des écrits du quotidien&nbsp;: lettres, démarches administratives, CV,
@@ -654,17 +667,25 @@ const firstArticles: Article[] = [
     slug: "choisir-son-biographe",
     group: "biographe",
     featured: true,
-    title: "Comment choisir son biographe : les questions à poser",
+    title: "Trouver et choisir son biographe : 6 questions à poser",
     description:
-      "Choisir un écrivain biographe : la rencontre, l’écoute, la relecture, ce que comprend le prix et les questions à poser avant de vous engager.",
+      "Où trouver un biographe et comment le choisir ? La rencontre, les extraits à lire, la relecture, ce que comprend le prix et les questions à poser.",
     datePublished: "2026-12-17",
-    dateModified: "2026-12-24",
+    dateModified: "2026-12-31",
     image: "/first_contact2.jpg",
     imageAlt: "Deux tasses et des biscuits sur une table basse",
     intro:
       "Pour choisir son biographe, rencontrez-le avant de vous engager, vérifiez que vous relirez le texte au fil de l’écriture, et demandez ce que comprend son prix : entretiens, écriture, relectures, mise en page, impression.",
     content: (
       <>
+        <h2>Où trouver un biographe&nbsp;?</h2>
+        <p>
+          Le bouche-à-oreille reste la voie la plus sûre&nbsp;: demandez autour de vous qui a fait écrire l’histoire d’un
+          parent. Les réseaux de biographes tiennent aussi des annuaires, classés par région. Enfin, le site d’un
+          biographe vous apprend beaucoup&nbsp;: sa façon d’écrire, ses tarifs, les avis de ses clients. Retenez deux ou trois noms,
+          puis appelez-les. S’il n’y en a aucun près de chez vous, pensez à une{" "}
+          <Link href="/biographe-a-distance" className={link}>biographe à distance</Link>.
+        </p>
         <h2>Le rencontrer avant de s’engager</h2>
         <p>
           Vous allez confier vos souvenirs, parfois intimes, à cette personne pendant des mois. La confiance compte
@@ -698,6 +719,7 @@ const firstArticles: Article[] = [
           <li>Pourrai-je relire chaque chapitre&nbsp;?</li>
           <li>Que comprend le prix, et comment se règle-t-il&nbsp;?</li>
           <li>Qui s’occupe de l’impression, et combien coûte un exemplaire&nbsp;?</li>
+          <li>Puis-je m’arrêter en cours de route&nbsp;?</li>
         </ul>
         <p>Pour situer les métiers, lisez les différences entre <Link href="/conseils/biographe-prete-plume-ecrivain-public" className={link}>biographe, prête-plume et écrivain public</Link>. Pour prévoir votre calendrier, voyez <Link href="/conseils/combien-de-temps-ecrire-une-biographie" className={link}>combien de temps demande une biographie</Link>, puis les étapes pour <Link href="/faire-ecrire-sa-biographie" className={link}>faire écrire sa biographie</Link>.</p>
       </>
@@ -867,7 +889,7 @@ const firstArticles: Article[] = [
   },
 ];
 
-export const articles: Article[] = [...firstArticles, ...ecriture, ...recueillir, ...cadeaux, ...discours, ...livre];
+export const articles: Article[] = [...firstArticles, ...biographe, ...ecriture, ...recueillir, ...cadeaux, ...discours, ...livre];
 
 export function getArticle(slug: string): Article | undefined {
   return articles.find((article) => article.slug === slug);

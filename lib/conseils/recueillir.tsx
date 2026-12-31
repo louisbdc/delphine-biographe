@@ -368,10 +368,11 @@ export const recueillir: Article[] = [
   {
     slug: "transmission-familiale",
     group: "recueillir",
-    title: "Transmission familiale : que laisser à ses enfants ?",
+    title: "Transmettre ses souvenirs à ses enfants : par où commencer",
     description:
-      "Transmission familiale et mémoire entre générations : valeurs, récits, gestes, objets. Ce qui se transmet vraiment et des façons simples de commencer.",
+      "Transmettre ses souvenirs et la mémoire familiale : récits, gestes, objets, valeurs. Quatre façons simples de commencer, à table, par lettre ou par un livre.",
     datePublished: "2026-12-24",
+    dateModified: "2026-12-31",
     intro:
       "La transmission familiale ne se limite pas aux biens : elle passe par des récits, des gestes, des mots et des valeurs. Ce qui n’est ni raconté ni écrit disparaît souvent en deux générations. Commencer est simple : une histoire à table, une recette expliquée, une lettre, un livre.",
     content: (

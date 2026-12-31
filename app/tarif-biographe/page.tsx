@@ -7,8 +7,8 @@ import FaqSection, { type FaqItem } from "@/components/FaqSection";
 import RelatedLinks from "@/components/RelatedLinks";
 
 export const metadata: Metadata = {
-  title: { absolute: "Tarif écrivain biographe : combien coûte une biographie ?" },
-  description: "Tarif d’un écrivain biographe : 55 € de l’heure, payé séance par séance. Récit ciblé environ 4 400 €, biographie complète de 6 600 € à 8 800 €.",
+  title: { absolute: "Tarif écrivain biographe ou privé : 55 € de l’heure" },
+  description: "Combien coûte une biographie ? 440 € la séance, environ 4 400 € pour un récit ciblé, 6 600 à 8 800 € pour une vie entière. Vous réglez séance par séance.",
   alternates: { canonical: "/tarif-biographe" },
   openGraph: {
     title: "Tarif écrivain biographe : combien coûte une biographie ?",
@@ -218,8 +218,8 @@ export default function Combien() {
               Aucun supplément en région parisienne&nbsp;: je suis{" "}
               <Link href="/biographe-versailles-yvelines" className="link">biographe à Versailles et dans les Yvelines</Link>, et
               aussi <Link href="/biographe-paris" className="link">à Paris et dans les Hauts-de-Seine</Link>. Ailleurs en
-              France, le transport et éventuellement l’hébergement sont à votre charge. Alterner avec des séances en
-              visio réduit ces frais.
+              France, le transport et éventuellement l’hébergement sont à votre charge. Travailler avec une{" "}
+              <Link href="/biographe-a-distance" className="link">biographe à distance</Link>, en visio, réduit ces frais.
             </p>
           </div>
         </div>
@@ -260,6 +260,7 @@ export default function Combien() {
           { href: "/offrir-une-biographie", label: "Offrir une biographie à ses parents" },
           { href: "/conseils/combien-de-temps-ecrire-une-biographie", label: "Combien de temps pour écrire une biographie" },
           { href: "/conseils/ecrire-sa-biographie", label: "Écrire sa biographie seul ou avec un biographe" },
+          { href: "/conseils/ecrivain-prive", label: "Écrivain privé : métier, prix et choix" },
           { href: "/avis", label: "Avis sur mon travail de biographe" },
         ]}
       />

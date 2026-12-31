@@ -13,6 +13,7 @@ Sources : Search Console (90 j, déc. 2026), Google Keyword Planner (France, vol
 | `/tarif-biographe` | tarif écrivain biographe (GSC : 1re requête) | tarif biographe (30), prix d'une biographie, combien coûte une biographie, tarif écrivain privé, biographe privé, écrivain public tarif (50) |
 | `/biographe-versailles-yvelines` | biographe Versailles, biographe Yvelines (volume non mesurable, demande locale) | villes des Yvelines |
 | `/biographe-paris` | biographe Paris (210) | Hauts-de-Seine, 92 |
+| `/biographe-a-distance` | biographe à distance, en visio (non mesuré) | faire écrire sa biographie + ville hors Île-de-France, biographe France. Remplace toute page par ville |
 | `/exemple-biographie-familiale` | exemple de biographie (140), exemple biographie (50) | extrait de biographie, exemple de biographie familiale |
 | `/avis` | avis biographe | témoignages |
 | `/contact` | (marque, navigation) | — |
@@ -21,7 +22,9 @@ Sources : Search Console (90 j, déc. 2026), Google Keyword Planner (France, vol
 | `/conseils/ecrire-sa-biographie` | écrire sa biographie (90) | seul ou avec un biographe. Répond à « lequel choisir », jamais à « comment écrire » |
 | `/conseils/cadeau-grands-parents` | cadeau grands-parents (2 900) | cadeau personnalisé grands-parents (210) |
 | `/conseils/comment-ecrire-ses-memoires` | comment écrire ses mémoires (40) | comment écrire un livre sur sa vie (110), écrire un livre sur sa vie (90), raconter sa vie dans un livre (70), écrire son autobiographie (50). Même intention : **ne pas** créer de page séparée |
-| `/conseils/biographe-prete-plume-ecrivain-public` | écrivain public (3 600) | prête-plume (210), écrivain fantôme (170), nègre littéraire (90) |
+| `/conseils/biographe-prete-plume-ecrivain-public` | écrivain public (3 600) | prête-plume (210), écrivain fantôme (170), nègre littéraire (90), tarif prête-plume. **Pas** « biographe familiale » : c’est l’accueil |
+| `/conseils/ecrivain-prive` | écrivain privé (GSC) | biographe privé, biographe pour particulier. Le prix détaillé reste sur `/tarif-biographe` |
+| `/conseils/raconter-son-histoire-personnelle` | raconter son histoire personnelle, exemple (GSC) | raconter son histoire de vie, écrire son histoire de vie |
 | `/conseils/biographie-autobiographie-memoires` | biographie définition (880) | autobiographie (4 400, surtout scolaire), récit de vie, mémoires |
 | `/conseils/cadeau-noces-d-or-parents` | cadeau noces d'or (260), cadeau noces d'or parents (110) | — |
 | `/conseils/ecrire-l-histoire-de-sa-famille` | écrire son histoire familiale (30), écrire l'histoire de sa famille (10) | livre histoire de famille (110) |
@@ -43,7 +46,7 @@ Sources : Search Console (90 j, déc. 2026), Google Keyword Planner (France, vol
 | `/conseils/archives-familiales` | archives familiales (50) | lire une écriture ancienne |
 | `/conseils/frise-chronologique-de-vie` | ligne de vie (4 400, sens multiples) | frise chronologique vie (20), frise chronologique de sa vie |
 | `/conseils/livre-genealogique` | livre arbre généalogique (140) | livre de généalogie (50), livre généalogique à imprimer (30) |
-| `/conseils/transmission-familiale` | transmission intergénérationnelle (170) | transmission familiale (90), mémoire familiale (70) |
+| `/conseils/transmission-familiale` | transmission intergénérationnelle (170) | transmission familiale (90), mémoire familiale (70), transmettre ses souvenirs (GSC) |
 | `/conseils/recettes-de-famille-livre` | recette de famille livre (20) | livre de recettes de famille |
 | `/conseils/retrouver-parcours-militaire` | retrouver parcours militaire (non mesuré, suggestion Google) | parcours militaire de mon grand-père |
 | `/conseils/lettre-a-ses-enfants` | lettre à mon fils (210) | lettre à ma mère (170), à mon père (90), à ma fille |

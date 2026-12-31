@@ -57,7 +57,7 @@ export const ROUTES: SiteRoute[] = [
     summary: "Prix d’une séance, budgets selon le projet, ce qui fait varier le devis",
     priority: 0.9,
     changeFrequency: "monthly",
-    lastModified: "2026-12-24",
+    lastModified: "2026-12-31",
   },
   {
     path: "/exemple-biographie-familiale",
@@ -82,6 +82,14 @@ export const ROUTES: SiteRoute[] = [
     priority: 0.8,
     changeFrequency: "monthly",
     lastModified: "2026-12-24",
+  },
+  {
+    path: "/biographe-a-distance",
+    label: "Biographe à distance",
+    summary: "Entretiens en visio partout en France, déroulement et tarif",
+    priority: 0.8,
+    changeFrequency: "monthly",
+    lastModified: "2026-12-31",
   },
   {
     path: "/avis",
